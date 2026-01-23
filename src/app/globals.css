@@ -1,56 +1,65 @@
 @import "tailwindcss";
 
 :root {
-  /* Primary - Deep purple/indigo for fantasy/RPG feel */
-  --primary: 79 70 229;
+  /* Primary - Emerald green for gaming/guild feel */
+  --primary: 16 185 129;
   --primary-foreground: 255 255 255;
 
-  /* Secondary - Amber/gold for accent */
-  --secondary: 245 158 11;
-  --secondary-foreground: 255 255 255;
+  /* Secondary - Royal gold accent */
+  --secondary: 234 179 8;
+  --secondary-foreground: 0 0 0;
 
-  /* Backgrounds */
-  --background: 255 255 255;
-  --foreground: 15 23 42;
+  /* Accent - Deep cyan for highlights */
+  --accent: 6 182 212;
+  --accent-foreground: 255 255 255;
 
-  /* Cards */
-  --card: 255 255 255;
-  --card-foreground: 15 23 42;
+  /* Backgrounds - Dark theme by default for gamers */
+  --background: 15 23 42;
+  --foreground: 248 250 252;
+
+  /* Cards - Slightly lighter dark */
+  --card: 30 41 59;
+  --card-foreground: 248 250 252;
 
   /* Muted */
-  --muted: 241 245 249;
-  --muted-foreground: 100 116 139;
+  --muted: 51 65 85;
+  --muted-foreground: 148 163 184;
 
   /* Border */
-  --border: 226 232 240;
+  --border: 71 85 105;
 
   /* Ring */
-  --ring: 79 70 229;
+  --ring: 16 185 129;
 
-  /* Radius */
-  --radius: 0.75rem;
+  /* Radius - Slightly more angular for gaming feel */
+  --radius: 0.5rem;
+
+  /* Glow effects */
+  --glow-primary: 16 185 129;
+  --glow-secondary: 234 179 8;
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --primary: 129 140 248;
+/* Light mode override for those who prefer it */
+@media (prefers-color-scheme: light) {
+  :root.light-mode {
+    --primary: 5 150 105;
     --primary-foreground: 255 255 255;
 
-    --secondary: 251 191 36;
-    --secondary-foreground: 0 0 0;
+    --secondary: 202 138 4;
+    --secondary-foreground: 255 255 255;
 
-    --background: 15 23 42;
-    --foreground: 248 250 252;
+    --background: 248 250 252;
+    --foreground: 15 23 42;
 
-    --card: 30 41 59;
-    --card-foreground: 248 250 252;
+    --card: 255 255 255;
+    --card-foreground: 15 23 42;
 
-    --muted: 30 41 59;
-    --muted-foreground: 148 163 184;
+    --muted: 241 245 249;
+    --muted-foreground: 100 116 139;
 
-    --border: 51 65 85;
+    --border: 226 232 240;
 
-    --ring: 129 140 248;
+    --ring: 5 150 105;
   }
 }
 
@@ -59,6 +68,8 @@
   --color-primary-foreground: rgb(var(--primary-foreground));
   --color-secondary: rgb(var(--secondary));
   --color-secondary-foreground: rgb(var(--secondary-foreground));
+  --color-accent: rgb(var(--accent));
+  --color-accent-foreground: rgb(var(--accent-foreground));
   --color-background: rgb(var(--background));
   --color-foreground: rgb(var(--foreground));
   --color-card: rgb(var(--card));
@@ -67,7 +78,7 @@
   --color-muted-foreground: rgb(var(--muted-foreground));
   --color-border: rgb(var(--border));
   --color-ring: rgb(var(--ring));
-  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
   --radius-lg: var(--radius);
   --radius-md: calc(var(--radius) - 2px);
@@ -81,7 +92,7 @@
 body {
   background: rgb(var(--background));
   color: rgb(var(--foreground));
-  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  font-family: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
 }
 
 /* Smooth scrolling */
@@ -91,7 +102,7 @@ html {
 
 /* Selection color */
 ::selection {
-  background: rgb(var(--primary) / 0.2);
+  background: rgb(var(--primary) / 0.3);
   color: rgb(var(--foreground));
 }
 
@@ -136,6 +147,24 @@ label[for],
   }
 }
 
+@keyframes pulse-glow {
+  0%, 100% {
+    box-shadow: 0 0 20px rgb(var(--glow-primary) / 0.3);
+  }
+  50% {
+    box-shadow: 0 0 40px rgb(var(--glow-primary) / 0.5);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
 .animate-fade-in {
   animation: fade-in 0.5s ease-out forwards;
 }
@@ -144,32 +173,145 @@ label[for],
   animation: float 3s ease-in-out infinite;
 }
 
-/* Gradient text */
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+/* Gradient text - Epic gaming style */
 .gradient-text {
-  background: linear-gradient(135deg, rgb(var(--primary)), rgb(var(--secondary)));
+  background: linear-gradient(
+    135deg,
+    rgb(var(--primary)) 0%,
+    rgb(var(--accent)) 50%,
+    rgb(var(--secondary)) 100%
+  );
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
 }
 
-/* Hero gradient background */
-.hero-gradient {
+/* Gold shimmer text effect */
+.gold-text {
   background: linear-gradient(
-    135deg,
-    rgb(var(--primary) / 0.05) 0%,
-    rgb(var(--secondary) / 0.05) 50%,
-    rgb(var(--primary) / 0.05) 100%
+    90deg,
+    rgb(var(--secondary)) 0%,
+    rgb(251 191 36) 25%,
+    rgb(253 224 71) 50%,
+    rgb(251 191 36) 75%,
+    rgb(var(--secondary)) 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  animation: shimmer 3s linear infinite;
+}
+
+/* Hero gradient background - Dark epic gaming feel */
+.hero-gradient {
+  background:
+    radial-gradient(ellipse 80% 50% at 50% -20%, rgb(var(--primary) / 0.15) 0%, transparent 50%),
+    radial-gradient(ellipse 60% 40% at 80% 100%, rgb(var(--secondary) / 0.1) 0%, transparent 50%),
+    radial-gradient(ellipse 40% 30% at 20% 80%, rgb(var(--accent) / 0.1) 0%, transparent 50%),
+    linear-gradient(180deg, rgb(var(--background)) 0%, rgb(20 30 50) 100%);
+}
+
+/* Section gradient backgrounds */
+.section-gradient {
+  background: linear-gradient(
+    180deg,
+    rgb(var(--background)) 0%,
+    rgb(var(--card) / 0.5) 50%,
+    rgb(var(--background)) 100%
   );
 }
 
-/* Card hover effect */
+/* Card hover effect - Gaming glow */
 .card-hover {
   transition: all 0.3s ease;
+  border: 1px solid rgb(var(--border));
 }
 
 .card-hover:hover {
   transform: translateY(-4px);
-  box-shadow: 0 20px 25px -5px rgb(0 0 0 / 0.1), 0 8px 10px -6px rgb(0 0 0 / 0.1);
+  border-color: rgb(var(--primary) / 0.5);
+  box-shadow:
+    0 20px 25px -5px rgb(0 0 0 / 0.3),
+    0 8px 10px -6px rgb(0 0 0 / 0.2),
+    0 0 30px rgb(var(--primary) / 0.1);
+}
+
+/* Glow border effect */
+.glow-border {
+  position: relative;
+}
+
+.glow-border::before {
+  content: "";
+  position: absolute;
+  inset: -2px;
+  background: linear-gradient(
+    135deg,
+    rgb(var(--primary)),
+    rgb(var(--secondary)),
+    rgb(var(--accent)),
+    rgb(var(--primary))
+  );
+  border-radius: calc(var(--radius) + 2px);
+  z-index: -1;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.glow-border:hover::before {
+  opacity: 1;
+}
+
+/* Epic divider */
+.epic-divider {
+  height: 2px;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgb(var(--primary) / 0.5) 20%,
+    rgb(var(--secondary)) 50%,
+    rgb(var(--primary) / 0.5) 80%,
+    transparent 100%
+  );
+}
+
+/* Badge glow */
+.badge-glow {
+  box-shadow:
+    0 0 10px rgb(var(--primary) / 0.3),
+    inset 0 0 10px rgb(var(--primary) / 0.1);
+}
+
+/* Button glow on hover */
+.btn-glow:hover {
+  box-shadow:
+    0 0 20px rgb(var(--primary) / 0.4),
+    0 0 40px rgb(var(--primary) / 0.2);
+}
+
+/* Stats card style */
+.stats-card {
+  background: linear-gradient(
+    135deg,
+    rgb(var(--card)) 0%,
+    rgb(var(--muted) / 0.5) 100%
+  );
+  border: 1px solid rgb(var(--border));
+}
+
+/* Feature icon container */
+.icon-container {
+  background: linear-gradient(
+    135deg,
+    rgb(var(--primary) / 0.2) 0%,
+    rgb(var(--primary) / 0.1) 100%
+  );
+  border: 1px solid rgb(var(--primary) / 0.3);
 }
 
 /* Prose styles for legal pages */
@@ -225,16 +367,36 @@ label[for],
 }
 
 .prose a:hover {
-  color: rgb(var(--primary) / 0.8);
+  color: rgb(var(--secondary));
 }
 
 .prose strong {
   font-weight: 600;
+  color: rgb(var(--foreground));
 }
 
 .prose blockquote {
-  border-left: 4px solid rgb(var(--border));
+  border-left: 4px solid rgb(var(--primary));
   padding-left: 1rem;
   font-style: italic;
   color: rgb(var(--muted-foreground));
+}
+
+/* Scrollbar styling for dark theme */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgb(var(--background));
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--muted));
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgb(var(--primary) / 0.5);
 }

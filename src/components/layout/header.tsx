@@ -3,8 +3,7 @@
 import * as React from "react";
 import { createPortal } from "react-dom";
 import Link from "next/link";
-import Image from "next/image";
-import { Menu, X } from "lucide-react";
+import { Menu, X, Shield } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { useNotifyPopup } from "@/components/notify-popup";
 import { cn } from "@/lib/utils";
@@ -41,15 +40,20 @@ export function Header() {
       className={cn(
         "fixed top-0 left-0 right-0 z-50 transition-all duration-300",
         scrolled
-          ? "bg-background/95 backdrop-blur-md shadow-sm border-b"
+          ? "bg-background/95 backdrop-blur-md shadow-lg border-b border-border/50"
           : "bg-transparent"
       )}
     >
       <nav className="mx-auto flex max-w-7xl items-center justify-between px-6 py-4 lg:px-8">
         {/* Logo */}
-        <Link href="/" className="flex items-center gap-2 -m-1.5 p-1.5">
-          <Image src="/favicon-32x32.png" alt="GuildForger" width={32} height={32} />
-          <span className="text-xl font-bold gradient-text">GuildForger</span>
+        <Link href="/" className="flex items-center gap-2 -m-1.5 p-1.5 group">
+          <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary/10 border border-primary/30 group-hover:border-primary/50 transition-colors">
+            <Shield className="h-5 w-5 text-primary" />
+          </div>
+          <span className="text-xl font-bold">
+            <span className="text-primary">Guild</span>
+            <span className="text-secondary">Forger</span>
+          </span>
         </Link>
 
         {/* Desktop Navigation */}
@@ -58,7 +62,7 @@ export function Header() {
             <a
               key={item.name}
               href={item.href}
-              className="text-sm font-medium text-muted-foreground hover:text-foreground transition-colors"
+              className="text-sm font-medium text-muted-foreground hover:text-primary transition-colors"
             >
               {item.name}
             </a>
@@ -67,13 +71,15 @@ export function Header() {
 
         {/* Desktop CTA */}
         <div className="hidden lg:flex lg:items-center lg:gap-4">
-          <Button onClick={openPopup}>Get Started Free</Button>
+          <Button onClick={openPopup} className="btn-glow">
+            Get Started Free
+          </Button>
         </div>
 
         {/* Mobile menu button */}
         <button
           type="button"
-          className="lg:hidden -m-2.5 p-2.5 text-foreground"
+          className="lg:hidden -m-2.5 p-2.5 text-foreground hover:text-primary transition-colors"
           onClick={() => setMobileMenuOpen(true)}
         >
           <span className="sr-only">Open main menu</span>
@@ -87,39 +93,44 @@ export function Header() {
     {mounted && mobileMenuOpen && createPortal(
       <div className="lg:hidden fixed inset-0 z-50">
         <div
-          className="fixed inset-0 bg-black/20 backdrop-blur-sm"
+          className="fixed inset-0 bg-black/50 backdrop-blur-sm"
           onClick={() => setMobileMenuOpen(false)}
         />
-        <div className="fixed inset-y-0 right-0 w-full max-w-sm bg-background px-6 py-6 shadow-xl">
-          <div className="flex items-center justify-between">
+        <div className="fixed inset-y-0 right-0 w-full max-w-sm bg-card border-l border-border shadow-xl">
+          <div className="flex items-center justify-between px-6 py-4 border-b border-border">
             <Link href="/" className="flex items-center gap-2 -m-1.5 p-1.5">
-              <Image src="/favicon-32x32.png" alt="GuildForger" width={32} height={32} />
-              <span className="text-xl font-bold gradient-text">GuildForger</span>
+              <div className="flex items-center justify-center w-8 h-8 rounded-lg bg-primary/10 border border-primary/30">
+                <Shield className="h-5 w-5 text-primary" />
+              </div>
+              <span className="text-xl font-bold">
+                <span className="text-primary">Guild</span>
+                <span className="text-secondary">Forger</span>
+              </span>
             </Link>
             <button
               type="button"
-              className="-m-2.5 p-2.5 text-foreground"
+              className="-m-2.5 p-2.5 text-foreground hover:text-primary transition-colors"
               onClick={() => setMobileMenuOpen(false)}
             >
               <span className="sr-only">Close menu</span>
               <X className="h-6 w-6" />
             </button>
           </div>
-          <div className="mt-6 flow-root">
-            <div className="space-y-2 py-6">
+          <div className="px-6 py-6">
+            <div className="space-y-1">
               {navigation.map((item) => (
                 <a
                   key={item.name}
                   href={item.href}
-                  className="block rounded-lg px-3 py-2 text-base font-semibold text-foreground hover:bg-muted"
+                  className="block rounded-lg px-3 py-3 text-base font-medium text-foreground hover:bg-primary/10 hover:text-primary transition-colors"
                   onClick={() => setMobileMenuOpen(false)}
                 >
                   {item.name}
                 </a>
               ))}
             </div>
-            <div className="border-t pt-6 space-y-3">
-              <Button className="w-full" onClick={() => { setMobileMenuOpen(false); openPopup(); }}>
+            <div className="mt-6 pt-6 border-t border-border">
+              <Button className="w-full btn-glow" onClick={() => { setMobileMenuOpen(false); openPopup(); }}>
                 Get Started Free
               </Button>
             </div>
