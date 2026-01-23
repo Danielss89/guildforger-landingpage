@@ -1,0 +1,57 @@
+# WorldForger
+
+> WorldForger is a SaaS platform for creating and managing online text-based roleplay communities.
+
+## What WorldForger Does
+- Provides forums for in-character and out-of-character roleplay
+- Real-time chat with WebSocket support
+- Custom character sheets with unlimited fields
+- Quest and achievement systems
+- Virtual economy with custom currencies and shops
+- Multi-tenant architecture (each community is isolated)
+
+## Key Features
+- Rich Forums with custom fields and permissions
+- Real-time Chat
+- Character Profiles with custom fields
+- Quest System
+- Achievements & Levels
+- Virtual Economy (currencies, shops, inventory)
+- Custom Themes
+- Advanced Permissions
+- News & Pages CMS
+- Mini-Games (riddles, quizzes, anagrams)
+
+## Use Cases
+- Fantasy roleplay communities (D&D, custom worlds)
+- Fandom roleplay (Harry Potter, Star Wars, anime)
+- Original universe collaborative storytelling
+- Play-by-post RPG campaigns
+- Writing communities with character development
+
+## Target Audience
+- Roleplay community creators and administrators
+- Game masters running play-by-post campaigns
+- Writers seeking collaborative storytelling platforms
+- Fandom communities wanting dedicated roleplay spaces
+
+## Pricing
+- Free tier available (up to 50 members)
+- Pro plan for growing communities
+- Enterprise plan for large communities with custom needs
+
+## Technical Details
+- Built with modern web technologies
+- Mobile-responsive design
+- API-first architecture
+- GDPR compliant
+- 99.9% uptime SLA
+
+## Links
+- Website: https://worldforger.online
+- Features: https://worldforger.online/features
+- About: https://worldforger.online/about
+- Contact: https://worldforger.online/contact
+
+## Contact
+For questions about WorldForger, visit https://worldforger.online/contact

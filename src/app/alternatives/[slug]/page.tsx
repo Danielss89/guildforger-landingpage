@@ -1,0 +1,86 @@
+import { notFound } from "next/navigation";
+import { Metadata } from "next";
+import { ContentPageLayout } from "@/components/content-page";
+import { alternatives } from "@/data/content-pages";
+
+interface PageProps {
+  params: Promise<{ slug: string }>;
+}
+
+export async function generateStaticParams() {
+  return Object.keys(alternatives).map((slug) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: PageProps): Promise<Metadata> {
+  const { slug } = await params;
+  const page = alternatives[slug];
+
+  if (!page) {
+    return { title: "Not Found" };
+  }
+
+  return {
+    title: page.title,
+    description: page.description,
+    keywords: page.keywords,
+    openGraph: {
+      title: page.title,
+      description: page.description,
+      type: "website",
+    },
+    alternates: {
+      canonical: `https://worldforger.online/alternatives/${slug}`,
+    },
+  };
+}
+
+export default async function AlternativePage({ params }: PageProps) {
+  const { slug } = await params;
+  const page = alternatives[slug];
+
+  if (!page) {
+    notFound();
+  }
+
+  // WebPage schema with comparison indication
+  const webPageJsonLd = {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    name: page.title,
+    description: page.description,
+    url: `https://worldforger.online/alternatives/${slug}`,
+    isPartOf: {
+      "@type": "WebSite",
+      name: "WorldForger",
+      url: "https://worldforger.online",
+    },
+    about: {
+      "@type": "SoftwareApplication",
+      name: "WorldForger",
+      applicationCategory: "WebApplication",
+    },
+  };
+
+  const breadcrumbs = [
+    { label: "Home", href: "/" },
+    { label: "Alternatives", href: "/alternatives" },
+    { label: page.title.split(" - ")[0] },
+  ];
+
+  const relatedLinks = [
+    { title: "Compare All Roleplay Platforms", href: "/alternatives", description: "See how WorldForger compares to other RP platforms" },
+    { title: "Start Your Roleplay Community", href: "/create-roleplay-community", description: "Launch your RP site today with free tools" },
+    { title: "Explore WorldForger Features", href: "/features", description: "View forums, character sheets, quests and more" },
+    { title: "Play-by-Post Roleplay Platform", href: "/play-by-post-roleplay", description: "Perfect for asynchronous forum-based RP" },
+  ];
+
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
+      />
+      <ContentPageLayout page={page} breadcrumbs={breadcrumbs} relatedLinks={relatedLinks} />
+    </>
+  );
+}
