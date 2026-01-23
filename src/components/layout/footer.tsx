@@ -1,26 +1,25 @@
 import Link from "next/link";
-import { Heart, Mail } from "lucide-react";
+import { Shield, Mail } from "lucide-react";
 
 const footerLinks = {
   product: [
     { name: "Features", href: "/features" },
     { name: "FAQ", href: "/faq" },
-    { name: "Fan Club Platform", href: "/fan-club-platform" },
-    { name: "Creator Community", href: "/creator-community-platform" },
+    { name: "Guild Forums", href: "/features/forums" },
+    { name: "Platform Alternatives", href: "/alternatives" },
   ],
   useCases: [
-    { name: "K-Pop Fan Clubs", href: "/use-cases/kpop-fan-club" },
-    { name: "Esports Communities", href: "/use-cases/esports-fan-community" },
-    { name: "Creator Fan Clubs", href: "/use-cases/creator-fan-community" },
-    { name: "Sports Fan Groups", href: "/use-cases/sports-fan-community" },
-    { name: "Music Artist Fans", href: "/use-cases/music-artist-fan-club" },
+    { name: "MMO Guilds", href: "/use-cases/mmo-guild" },
+    { name: "Esports Teams", href: "/use-cases/esports-team" },
+    { name: "Gaming Clans", href: "/use-cases/gaming-clan" },
+    { name: "Tabletop RPG Groups", href: "/use-cases/tabletop-rpg-group" },
+    { name: "Multi-Game Communities", href: "/use-cases/multi-game-community" },
   ],
   resources: [
     { name: "Blog", href: "/blog" },
-    { name: "Getting Started Guide", href: "/guides/how-to-build-fan-community" },
-    { name: "Fan Engagement Tips", href: "/blog/fan-engagement-strategies" },
+    { name: "Guild Building Guide", href: "/guides/how-to-build-gaming-guild" },
+    { name: "Recruitment Strategies", href: "/guides/guild-recruitment-strategies" },
     { name: "Discord Alternative", href: "/alternatives/discord-alternative" },
-    { name: "Platform Alternatives", href: "/alternatives" },
   ],
   company: [
     { name: "About", href: "/about" },
@@ -44,12 +43,15 @@ export function Footer() {
           {/* Logo and description */}
           <div className="space-y-4">
             <Link href="/" className="flex items-center gap-2">
-              <Heart className="h-8 w-8 text-primary" />
-              <span className="text-xl font-bold gradient-text">GuildForger</span>
+              <Shield className="h-8 w-8 text-primary" />
+              <span className="text-xl font-bold">
+                <span className="text-primary">Guild</span>
+                <span className="text-secondary">Forger</span>
+              </span>
             </Link>
             <p className="text-sm text-muted-foreground max-w-xs">
-              Build engaged fan communities with powerful tools for progression,
-              events, virtual economy, and more.
+              Build legendary gaming guilds with powerful tools for recruitment,
+              DKP, events, and member progression.
             </p>
             <div className="flex gap-4">
               {footerLinks.social.map((item) => (

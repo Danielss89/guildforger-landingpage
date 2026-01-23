@@ -16,7 +16,7 @@ const softwareJsonLd = {
   applicationCategory: "SocialNetworkingApplication",
   operatingSystem: "Web",
   description:
-    "Build thriving fan communities with GuildForger. Progression systems, events, virtual economy, forums, real-time chat, and powerful engagement tools for creators, artists, and teams.",
+    "Build legendary gaming guilds with GuildForger. Recruitment systems, DKP tracking, event scheduling, attendance management, forums, and member progression for MMO guilds, esports teams, and gaming clans.",
   offers: {
     "@type": "Offer",
     price: "0",

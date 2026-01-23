@@ -75,9 +75,8 @@ export default function RegisterPage() {
                 <span className="gradient-text">Guild Community</span>
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
-                Join thousands of community creators who have brought their guild visions to life
-                with GuildForger&apos;s powerful yet easy-to-use platform for building immersive
-                online worlds.
+                Join thousands of guild leaders who have built thriving gaming communities
+                with GuildForger&apos;s powerful yet easy-to-use platform for managing guilds.
               </p>
 
               <div className="space-y-6">

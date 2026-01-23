@@ -3,30 +3,30 @@ import { Rocket, Settings, Users, Sparkles } from "lucide-react";
 const steps = [
   {
     step: "01",
-    name: "Create Your Community",
+    name: "Create Your Guild",
     description:
-      "Sign up and name your fan community, then choose your theme, set up your branding, and customize the entire look and feel to perfectly match your artist, team, or creator identity.",
+      "Sign up and name your guild, then choose your theme, set up your branding, and customize the entire look and feel to match your gaming community's identity.",
     icon: Rocket,
   },
   {
     step: "02",
     name: "Configure Features",
     description:
-      "Set up your forums, chat rooms, events, progression tiers, and virtual economy. Enable exactly the features you need and configure permissions for different fan levels.",
+      "Set up your forums, events, DKP systems, ranks, and recruitment workflows. Enable exactly the features you need and configure permissions for different member ranks.",
     icon: Settings,
   },
   {
     step: "03",
-    name: "Invite Your Fans",
+    name: "Invite Your Members",
     description:
-      "Share your custom domain with fans who can register, create their profiles, and start engaging with your community immediately. Import existing members from Discord or other platforms.",
+      "Share your guild link with members who can apply, create their profiles, and start engaging immediately. Import existing rosters from Discord or spreadsheets.",
     icon: Users,
   },
   {
     step: "04",
-    name: "Watch Engagement Soar",
+    name: "Watch Your Guild Thrive",
     description:
-      "Your community will take on a life of its own as fans earn achievements, attend events, climb the ranks, and connect with each other. Use our analytics to track growth and engagement.",
+      "Your guild will take on a life of its own as members earn achievements, attend events, climb the ranks, and bond with each other. Track activity and engagement with built-in analytics.",
     icon: Sparkles,
   },
 ];
@@ -39,11 +39,11 @@ export function HowItWorks() {
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-base font-semibold text-primary">Get Started</h2>
           <p className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-            Launch Your Fan Community in Minutes
+            Launch Your Guild in Minutes
           </p>
           <p className="mt-6 text-lg text-muted-foreground">
             No technical expertise needed. Our intuitive setup wizard guides you through
-            every step of creating your fan community.
+            every step of creating your gaming guild.
           </p>
         </div>
 

@@ -3,44 +3,44 @@ import { Star } from "lucide-react";
 const testimonials = [
   {
     content:
-      "GuildForger transformed how we engage with our fanbase. The progression system and events keep fans coming back daily. Engagement is up 400% since we switched from Discord.",
-    author: "Jessica L.",
-    role: "Community Manager, Indie Artist",
+      "GuildForger transformed how we run our raid team. DKP tracking, attendance, and event scheduling all in one place. Raid organization time dropped by 80% and our raiders love the progression system.",
+    author: "Marcus T.",
+    role: "Guild Master, Mythic Raiding Guild",
     rating: 5,
   },
   {
     content:
-      "Our K-pop fan club finally has a proper home. The event coordination for comebacks, voting campaigns, and streaming parties is seamless. Our fans love earning badges and climbing ranks!",
-    author: "Min-Ji K.",
-    role: "Admin, K-Pop Fan Community",
+      "We switched from Discord + spreadsheets to GuildForger and never looked back. Recruitment is streamlined, attendance tracks automatically, and our officers finally have the tools they need.",
+    author: "Sarah K.",
+    role: "Officer, FFXIV Free Company",
     rating: 5,
   },
   {
     content:
-      "As an esports org, we needed to engage fans beyond match days. GuildForger's achievements for watch hours, prediction systems, and local chapters have built real community loyalty.",
-    author: "Alex T.",
-    role: "Fan Engagement Lead, Esports Team",
+      "Managing a multi-game community was chaos before GuildForger. Now each game division has its own space while keeping everyone connected. Cross-game events actually work now.",
+    author: "Alex R.",
+    role: "Founder, Multi-Game Community",
     rating: 5,
   },
   {
     content:
-      "The virtual economy is a game-changer. Fans earn coins by participating and spend them on exclusive content. It's driven so much more engagement than just posting to social media.",
-    author: "Marcus R.",
-    role: "Content Creator, 500K+ Subscribers",
+      "The recruitment system is exactly what we needed. Structured applications, trial tracking, and approval workflows. We went from scattered DMs to a professional process overnight.",
+    author: "James L.",
+    role: "Recruitment Officer, PvP Guild",
     rating: 5,
   },
   {
     content:
-      "We migrated our supporters group to GuildForger and it's been incredible. Ticket swaps, watch party coordination, and away travel planning all in one place. Our members are thrilled.",
+      "Our tabletop group uses GuildForger to coordinate sessions, track characters, and share campaign notes. Scheduling around 6 adults' calendars finally works. Session attendance is up 40%.",
     author: "David H.",
-    role: "President, Sports Supporters Group",
+    role: "Dungeon Master, D&D Campaign",
     rating: 5,
   },
   {
     content:
-      "The support team helped us migrate from our old forum and set up everything perfectly. GuildForger genuinely understands what fan communities need - because they're fans themselves.",
-    author: "Sarah W.",
-    role: "Manager, Wrestling Fan Community",
+      "GuildForger helped us professionalize our esports team. Practice schedules, match coordination, and roster management all integrated. We operate like a real organization now.",
+    author: "Jessica M.",
+    role: "Team Manager, Competitive Valorant",
     rating: 5,
   },
 ];
@@ -53,10 +53,10 @@ export function Testimonials() {
         <div className="mx-auto max-w-2xl text-center">
           <h2 className="text-base font-semibold text-primary">Testimonials</h2>
           <p className="mt-2 text-3xl font-bold tracking-tight sm:text-4xl">
-            Loved by Creators & Communities
+            Trusted by Guild Leaders
           </p>
           <p className="mt-6 text-lg text-muted-foreground">
-            Don&apos;t just take our word for it. Here&apos;s what community builders are saying
+            Don&apos;t just take our word for it. Here&apos;s what guild leaders are saying
             about GuildForger.
           </p>
         </div>
