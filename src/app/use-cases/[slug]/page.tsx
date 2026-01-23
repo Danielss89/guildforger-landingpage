@@ -63,7 +63,7 @@ export default async function UseCasePage({ params }: PageProps) {
   ];
 
   const relatedLinks = [
-    { title: "Build Your Guild", href: "/guild-platform", description: "Start building your guild today" },
+    { title: "Start Your Guild", href: "/register", description: "Start building your guild today" },
     { title: "Guild Building Guide", href: "/guides/how-to-build-gaming-guild", description: "Step-by-step guide for guild leaders" },
     { title: "Recruitment Strategies", href: "/guides/guild-recruitment-strategies", description: "Proven tactics to recruit members" },
     { title: "Explore GuildForger Features", href: "/features", description: "View forums, events, progression and more" },
