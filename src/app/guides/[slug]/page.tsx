@@ -99,7 +99,7 @@ export default async function GuidePage({ params }: PageProps) {
   ];
 
   const relatedLinks = [
-    { title: "Start Your Community", href: "/create-roleplay-community", description: "Put this guide into action" },
+    { title: "Build Your Guild", href: "/use-cases/mmo-guild", description: "Put this guide into action" },
     { title: "Read Our Blog", href: "/blog", description: "More tips and insights" },
     { title: "Platform Comparisons", href: "/alternatives", description: "See how GuildForger compares" },
     { title: "All Features", href: "/features", description: "Explore what's possible" },

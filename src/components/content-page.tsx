@@ -191,7 +191,7 @@ export function ContentPageLayout({ page, breadcrumbs, relatedLinks }: ContentPa
                   href="/features"
                   className="inline-flex items-center justify-center rounded-md border px-6 py-3 text-sm font-semibold hover:bg-muted transition-colors"
                 >
-                  Explore Roleplay Features
+                  Explore Guild Features
                 </Link>
               </div>
             </div>

@@ -8,22 +8,22 @@ import { getAllBlogPosts } from "@/data/blog-posts";
 export const metadata: Metadata = {
   title: "Blog - GuildForger",
   description:
-    "Tips, guides, and insights for running successful roleplay communities. Learn about community management, storytelling, and the latest GuildForger features.",
+    "Tips, guides, and insights for running successful guild communities. Learn about community management, storytelling, and the latest GuildForger features.",
   keywords: [
-    "roleplay blog",
-    "roleplay community tips",
+    "guild blog",
+    "guild community tips",
     "forum management",
-    "roleplay guides",
+    "guild guides",
     "guildforger updates",
     "play-by-post forum software",
-    "pbp roleplay platform",
-    "literate roleplay forum",
+    "pbp guild platform",
+    "literate guild forum",
     "text-based rpg website builder",
   ],
   openGraph: {
     title: "Blog - GuildForger",
     description:
-      "Tips, guides, and insights for running successful roleplay communities.",
+      "Tips, guides, and insights for running successful guild communities.",
     type: "website",
   },
   alternates: {
@@ -47,19 +47,19 @@ const breadcrumbs = [
 
 const relatedLinks = [
   {
-    title: "How to Start a Roleplay Community",
-    href: "/guides/how-to-start-roleplay-community",
+    title: "How to Start a Guild Community",
+    href: "/guides/how-to-start-guild-community",
     description: "Step-by-step guide to launching your own RP community.",
   },
   {
-    title: "Roleplay Glossary",
+    title: "Guild Glossary",
     href: "/glossary",
-    description: "Common roleplay terms and definitions.",
+    description: "Common guild terms and definitions.",
   },
   {
     title: "Use Cases",
     href: "/use-cases",
-    description: "Discover how GuildForger supports different roleplay styles.",
+    description: "Discover how GuildForger supports different guild styles.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function BlogPage() {
     "@type": "WebPage",
     name: "GuildForger Blog",
     description:
-      "Tips, guides, and insights for running successful roleplay communities.",
+      "Tips, guides, and insights for running successful guild communities.",
     url: "https://guildforger.online/blog",
     isPartOf: {
       "@type": "WebSite",
@@ -100,7 +100,7 @@ export default function BlogPage() {
               Blog
             </h1>
             <p className="text-xl text-muted-foreground max-w-2xl mx-auto">
-              Tips, guides, and insights for running successful roleplay
+              Tips, guides, and insights for running successful guild
               communities.
             </p>
           </header>

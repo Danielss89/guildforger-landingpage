@@ -268,17 +268,17 @@ export default function FeaturesPage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold tracking-tight text-primary-foreground">
-                Ready to Build Your World?
+                Ready to Build Your Guild?
               </h2>
               <p className="mt-6 text-lg text-primary-foreground/80">
-                Start with our free tier and upgrade as your community grows.
+                Start with our free tier and upgrade as your guild grows.
               </p>
               <div className="mt-10">
                 <NotifyCtaButton
                   size="xl"
                   className="bg-white text-primary hover:bg-white/90"
                 >
-                  Launch Your World Free
+                  Start Your Guild Free
                   <ArrowRight className="ml-2 h-5 w-5" />
                 </NotifyCtaButton>
               </div>

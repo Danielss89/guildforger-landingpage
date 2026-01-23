@@ -4,7 +4,7 @@ import { LegalLayout } from "@/components/layout/legal-layout";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Read the GuildForger Terms of Service. Learn about your rights and responsibilities when using our roleplay community platform.",
+    "Read the GuildForger Terms of Service. Learn about your rights and responsibilities when using our guild community platform.",
   alternates: {
     canonical: "https://guildforger.online/terms",
   },
@@ -30,9 +30,9 @@ export default function TermsPage() {
       <h2>2. Description of Service</h2>
       <p>
         GuildForger is a platform that enables users to create, manage, and
-        participate in online roleplay communities. The Service includes forums,
+        participate in online guild communities. The Service includes forums,
         chat systems, character management tools, virtual economies, and other
-        features designed for collaborative storytelling and roleplay.
+        features designed for collaborative storytelling and guild.
       </p>
 
       <h2>3. Account Registration</h2>

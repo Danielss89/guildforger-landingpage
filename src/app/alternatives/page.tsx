@@ -6,28 +6,25 @@ import { alternatives } from "@/data/content-pages";
 import { NotifyCtaLink } from "@/components/notify-cta-button";
 
 export const metadata: Metadata = {
-  title: "Roleplay Platform Alternatives - Compare GuildForger",
+  title: "Guild Management Platform Alternatives - Compare GuildForger",
   description:
-    "Compare GuildForger to other roleplay platforms. Comprehensive roleplay platform comparison covering Myth-Weavers, RPG Crossing, RpNation, Discord, ProBoards, Jcink, and more. Find the best roleplay forum for your community.",
+    "Compare GuildForger to other guild management platforms. Comprehensive comparison covering Discord, Guilded, Enjin, and more. Find the best platform for your gaming guild.",
   keywords: [
-    "roleplay platform comparison",
-    "myth-weavers alternative",
-    "rpg crossing alternative",
-    "gamers plane alternative",
-    "ongoingworlds alternative",
-    "proboards alternative",
-    "jcink alternative",
-    "discord alternative roleplay",
-    "rpnation alternative",
-    "best roleplay platform",
-    "best roleplay forum",
-    "roleplay website alternatives",
-    "play by post alternative",
+    "guild management platform comparison",
+    "discord alternative for guilds",
+    "guilded alternative",
+    "enjin alternative",
+    "best guild management platform",
+    "guild website software",
+    "gaming community platform",
+    "dkp system",
+    "raid management",
+    "guild recruitment tools",
   ],
   openGraph: {
-    title: "Roleplay Platform Alternatives - Compare GuildForger",
+    title: "Guild Management Platform Alternatives - Compare GuildForger",
     description:
-      "Compare GuildForger to other roleplay platforms. See how we stack up against Myth-Weavers, RPG Crossing, Discord, and more.",
+      "Compare GuildForger to other guild management platforms. See how we stack up against Discord, Guilded, Enjin, and more.",
   },
   alternates: {
     canonical: "https://guildforger.online/alternatives",
@@ -43,35 +40,29 @@ const alternativesList = Object.values(alternatives).map((alt) => ({
 // Platform category data for organizing alternatives
 const platformCategories = [
   {
-    name: "Dedicated RP Platforms",
-    description: "Purpose-built platforms designed specifically for roleplay communities with specialized features like character sheets and game mechanics.",
-    platforms: ["RpNation", "Myth-Weavers", "RPG Crossing", "Gamers Plane", "OngoingWorlds"],
-  },
-  {
-    name: "General Forum Software",
-    description: "Traditional forum platforms that roleplay communities have adapted, often requiring plugins or custom coding for RP-specific features.",
-    platforms: ["ProBoards", "Jcink"],
-  },
-  {
     name: "Chat Platforms",
-    description: "Real-time communication tools popular for casual roleplay but lacking permanent organization and long-form writing support.",
-    platforms: ["Discord"],
+    description: "Real-time communication tools that guilds use by default, but lack guild-specific management features like DKP, recruitment, and attendance tracking.",
+    platforms: ["Discord", "Guilded"],
   },
   {
-    name: "AI Tools",
-    description: "AI-powered roleplay applications that offer instant responses but lack the human connection and creative collaboration of real communities.",
-    platforms: ["Character AI", "Janitor AI"],
+    name: "Guild Website Builders",
+    description: "Dedicated platforms for creating guild websites with features like recruitment, roster management, and event scheduling.",
+    platforms: ["Enjin", "Shivtr", "GamerLaunch"],
+  },
+  {
+    name: "Spreadsheet Solutions",
+    description: "Many guilds resort to Google Sheets or similar tools for tracking DKP, attendance, and rosters - functional but disconnected and manual.",
+    platforms: ["Google Sheets", "Airtable"],
   },
 ];
 
 // Comparison table data
 const comparisonData = [
-  { platform: "GuildForger", type: "Dedicated RP", ownership: "Your own", chat: "Yes", quests: "Yes", mobile: "Yes" },
-  { platform: "RpNation", type: "Shared Community", ownership: "Shared", chat: "No", quests: "No", mobile: "Partial" },
-  { platform: "Myth-Weavers", type: "Dedicated RP", ownership: "Shared", chat: "No", quests: "No", mobile: "No" },
-  { platform: "Discord", type: "Chat Platform", ownership: "Your own", chat: "Yes", quests: "No", mobile: "Yes" },
-  { platform: "ProBoards", type: "General Forum", ownership: "Your own", chat: "No", quests: "No", mobile: "Partial" },
-  { platform: "Jcink", type: "General Forum", ownership: "Your own", chat: "No", quests: "No", mobile: "Partial" },
+  { platform: "GuildForger", type: "All-in-One", recruitment: "Yes", dkp: "Yes", events: "Yes", mobile: "Yes" },
+  { platform: "Discord", type: "Chat Platform", recruitment: "Bots", dkp: "Bots", events: "Limited", mobile: "Yes" },
+  { platform: "Guilded", type: "Chat Platform", recruitment: "Basic", dkp: "No", events: "Yes", mobile: "Yes" },
+  { platform: "Enjin", type: "Guild Website", recruitment: "Yes", dkp: "Paid", events: "Yes", mobile: "Partial" },
+  { platform: "Google Sheets", type: "Manual", recruitment: "No", dkp: "Manual", events: "No", mobile: "Partial" },
 ];
 
 export default function AlternativesPage() {
@@ -101,7 +92,7 @@ export default function AlternativesPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbJsonLd) }}
       />
       <Header />
-      <main className="py-16 lg:py-24">
+      <main className="pt-32 pb-20">
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           {/* Breadcrumb */}
           <nav className="mb-8 text-sm text-muted-foreground">
@@ -118,53 +109,53 @@ export default function AlternativesPage() {
               GuildForger vs The Competition
             </h1>
             <p className="mt-6 text-xl text-muted-foreground">
-              See how GuildForger compares to other roleplay platforms. We built
-              something specifically for roleplay communities - here&apos;s why it matters.
+              See how GuildForger compares to other guild management solutions. We built
+              something specifically for gaming guilds - here&apos;s why it matters.
             </p>
           </div>
 
           {/* Expanded Intro Section */}
           <section className="mb-16 max-w-4xl mx-auto">
-            <h2 className="text-2xl font-bold mb-6">Why People Look for Roleplay Platform Alternatives</h2>
+            <h2 className="text-2xl font-bold mb-6">Why Guild Leaders Look for Better Tools</h2>
             <div className="prose prose-lg dark:prose-invert max-w-none space-y-4 text-muted-foreground">
               <p>
-                Every year, thousands of roleplay community administrators find themselves searching for a new home for their creative communities. Whether it&apos;s outgrowing a platform&apos;s limitations, frustration with outdated interfaces, or simply wanting more control over their community&apos;s future, the search for the best roleplay forum is a common journey. The challenge is finding a platform that truly understands what collaborative storytelling communities need.
+                Every guild leader knows the struggle. You start with a Discord server, add some bots for DKP tracking, create Google Sheets for attendance, use a separate tool for applications... and suddenly you&apos;re managing a dozen different systems instead of focusing on your guild.
               </p>
               <p>
-                What makes a good roleplay platform goes beyond basic forum functionality. The best roleplay platforms offer dedicated character management, organized spaces for both in-character and out-of-character content, real-time communication options, and game mechanics that enhance storytelling without getting in the way. They understand that roleplay communities have unique needs that general-purpose forum software simply wasn&apos;t designed to address.
+                The best guild management platforms bring everything together - recruitment, roster management, event scheduling, DKP systems, and member engagement - in one place. They understand that guild leaders need tools that work together seamlessly, not a patchwork of disconnected services.
               </p>
               <p>
-                GuildForger approaches this differently than traditional forum software or shared community platforms. Instead of adapting generic tools to roleplay needs, we built our platform from the ground up for collaborative storytelling. This means native support for <Link href="/features" className="text-primary hover:underline">character profiles</Link>, quests, virtual economies, and the organizational structures that roleplay communities actually use - without requiring plugins, workarounds, or technical expertise.
+                GuildForger approaches this differently than cobbling together Discord bots or using outdated guild website builders. We built our platform from the ground up for gaming guilds, with native support for raid scheduling, loot distribution, rank progression, and the organizational structures that serious guilds actually use.
               </p>
             </div>
           </section>
 
           {/* How to Choose Section */}
           <section className="mb-16 bg-card border rounded-2xl p-8">
-            <h2 className="text-2xl font-bold mb-6">How to Choose the Right Roleplay Platform</h2>
+            <h2 className="text-2xl font-bold mb-6">How to Choose the Right Guild Platform</h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
                 <h3 className="text-lg font-semibold mb-4">Key Factors to Consider</h3>
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-start gap-2">
                     <span className="text-primary font-bold">Features:</span>
-                    <span>Does it have native character sheets, dice rolling, or quest systems, or will you need external tools?</span>
+                    <span>Does it have built-in DKP, attendance tracking, and recruitment, or will you need bots and external tools?</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">Customization:</span>
-                    <span>Can you brand your community and customize the experience without coding knowledge?</span>
+                    <span className="text-primary font-bold">Integration:</span>
+                    <span>Does it work alongside your existing Discord for voice, or try to replace everything?</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">Ownership:</span>
-                    <span>Do you control your community data, or is it locked in someone else&apos;s platform?</span>
+                    <span className="text-primary font-bold">Reliability:</span>
+                    <span>Are features built-in and stable, or do you depend on third-party bots that break?</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">Communication:</span>
-                    <span>Is there integrated real-time chat, or will members need to use Discord alongside your forum?</span>
+                    <span className="text-primary font-bold">Organization:</span>
+                    <span>Can you find information when you need it, or does everything disappear in chat scroll?</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-primary font-bold">Mobile Experience:</span>
-                    <span>Can members participate fully from their phones, or is it desktop-only?</span>
+                    <span>Can officers manage the guild from their phones?</span>
                   </li>
                 </ul>
               </div>
@@ -173,23 +164,23 @@ export default function AlternativesPage() {
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-start gap-2">
                     <span className="text-primary">1.</span>
-                    <span>What limitations are you hitting with your current platform that you want to solve?</span>
+                    <span>What guild management tasks are currently painful or time-consuming?</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-primary">2.</span>
-                    <span>How important is having your own branded space versus being part of a larger community?</span>
+                    <span>How many different tools/bots/sheets are you currently juggling?</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-primary">3.</span>
-                    <span>What&apos;s your technical comfort level? Do you want to customize with code, or prefer visual tools?</span>
+                    <span>What happens when a bot you depend on breaks or gets discontinued?</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-primary">4.</span>
-                    <span>How will you migrate existing content and members? Does the new platform offer support?</span>
+                    <span>How will you bring your members along? Does the new platform integrate with Discord?</span>
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-primary">5.</span>
-                    <span>What&apos;s your budget, and what features are included at each price tier?</span>
+                    <span>What&apos;s your budget, and what&apos;s included vs paid add-ons?</span>
                   </li>
                 </ul>
               </div>
@@ -198,11 +189,11 @@ export default function AlternativesPage() {
 
           {/* Platform Categories Section */}
           <section className="mb-16">
-            <h2 className="text-2xl font-bold mb-6">Types of Roleplay Platforms</h2>
+            <h2 className="text-2xl font-bold mb-6">Types of Guild Management Solutions</h2>
             <p className="text-muted-foreground mb-8 max-w-3xl">
-              Understanding the different categories of roleplay website alternatives helps you narrow down your search. Each type has strengths and trade-offs depending on your community&apos;s needs.
+              Understanding the different approaches to guild management helps you decide what&apos;s right for your guild. Each has strengths and trade-offs.
             </p>
-            <div className="grid md:grid-cols-2 gap-6">
+            <div className="grid md:grid-cols-3 gap-6">
               {platformCategories.map((category) => (
                 <div key={category.name} className="border rounded-xl p-6 bg-card">
                   <h3 className="text-lg font-semibold mb-2 text-primary">{category.name}</h3>
@@ -224,9 +215,9 @@ export default function AlternativesPage() {
 
           {/* Quick Comparison Table */}
           <section className="mb-16">
-            <h2 className="text-2xl font-bold mb-6">Quick Roleplay Platform Comparison</h2>
+            <h2 className="text-2xl font-bold mb-6">Quick Platform Comparison</h2>
             <p className="text-muted-foreground mb-8 max-w-3xl">
-              This table provides a quick overview of how the best roleplay forum options compare across key features. Click on any platform below for a detailed comparison.
+              This table provides a quick overview of how different guild management solutions compare across key features.
             </p>
             <div className="overflow-x-auto border rounded-xl">
               <table className="w-full text-sm">
@@ -234,10 +225,10 @@ export default function AlternativesPage() {
                   <tr className="border-b bg-muted/50">
                     <th className="text-left p-4 font-semibold">Platform</th>
                     <th className="text-left p-4 font-semibold">Type</th>
-                    <th className="text-left p-4 font-semibold">Community Ownership</th>
-                    <th className="text-center p-4 font-semibold">Real-Time Chat</th>
-                    <th className="text-center p-4 font-semibold">Quest System</th>
-                    <th className="text-center p-4 font-semibold">Mobile Ready</th>
+                    <th className="text-center p-4 font-semibold">Recruitment</th>
+                    <th className="text-center p-4 font-semibold">DKP System</th>
+                    <th className="text-center p-4 font-semibold">Events</th>
+                    <th className="text-center p-4 font-semibold">Mobile</th>
                   </tr>
                 </thead>
                 <tbody>
@@ -251,19 +242,31 @@ export default function AlternativesPage() {
                         )}
                       </td>
                       <td className="p-4 text-muted-foreground">{row.type}</td>
-                      <td className="p-4 text-muted-foreground">{row.ownership}</td>
                       <td className="text-center p-4">
-                        {row.chat === "Yes" ? (
+                        {row.recruitment === "Yes" ? (
                           <span className="text-green-600 dark:text-green-400">Yes</span>
+                        ) : row.recruitment === "Bots" || row.recruitment === "Basic" ? (
+                          <span className="text-yellow-600 dark:text-yellow-400">{row.recruitment}</span>
                         ) : (
-                          <span className="text-muted-foreground">No</span>
+                          <span className="text-muted-foreground">{row.recruitment}</span>
                         )}
                       </td>
                       <td className="text-center p-4">
-                        {row.quests === "Yes" ? (
+                        {row.dkp === "Yes" ? (
                           <span className="text-green-600 dark:text-green-400">Yes</span>
+                        ) : row.dkp === "Bots" || row.dkp === "Paid" || row.dkp === "Manual" ? (
+                          <span className="text-yellow-600 dark:text-yellow-400">{row.dkp}</span>
                         ) : (
-                          <span className="text-muted-foreground">No</span>
+                          <span className="text-muted-foreground">{row.dkp}</span>
+                        )}
+                      </td>
+                      <td className="text-center p-4">
+                        {row.events === "Yes" ? (
+                          <span className="text-green-600 dark:text-green-400">Yes</span>
+                        ) : row.events === "Limited" ? (
+                          <span className="text-yellow-600 dark:text-yellow-400">{row.events}</span>
+                        ) : (
+                          <span className="text-muted-foreground">{row.events}</span>
                         )}
                       </td>
                       <td className="text-center p-4">
@@ -286,7 +289,7 @@ export default function AlternativesPage() {
           <section className="mb-16">
             <h2 className="text-2xl font-bold mb-6">Detailed Platform Comparisons</h2>
             <p className="text-muted-foreground mb-8 max-w-3xl">
-              Explore in-depth comparisons of GuildForger against specific roleplay website alternatives. Each comparison covers features, pricing, and ideal use cases.
+              Explore in-depth comparisons of GuildForger against specific alternatives. Each comparison covers features, pricing, and ideal use cases.
             </p>
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {alternativesList.map((alt) => (
@@ -302,7 +305,7 @@ export default function AlternativesPage() {
                     {alt.description}
                   </p>
                   <span className="inline-block mt-4 text-sm font-medium text-primary">
-                    Compare GuildForger vs {alt.title.replace(" - ", ": ").split(":")[0].replace("GuildForger ", "").replace(" Alternative", "")} →
+                    View comparison →
                   </span>
                 </Link>
               ))}
@@ -314,52 +317,44 @@ export default function AlternativesPage() {
             <h2 className="text-2xl font-bold mb-6">Making the Switch: Migration Tips</h2>
             <div className="grid md:grid-cols-2 gap-8">
               <div>
-                <h3 className="text-lg font-semibold mb-4">Tips for Migrating Your Community</h3>
+                <h3 className="text-lg font-semibold mb-4">Tips for Transitioning Your Guild</h3>
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">Plan Ahead:</span>
-                    <span>Give your community advance notice. A 2-4 week heads-up lets members prepare and reduces confusion.</span>
+                    <span className="text-primary font-bold">Keep Discord:</span>
+                    <span>GuildForger works alongside Discord for voice chat. You don&apos;t need to move everyone at once.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">Archive First:</span>
-                    <span>Export and backup your existing content before making any changes. Most platforms allow data export.</span>
+                    <span className="text-primary font-bold">Start with Officers:</span>
+                    <span>Have your leadership team learn the platform first before rolling out to the guild.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">Parallel Run:</span>
-                    <span>Consider running both platforms briefly so members can transition at their own pace.</span>
+                    <span className="text-primary font-bold">Migrate Data:</span>
+                    <span>Export your DKP history, roster data, and other records. We can help import them.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">Staff First:</span>
-                    <span>Have your staff team learn the new platform before the general community migrates.</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary font-bold">Celebrate the Move:</span>
-                    <span>Frame migration as an exciting upgrade, not just a technical necessity.</span>
+                    <span className="text-primary font-bold">Gradual Rollout:</span>
+                    <span>Start with one feature (like events or recruitment) and expand from there.</span>
                   </li>
                 </ul>
               </div>
               <div>
-                <h3 className="text-lg font-semibold mb-4">What to Consider Before Moving</h3>
+                <h3 className="text-lg font-semibold mb-4">What GuildForger Replaces</h3>
                 <ul className="space-y-3 text-muted-foreground">
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">Content History:</span>
-                    <span>Will your existing threads and posts transfer, or start fresh? Both approaches have merits.</span>
+                    <span className="text-primary">DKP Bots:</span>
+                    <span>Built-in DKP, EPGP, and loot council systems - no bot maintenance required.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">Member Accounts:</span>
-                    <span>How will members access the new platform? Consider SSO options or simplified signup.</span>
+                    <span className="text-primary">Google Sheets:</span>
+                    <span>Roster management, attendance tracking, and reports built-in.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">URL Redirects:</span>
-                    <span>If you have a custom domain, ensure links continue working or redirect properly.</span>
+                    <span className="text-primary">Application Forms:</span>
+                    <span>Professional recruitment with customizable forms and approval workflows.</span>
                   </li>
                   <li className="flex items-start gap-2">
-                    <span className="text-primary">Feature Parity:</span>
-                    <span>Identify must-have features and nice-to-haves. Prioritize what matters most.</span>
-                  </li>
-                  <li className="flex items-start gap-2">
-                    <span className="text-primary">Support Availability:</span>
-                    <span>Does the new platform offer migration assistance? GuildForger provides dedicated support for transitions.</span>
+                    <span className="text-primary">Event Bots:</span>
+                    <span>Raid calendar with signups, role requirements, and attendance tracking.</span>
                   </li>
                 </ul>
               </div>
@@ -368,33 +363,33 @@ export default function AlternativesPage() {
 
           {/* Internal Links Section */}
           <section className="mb-16">
-            <h2 className="text-2xl font-bold mb-6">Learn More About Building Your Community</h2>
+            <h2 className="text-2xl font-bold mb-6">Learn More About Guild Management</h2>
             <div className="grid md:grid-cols-3 gap-6">
               <Link
-                href="/guides/how-to-start-roleplay-community"
+                href="/guides/how-to-build-gaming-guild"
                 className="block border rounded-xl p-6 hover:border-primary/50 transition-colors"
               >
-                <h3 className="font-semibold mb-2">Starting a Roleplay Community</h3>
+                <h3 className="font-semibold mb-2">Building a Gaming Guild</h3>
                 <p className="text-sm text-muted-foreground">
-                  Step-by-step guide to launching and growing a successful community from scratch.
+                  Step-by-step guide to launching and growing a successful guild from scratch.
                 </p>
               </Link>
               <Link
-                href="/guides/best-roleplay-forum-features"
+                href="/guides/guild-recruitment-strategies"
                 className="block border rounded-xl p-6 hover:border-primary/50 transition-colors"
               >
-                <h3 className="font-semibold mb-2">Essential Forum Features</h3>
+                <h3 className="font-semibold mb-2">Recruitment Strategies</h3>
                 <p className="text-sm text-muted-foreground">
-                  The must-have features every serious roleplay platform needs in 2025.
+                  Proven tactics to find and retain quality guild members.
                 </p>
               </Link>
               <Link
-                href="/guides/roleplay-community-management"
+                href="/use-cases"
                 className="block border rounded-xl p-6 hover:border-primary/50 transition-colors"
               >
-                <h3 className="font-semibold mb-2">Community Management Tips</h3>
+                <h3 className="font-semibold mb-2">Guild Use Cases</h3>
                 <p className="text-sm text-muted-foreground">
-                  Expert advice on moderation, engagement, and keeping your community thriving.
+                  See how different types of guilds use GuildForger.
                 </p>
               </Link>
             </div>
@@ -404,11 +399,11 @@ export default function AlternativesPage() {
           <div className="text-center">
             <h2 className="text-2xl font-bold mb-4">Ready to Try GuildForger?</h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-              See for yourself why communities are switching. Start free with no
-              credit card required and experience the best roleplay platform built specifically for collaborative storytelling.
+              See for yourself why guilds are switching. Start free with no
+              credit card required and experience the difference.
             </p>
             <NotifyCtaLink
-              className="inline-flex items-center justify-center rounded-md bg-primary px-8 py-4 text-base font-semibold text-primary-foreground shadow-sm hover:bg-primary/90 transition-colors"
+              className="inline-flex items-center justify-center rounded-md bg-primary px-8 py-4 text-base font-semibold text-primary-foreground shadow-sm hover:bg-primary/90 transition-colors btn-glow"
             >
               Start Free Today
             </NotifyCtaLink>

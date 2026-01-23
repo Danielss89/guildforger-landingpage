@@ -20,25 +20,25 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Roleplay Forum Software - Create Organized RP Communities | GuildForger",
+  title: "Guild Forums - Organized Discussion Boards for Gaming Communities | GuildForger",
   description:
-    "Build professional roleplay forums with IC/OOC separation, granular permissions, rich text editing, and thread tracking. The best forum software for roleplay communities.",
+    "Build organized guild forums with role-based permissions, announcement boards, strategy guides, and member discussions. The best forum software for gaming guilds.",
   keywords: [
-    "roleplay forum software",
-    "rp forum builder",
-    "roleplay community forums",
-    "ic ooc forum",
-    "roleplay forum hosting",
-    "forum based roleplay",
-    "roleplay forum platform",
+    "guild forum software",
+    "gaming community forums",
+    "guild discussion boards",
+    "mmo guild forums",
+    "esports team forums",
+    "clan forum platform",
+    "guild announcement board",
   ],
   alternates: {
     canonical: "https://guildforger.online/features/forums",
   },
   openGraph: {
-    title: "Roleplay Forum Software - Built for Storytellers",
+    title: "Guild Forums - Built for Gaming Communities",
     description:
-      "Create organized roleplay forums with IC/OOC separation, permissions, and rich editing. Perfect for any roleplay community.",
+      "Create organized guild forums with permissions, announcements, and strategy guides. Perfect for any gaming guild.",
     type: "website",
   },
 };
@@ -48,37 +48,37 @@ const benefits = [
     icon: FolderTree,
     title: "Unlimited Categories & Boards",
     description:
-      "Organize your community with nested categories, boards, and subforums. Create dedicated spaces for different locations, storylines, or member groups. Unlike generic forum software, GuildForger lets you structure your forums to match your world's geography, factions, or timeline - creating an intuitive navigation experience that draws players deeper into your setting.",
+      "Organize your guild with nested categories, boards, and subforums. Create dedicated spaces for announcements, strategy discussions, recruitment, and social chat. Structure your forums to match your guild's divisions, game modes, or raid teams - creating intuitive navigation for all members.",
   },
   {
     icon: Users,
-    title: "IC & OOC Separation",
+    title: "Role-Based Access",
     description:
-      "Keep in-character roleplay separate from out-of-character discussions. This fundamental separation helps members find what they need and maintain immersion during scenes. Designate forums as IC-only, OOC-only, or mixed, and let players mentally switch between storytelling mode and social mode without confusion.",
+      "Control forum access by guild rank. Officers can discuss leadership matters privately, while public recruitment forums attract new members. Create rank-restricted areas for raiders, PvP teams, or specific game divisions. Members see only what they should see.",
   },
   {
     icon: Shield,
     title: "Granular Permissions",
     description:
-      "Control who can view, post, and moderate each forum with precision. Create private areas for staff planning, approved member sections for vetted roleplayers, or faction-restricted zones for in-world secrecy. Permissions cascade naturally through your hierarchy while allowing overrides where needed.",
+      "Control who can view, post, and moderate each forum with precision. Create private areas for officer planning, member-only spaces for guild discussions, or public forums for recruitment. Permissions cascade through your rank hierarchy while allowing overrides where needed.",
   },
   {
     icon: Sparkles,
     title: "Rich Text Editor",
     description:
-      "Format posts with bold, italic, headers, quotes, and more. Embed images, create character dialogue formatting with custom colors, and bring your collaborative writing to life. The editor supports templates for consistent post formatting across your community, making it easy to maintain a polished, professional look.",
+      "Format posts with bold, italic, headers, quotes, and more. Embed images, create strategy diagrams, and share boss guides with proper formatting. The editor supports templates for consistent formatting across your guild's documentation.",
   },
   {
     icon: Clock,
     title: "Thread Tracking & Notifications",
     description:
-      "Never lose track of active threads across your forum. See unread posts at a glance, subscribe to threads you care about, and receive notifications when someone replies to your scenes. Track which characters are involved in which threads and maintain awareness of your community's storytelling activity.",
+      "Never miss important guild discussions. See unread posts at a glance, subscribe to threads you care about, and receive notifications when someone replies. Track which topics need officer attention and maintain awareness of guild activity.",
   },
   {
     icon: Lock,
-    title: "Private Threads & Scenes",
+    title: "Private Officer Discussions",
     description:
-      "Create invitation-only threads for private roleplay scenes between specific characters. Perfect for sensitive storylines, one-on-one romantic plots, or secretive in-world meetings. Private threads remain invisible to non-participants while still being moderated by staff when necessary.",
+      "Create officer-only threads for sensitive guild matters. Perfect for discussing promotions, addressing member issues, or planning surprise events. Private threads remain invisible to regular members while allowing leadership collaboration.",
   },
 ];
 
@@ -87,96 +87,96 @@ const howItWorks = [
     step: "1",
     title: "Design Your Forum Structure",
     description:
-      "Start by mapping your world to your forum layout. Create top-level categories for major regions, storyline arcs, or community sections. Within each category, add boards for specific locations or topics. Nest subforums to create detailed hierarchies - a kingdom category might contain city boards, which contain district subforums. This mirror of your world's structure helps players navigate intuitively and discover new areas to explore.",
+      "Start by mapping your guild's needs to your forum layout. Create top-level categories for major topics: Announcements, Strategy & Guides, Recruitment, Social, and Officer sections. Within each category, add boards for specific topics. A raid guild might have separate forums for each raid tier or boss.",
   },
   {
     step: "2",
     title: "Configure Permissions & Access",
     description:
-      "Define who can access each forum based on member groups, character approvals, or special permissions. Create public areas visible to guests for recruitment, member-only spaces for active roleplay, staff areas for planning and moderation, and faction-restricted zones for in-world secrecy. Set posting requirements, approval workflows, and moderation rules for each section.",
+      "Define who can access each forum based on guild rank. Create public areas visible to guests for recruitment, member-only spaces for guild discussions, officer areas for leadership coordination, and raid-team forums for progression groups. Set posting requirements and moderation rules for each section.",
   },
   {
     step: "3",
     title: "Establish Posting Guidelines",
     description:
-      "Set up post templates, minimum word counts, and formatting standards for different forum areas. IC forums might require character headers and third-person narrative, while OOC areas allow casual discussion. Create sticky threads with rules and lore summaries. Pin important announcements and world-building resources where they are most relevant.",
+      "Set up post templates and formatting standards for different forum areas. Strategy forums might require specific formatting for guides. Recruitment threads can have application templates. Pin important rules, loot policies, and raid schedules where they're most relevant.",
   },
   {
     step: "4",
-    title: "Launch & Grow Your Community",
+    title: "Launch & Populate Content",
     description:
-      "Invite your founding members and start creating content. Staff can seed locations with descriptive opening posts. Launch plot hooks that draw characters to specific areas. As activity grows, add new forums for emerging storylines, archive completed arcs, and reorganize based on community needs. Your forum structure evolves with your world.",
+      "Invite your officers and start creating foundational content. Post guild rules, loot distribution policies, and strategy guides. Create sticky threads with important information. As activity grows, add new forums for emerging needs, archive old content, and reorganize based on guild evolution.",
   },
   {
     step: "5",
     title: "Monitor & Moderate",
     description:
-      "Use moderation tools to maintain community standards. Review new posts, manage reported content, and keep discussions on track. Activity dashboards show which forums are thriving and which need attention. Automated tools flag potential issues while preserving the human touch that text-based roleplay communities value.",
+      "Use moderation tools to maintain community standards. Review new posts, manage reported content, and keep discussions productive. Activity dashboards show which forums are active and which need attention. Automated tools flag potential issues while preserving community culture.",
   },
 ];
 
 const proTips = [
   {
-    title: "Mirror Your World's Geography",
+    title: "Create Strategy Archives",
     description:
-      "Structure your forums to match your setting's layout. Players can mentally map the forum structure to the in-world geography, making navigation intuitive. A fantasy kingdom's forums might follow the structure: Capital City > Noble District > Palace Grounds, letting players explore your world through your forum hierarchy.",
+      "Keep boss guides and strategy discussions organized by raid tier or game mode. When new content releases, you'll have a natural place for new guides while preserving old strategies for reference or returning players.",
   },
   {
-    title: "Use Descriptive Forum Headers",
+    title: "Use Announcement Templates",
     description:
-      "Each forum and subforum can have a descriptive header that appears at the top. Use these to set the scene - describe the atmosphere, typical inhabitants, and current events of each location. This passive world-building enriches every visit to that forum.",
+      "Create templates for recurring announcements - raid schedules, DKP updates, recruitment status. Consistent formatting helps members quickly find the information they need without reading every post.",
   },
   {
-    title: "Create Template Threads",
+    title: "Pin Important Resources",
     description:
-      "Pin thread templates in each forum showing expected formatting. Include placeholders for character names, locations, time of day, and open/closed status. Consistent formatting across threads makes it easier for members to find partners and join scenes.",
+      "Pin guild rules, loot policies, contact information, and essential resources at the top of relevant forums. New members should be able to find everything they need without asking in chat.",
   },
   {
-    title: "Archive Thoughtfully",
+    title: "Archive Completed Content",
     description:
-      "Completed threads contain valuable history. Archive them in organized sections where players can revisit old storylines. Some communities organize archives by timeline, others by participating characters. This preserved history becomes part of your world's shared memory.",
+      "Move outdated guides, completed recruitment threads, and old announcements to archive sections. This keeps active forums clean while preserving guild history for reference.",
   },
 ];
 
 const useCases = [
   {
-    genre: "Fantasy Roleplay",
+    genre: "MMO Raid Guilds",
     examples: [
-      "Kingdom forums divided by regions and territories",
-      "Guild halls with member-only access",
-      "Taverns and inns for casual character meetings",
-      "Wilderness areas for adventure threads",
-      "Palace sections restricted to noble characters",
+      "Raid announcements and scheduling",
+      "Boss strategy guides by tier",
+      "Class and role discussions",
+      "Loot council and DKP records",
+      "Officer planning forums",
     ],
   },
   {
-    genre: "Science Fiction",
+    genre: "Esports Teams",
     examples: [
-      "Space stations with docking bays and command centers",
-      "Planetary colonies organized by settlement",
-      "Starship forums for crew-based roleplay",
-      "Faction headquarters for political intrigue",
-      "Research facilities with restricted access",
+      "Match schedules and results",
+      "VOD review and analysis threads",
+      "Team roster and tryout forums",
+      "Strategy and meta discussions",
+      "Sponsor and management sections",
     ],
   },
   {
-    genre: "Modern & Urban",
+    genre: "Gaming Clans",
     examples: [
-      "City districts and neighborhoods",
-      "Workplace forums for office or school settings",
-      "Residential areas for slice-of-life threads",
-      "Underground locations for criminal elements",
-      "Event venues for special occasions",
+      "Game-specific division forums",
+      "Recruitment and applications",
+      "Event planning and coordination",
+      "General discussion and social",
+      "Leadership and admin sections",
     ],
   },
   {
-    genre: "Fandom & Canon",
+    genre: "Multi-Game Communities",
     examples: [
-      "Location boards matching canon settings",
-      "Era-specific forums for time-travel plots",
-      "AU sections for alternate universe scenarios",
-      "Character-type forums for species or factions",
-      "Episode or arc-based organizational structures",
+      "Separate forums per game",
+      "Cross-game community events",
+      "Division leader coordination",
+      "New game launch discussions",
+      "Community-wide announcements",
     ],
   },
 ];
@@ -188,19 +188,19 @@ const relatedLinks = [
     description: "Complement your forums with instant messaging",
   },
   {
-    title: "Character Sheets",
-    href: "/features/character-sheets",
-    description: "Create detailed character profiles",
+    title: "Event Scheduling",
+    href: "/features",
+    description: "Coordinate raids and events with your guild",
   },
   {
-    title: "Quest System",
-    href: "/features/quests",
-    description: "Add structured adventures to your forums",
+    title: "Virtual Economy",
+    href: "/features/economy",
+    description: "Add DKP or custom currencies to your guild",
   },
   {
-    title: "Fantasy Roleplay",
-    href: "/use-cases/fantasy-roleplay",
-    description: "Build your fantasy world",
+    title: "MMO Guild Platform",
+    href: "/use-cases/mmo-guild",
+    description: "See how MMO guilds use GuildForger",
   },
 ];
 
@@ -215,9 +215,9 @@ export default function ForumsFeaturePage() {
   const webPageJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "Roleplay Forum Software",
+    name: "Guild Forum Software",
     description:
-      "Build professional roleplay forums with IC/OOC separation, granular permissions, rich text editing, and thread tracking.",
+      "Build organized guild forums with role-based permissions, announcement boards, strategy guides, and member discussions.",
     url: "https://guildforger.online/features/forums",
     isPartOf: {
       "@type": "WebSite",
@@ -233,7 +233,7 @@ export default function ForumsFeaturePage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(webPageJsonLd) }}
       />
       <Header />
-      <main className="py-20 lg:py-32">
+      <main className="pt-32 pb-20">
         {/* Breadcrumbs */}
         <div className="mx-auto max-w-7xl px-6 lg:px-8">
           <Breadcrumbs items={breadcrumbs} />
@@ -248,25 +248,25 @@ export default function ForumsFeaturePage() {
               </div>
             </div>
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl mb-6">
-              Roleplay Forum Software{" "}
-              <span className="gradient-text">Built for Storytellers</span>
+              Guild Forums{" "}
+              <span className="gradient-text">Built for Gaming Communities</span>
             </h1>
             <p className="text-xl text-muted-foreground leading-relaxed mb-6">
-              Create organized, immersive forums designed specifically for roleplay communities.
-              Separate IC and OOC content, manage permissions with precision, and give your writers the
-              perfect space to tell epic stories together.
+              Create organized, structured forums designed specifically for gaming guilds.
+              Separate announcements from discussions, control access by rank, and give your
+              members the perfect space to coordinate and connect.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
-              Forum-based roleplay has been the foundation of text-based collaborative storytelling for decades.
-              Unlike chat-based platforms where messages scroll away, forums preserve every post as a permanent
-              chapter in your community&apos;s ongoing narrative. GuildForger&apos;s roleplay forum software takes this
-              proven format and enhances it with modern features purpose-built for collaborative writers.
+              While Discord is great for quick chat, important information gets buried in the scroll.
+              Forums preserve strategy guides, loot policies, and guild announcements where members
+              can actually find them. GuildForger&apos;s guild forums combine permanent, organized
+              content with the structure serious guilds need.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              Whether you are running a sprawling fantasy kingdom, a gritty urban setting, a far-future space opera,
-              or a fandom-based community, our RP forum builder provides the organizational tools you need. Create
-              forums that mirror your world&apos;s structure, enforce posting standards that maintain quality, and build
-              a community archive that grows richer with every thread.
+              Whether you&apos;re running an MMO raid guild, an esports team, a competitive clan,
+              or a multi-game community, our forum software provides the organizational tools you need.
+              Create forums that match your guild&apos;s structure, enforce posting standards, and build
+              a knowledge base that helps members succeed.
             </p>
             <div className="mt-10 flex flex-col sm:flex-row justify-center gap-4">
               <NotifyCtaButton size="lg">
@@ -277,7 +277,7 @@ export default function ForumsFeaturePage() {
                 href="/features"
                 className="inline-flex items-center justify-center rounded-md border px-6 py-3 text-sm font-semibold hover:bg-muted transition-colors"
               >
-                Explore All Roleplay Features
+                Explore All Guild Features
               </Link>
             </div>
           </div>
@@ -288,11 +288,11 @@ export default function ForumsFeaturePage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight">
-                Everything Your Roleplay Forum Needs
+                Everything Your Guild Forum Needs
               </h2>
               <p className="mt-4 text-muted-foreground">
-                Purpose-built features that make running a roleplay community easier than ever.
-                No workarounds, no plugins - just tools designed for collaborative storytelling.
+                Purpose-built features that make running a guild forum easier than ever.
+                No workarounds, no plugins - just tools designed for gaming communities.
               </p>
             </div>
 
@@ -320,11 +320,11 @@ export default function ForumsFeaturePage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center mb-12">
               <h2 className="text-3xl font-bold tracking-tight">
-                How to Build Your Roleplay Forum
+                How to Build Your Guild Forum
               </h2>
               <p className="mt-4 text-muted-foreground">
-                Get your roleplay forums up and running in minutes. Follow these steps to create
-                an organized, immersive space for your community.
+                Get your guild forums up and running in minutes. Follow these steps to create
+                an organized, effective space for your community.
               </p>
             </div>
 
@@ -355,7 +355,7 @@ export default function ForumsFeaturePage() {
                 Pro Tips for Forum Success
               </h2>
               <p className="mt-4 text-muted-foreground">
-                Best practices from experienced roleplay community administrators.
+                Best practices from experienced guild leaders and officers.
               </p>
             </div>
 
@@ -381,10 +381,10 @@ export default function ForumsFeaturePage() {
                 <Target className="h-8 w-8 text-primary" />
               </div>
               <h2 className="text-3xl font-bold tracking-tight">
-                Forum Structures for Every Genre
+                Forum Structures for Every Guild Type
               </h2>
               <p className="mt-4 text-muted-foreground">
-                See how different roleplay communities organize their forums to match their settings.
+                See how different gaming communities organize their forums to match their needs.
               </p>
             </div>
 
@@ -417,28 +417,26 @@ export default function ForumsFeaturePage() {
                 <BookOpen className="h-8 w-8 text-primary" />
               </div>
               <h2 className="text-3xl font-bold tracking-tight text-center mb-8">
-                Why Forum-Based Roleplay Endures
+                Why Guild Forums Still Matter
               </h2>
               <div className="prose prose-lg dark:prose-invert mx-auto">
                 <p className="text-muted-foreground">
-                  In an age of instant messaging and social media, forum-based roleplay continues to thrive
-                  because it offers something unique: permanence and depth. Every post becomes a permanent
-                  part of your world&apos;s history. Writers can take time to craft thoughtful responses without
-                  the pressure of real-time chat. Threads can span weeks or months, allowing complex
-                  storylines to develop organically.
+                  In an age of Discord and instant messaging, guild forums serve a purpose that
+                  chat cannot: permanence and organization. Important announcements don&apos;t get
+                  lost in chat scroll. Strategy guides stay organized and searchable. Loot policies
+                  and guild rules live where members can actually find them.
                 </p>
                 <p className="text-muted-foreground">
-                  The structured nature of forums also encourages higher-quality writing. Post length
-                  requirements, formatting standards, and the visible archive of past work all motivate
-                  writers to produce their best. New members can read through old threads to understand
-                  the community&apos;s tone and expectations before jumping in.
+                  Forums also provide structure that helps guilds operate efficiently. Recruitment
+                  applications can follow templates. Strategy discussions stay organized by topic.
+                  Officer conversations happen privately without cluttering general chat. New members
+                  can browse existing content to learn guild culture before asking questions.
                 </p>
                 <p className="text-muted-foreground">
-                  Perhaps most importantly, forums create a sense of place. When your community&apos;s forums
-                  mirror your world&apos;s geography, visiting a forum feels like visiting that location.
-                  Players develop familiarity with the structure, favorite spots emerge, and the forum
-                  itself becomes part of the shared imaginative space. This is something chat platforms
-                  simply cannot replicate.
+                  The best guilds use both chat and forums, each for their strengths. Discord for
+                  real-time coordination during raids. Forums for the persistent information that
+                  makes a guild run smoothly. GuildForger brings both together in one platform,
+                  so you don&apos;t have to manage multiple services.
                 </p>
               </div>
             </div>
@@ -473,11 +471,11 @@ export default function ForumsFeaturePage() {
           <div className="mx-auto max-w-7xl px-6 lg:px-8">
             <div className="mx-auto max-w-2xl text-center">
               <h2 className="text-3xl font-bold tracking-tight text-primary-foreground">
-                Ready to Build Your Roleplay Forum?
+                Ready to Build Your Guild Forum?
               </h2>
               <p className="mt-6 text-lg text-primary-foreground/80">
-                Join thousands of communities using GuildForger for their roleplay forums.
-                Start free and upgrade as you grow.
+                Join guilds using GuildForger for organized, effective communication.
+                Start free and upgrade as your guild grows.
               </p>
               <div className="mt-10">
                 <NotifyCtaButton

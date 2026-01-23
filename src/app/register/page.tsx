@@ -5,13 +5,13 @@ import { RegisterForm } from "@/components/register-form";
 import { Sparkles, Shield, Zap, Users } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Create Your Roleplay Community",
+  title: "Create Your Guild Community",
   description:
-    "Sign up for GuildForger and start building your online roleplay community today. Create forums, character sheets, quests, and more - all for free.",
+    "Sign up for GuildForger and start building your online guild community today. Create forums, character sheets, quests, and more - all for free.",
   openGraph: {
-    title: "Create Your Roleplay Community | GuildForger",
+    title: "Create Your Guild Community | GuildForger",
     description:
-      "Sign up for GuildForger and start building your online roleplay community today. Create forums, character sheets, quests, and more - all for free.",
+      "Sign up for GuildForger and start building your online guild community today. Create forums, character sheets, quests, and more - all for free.",
   },
 };
 
@@ -24,7 +24,7 @@ const benefits = [
   {
     icon: Users,
     title: "Unlimited Members",
-    description: "Invite as many players as you want to join your roleplay world at no extra cost.",
+    description: "Invite as many players as you want to join your guild world at no extra cost.",
   },
   {
     icon: Shield,
@@ -49,7 +49,7 @@ export default function RegisterPage() {
                   </div>
                   <h1 className="text-2xl font-bold">Create Your World</h1>
                   <p className="text-muted-foreground mt-2">
-                    Fill in the details below to get started with your roleplay community
+                    Fill in the details below to get started with your guild community
                   </p>
                 </div>
 
@@ -72,10 +72,10 @@ export default function RegisterPage() {
             <div className="order-1 lg:order-2 lg:sticky lg:top-32">
               <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-4">
                 Start Building Your{" "}
-                <span className="gradient-text">Roleplay Community</span>
+                <span className="gradient-text">Guild Community</span>
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
-                Join thousands of community creators who have brought their roleplay visions to life
+                Join thousands of community creators who have brought their guild visions to life
                 with GuildForger&apos;s powerful yet easy-to-use platform for building immersive
                 online worlds.
               </p>

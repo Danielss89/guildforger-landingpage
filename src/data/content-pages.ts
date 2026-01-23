@@ -335,8 +335,8 @@ export const useCases: Record<string, ContentPage> = {
   "larp-organization": {
     slug: "larp-organization",
     title: "LARP Organization Platform - Manage Your Live Action Group",
-    description: "Manage LARP organizations with GuildForger. Event coordination, character registration, faction management, and player engagement for live action roleplay.",
-    keywords: ["larp organization", "larp group", "live action roleplay", "larp event", "larp management"],
+    description: "Manage LARP organizations with GuildForger. Event coordination, character registration, faction management, and player engagement for live action guild.",
+    keywords: ["larp organization", "larp group", "live action guild", "larp event", "larp management"],
     content: [
       {
         type: "intro",

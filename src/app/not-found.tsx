@@ -9,7 +9,7 @@ import { Home, ArrowRight, Sparkles, BookOpen, HelpCircle, Map } from "lucide-re
 export const metadata: Metadata = {
   title: "Page Not Found - GuildForger",
   description:
-    "The page you're looking for doesn't exist. Return to GuildForger and continue building your online roleplay community.",
+    "The page you're looking for doesn't exist. Return to GuildForger and continue building your online guild community.",
   robots: {
     index: false,
     follow: true,

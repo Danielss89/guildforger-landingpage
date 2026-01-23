@@ -24,7 +24,7 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
       {
         question: "What is GuildForger?",
         answer:
-          "GuildForger is an all-in-one platform for creating and managing online roleplay communities. It provides forums, real-time chat, character sheets, quests, virtual economies, inventory systems, and more - everything you need to run text-based roleplay games without cobbling together multiple tools or writing code.",
+          "GuildForger is an all-in-one platform for creating and managing gaming guilds and communities. It provides forums, real-time chat, roster management, event scheduling, DKP systems, member progression, and more - everything you need to run a guild without cobbling together multiple tools or bots.",
         relatedLink: {
           text: "Read about the GuildForger team",
           href: "/about",
@@ -33,12 +33,12 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
       {
         question: "Who is GuildForger for?",
         answer:
-          "GuildForger is designed for anyone who wants to create or join online roleplay communities. This includes GM/DMs running games, community administrators, writers who enjoy collaborative fiction, tabletop enthusiasts moving online, and players looking for organized roleplay experiences. Whether you're running a small friend group or a large public community, GuildForger scales to your needs.",
+          "GuildForger is designed for anyone running a gaming community. This includes MMO raid guilds, esports teams, competitive gaming clans, multi-game organizations, tabletop RPG groups, and LARP organizations. Whether you're running a small friend group or a large public guild, GuildForger scales to your needs.",
       },
       {
         question: "Is GuildForger free?",
         answer:
-          "Yes! GuildForger offers a free Starter tier that includes all essential features for running a roleplay community. This includes forums, chat, character sheets, and basic game systems. Premium tiers (Pro and Enterprise) unlock advanced features like custom domains, priority support, larger storage, and additional customization options.",
+          "Yes! GuildForger offers a free Starter tier that includes all essential features for running a guild. This includes forums, chat, basic event scheduling, and member management. Premium tiers (Pro and Enterprise) unlock advanced features like custom domains, priority support, larger storage, and additional customization options.",
         relatedLink: {
           text: "See GuildForger pricing plans",
           href: "/#pricing",
@@ -47,7 +47,7 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
       {
         question: "How is GuildForger different from Discord?",
         answer:
-          "Discord is a general chat platform that roleplayers have adapted for their needs, but it wasn't designed for RP. GuildForger is purpose-built for roleplay communities with native support for character sheets, persistent forums, IC/OOC separation, virtual economies, quest systems, and organized storytelling tools. No bots to configure, no workarounds needed.",
+          "Discord is great for real-time chat and voice, but important information gets buried in the scroll. GuildForger is purpose-built for guilds with native support for persistent forums, DKP tracking, roster management, event scheduling, and member progression. No bots to configure, no workarounds needed - everything works together seamlessly.",
         relatedLink: {
           text: "Read the GuildForger vs Discord comparison",
           href: "/alternatives/discord-alternative",
@@ -59,32 +59,32 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
     category: "Getting Started",
     items: [
       {
-        question: "How do I create a community?",
+        question: "How do I create a guild?",
         answer:
-          "Creating a community takes just a few minutes. Sign up for a free account, click 'Create Community', choose your community name and theme, and you're ready to start building. You can customize your forums, set up character templates, configure game systems, and invite members right away.",
+          "Creating a guild takes just a few minutes. Sign up for a free account, click 'Create Guild', choose your guild name and theme, and you're ready to start building. You can customize your forums, set up ranks, configure event scheduling, and invite members right away.",
         relatedLink: {
-          text: "Start your free roleplay community",
+          text: "Start your free guild",
           href: "/register",
         },
       },
       {
         question: "Do I need coding skills to use GuildForger?",
         answer:
-          "Not at all! GuildForger is designed for everyone, regardless of technical background. Everything is configured through an intuitive visual interface - create forums, set up economies, design character sheets, and customize your community's appearance without writing a single line of code.",
+          "Not at all! GuildForger is designed for everyone, regardless of technical background. Everything is configured through an intuitive visual interface - create forums, set up DKP systems, design member profiles, and customize your guild's appearance without writing a single line of code.",
       },
       {
         question: "Can I migrate from another platform?",
         answer:
-          "Yes, we offer migration assistance for communities moving from other platforms like Jcink, ProBoards, or custom forums. Contact our support team and we'll help you transfer your content, user accounts, and data to make the transition as smooth as possible.",
+          "Yes, we offer migration assistance for guilds moving from other platforms like Discord, Guilded, Enjin, or spreadsheets. Contact our support team and we'll help you transfer your content, member accounts, and data to make the transition as smooth as possible.",
         relatedLink: {
-          text: "Compare roleplay platforms",
+          text: "Compare guild platforms",
           href: "/alternatives",
         },
       },
       {
-        question: "How do I invite members to my community?",
+        question: "How do I invite members to my guild?",
         answer:
-          "You can share your community's unique link directly, or use the built-in invitation system to send email invites. You control whether your community is open (anyone can join), requires approval, or is invite-only. Member management tools let you set roles, permissions, and access levels.",
+          "You can share your guild's unique link directly, or use the built-in invitation system to send email invites. You control whether your guild is open (anyone can join), requires approval, or is invite-only. Member management tools let you set ranks, permissions, and access levels.",
       },
     ],
   },
@@ -92,33 +92,33 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
     category: "Features & Functionality",
     items: [
       {
-        question: "What are character sheets?",
+        question: "How does the DKP system work?",
         answer:
-          "Character sheets are customizable profiles where players store information about their roleplay characters - name, appearance, personality, backstory, abilities, stats, and more. Community admins create templates that define what fields are available. Sheets can include text, images, stats, and custom fields tailored to your setting.",
+          "GuildForger supports multiple loot distribution systems including DKP, EPGP, and loot council. Members earn points through raid attendance and guild activities. Officers can configure point values, decay rates, and spending rules. Full history and reports help maintain transparency.",
         relatedLink: {
-          text: "View character sheet features",
+          text: "View DKP features",
           href: "/features",
         },
       },
       {
-        question: "How does the virtual economy work?",
+        question: "How does event scheduling work?",
         answer:
-          "You can create custom currencies with your own names (gold, credits, gems, etc.). Players earn currency through activities, quest completion, or purchases. They spend it in your shops on items that go into their inventory. You control pricing, stock, item effects, and how currency flows through your community.",
+          "Create events with date, time, description, and role requirements (tanks, healers, DPS, etc.). Members sign up with their attendance status and preferred roles. Officers see at a glance who's coming and can manage the roster. Automatic reminders help ensure good turnout.",
       },
       {
-        question: "What are quests?",
+        question: "What is member progression?",
         answer:
-          "Quests are structured activities or story arcs that players can participate in. They can have objectives, time limits, difficulty levels, and rewards. GMs use quests to organize storylines, while players track their progress and earn rewards upon completion. Perfect for both casual activities and epic campaigns.",
+          "Members earn points through guild activities - attending events, posting in forums, helping other members. These points drive automatic rank-ups, unlock achievements, and determine member tiers. You can customize ranks, badges, and what each level unlocks.",
       },
       {
-        question: "Can I use dice or game mechanics?",
+        question: "Can I create custom currencies?",
         answer:
-          "Yes! GuildForger supports integrated dice rolling for systems that use random chance. You can set up custom dice formulas, skill checks, and combat systems. Whether you prefer freeform storytelling or structured mechanics like D&D-style rolls, you can configure your community's approach.",
+          "Yes! Create currencies with your own names - DKP, guild coins, points, or whatever fits your guild. Members earn currency through attendance and activities. Use it for loot bidding, shop rewards, or any other purpose you design.",
       },
       {
         question: "Is there real-time chat?",
         answer:
-          "Yes, GuildForger includes real-time chat channels alongside persistent forums. Use chat for quick IC interactions, OOC planning, or community socializing. Chat and forums are integrated, so you can easily reference or link between them.",
+          "Yes, GuildForger includes real-time chat channels alongside persistent forums. Use chat for raid coordination, voice alternative, or general socializing. Chat and forums are integrated, so you can easily reference or link between them.",
       },
     ],
   },
@@ -128,17 +128,17 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
       {
         question: "Can I use my own domain name?",
         answer:
-          "Yes! Pro and Enterprise plans include custom domain support. You can use your own domain (e.g., myworld.com) or a free subdomain of ours (e.g., myworld.guildforger.online). We handle all the technical DNS setup and SSL certificates for you.",
+          "Yes! Pro and Enterprise plans include custom domain support. You can use your own domain (e.g., myguild.com) or a free subdomain of ours (e.g., myguild.guildforger.online). We handle all the technical DNS setup and SSL certificates for you.",
       },
       {
         question: "How much can I customize the appearance?",
         answer:
-          "Extensively. Choose from pre-built themes or customize colors, fonts, layouts, and branding to match your world. Upload custom banners, logos, and background images. Pro users get additional customization options including CSS access for pixel-perfect control.",
+          "Extensively. Choose from pre-built themes or customize colors, fonts, layouts, and branding to match your guild. Upload custom banners, logos, and background images. Pro users get additional customization options including CSS access for pixel-perfect control.",
       },
       {
         question: "Can I control who sees what content?",
         answer:
-          "Absolutely. GuildForger has granular permission controls. Set forums, chat channels, and features to be visible to everyone, logged-in members, specific roles, or individual users. Perfect for separating IC and OOC areas, creating private staff sections, or gating content for different member levels.",
+          "Absolutely. GuildForger has granular permission controls. Set forums, chat channels, and features to be visible to everyone, logged-in members, specific ranks, or individual users. Perfect for separating officer discussions, raid team sections, or gating content by rank.",
       },
     ],
   },
@@ -146,19 +146,19 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
     category: "Security & Privacy",
     items: [
       {
-        question: "Is my community data safe?",
+        question: "Is my guild data safe?",
         answer:
-          "Yes. Each community is completely isolated using enterprise-grade security (PostgreSQL Row-Level Security). Your data is encrypted at rest and in transit. We perform daily automated backups and maintain high availability. We never sell or share your data with third parties.",
+          "Yes. Each guild is completely isolated using enterprise-grade security (PostgreSQL Row-Level Security). Your data is encrypted at rest and in transit. We perform daily automated backups and maintain high availability. We never sell or share your data with third parties.",
       },
       {
-        question: "Who owns the content in my community?",
+        question: "Who owns the content in my guild?",
         answer:
-          "You and your members retain ownership of all content created in your community. GuildForger provides the platform, but your stories, characters, and creative works remain yours. You can export your data at any time.",
+          "You and your members retain ownership of all content created in your guild. GuildForger provides the platform, but your guides, strategies, and creative works remain yours. You can export your data at any time.",
       },
       {
         question: "What moderation tools are available?",
         answer:
-          "Community admins have full moderation capabilities: warning systems, temporary/permanent bans, content removal, IP tracking, post approval queues, and audit logs. You can also appoint moderators with customizable permission levels.",
+          "Guild admins have full moderation capabilities: warning systems, temporary/permanent bans, content removal, IP tracking, post approval queues, and audit logs. You can also appoint officers with customizable permission levels.",
       },
     ],
   },
@@ -176,12 +176,12 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
           "Yes! We offer a 14-day free trial of Pro features. No credit card required to start. Experience the full feature set before deciding. If Pro isn't for you, simply continue using the free Starter plan with no pressure or payment.",
       },
       {
-        question: "Where can I learn more about roleplay terminology?",
+        question: "Can I request new features?",
         answer:
-          "Check out our Roleplay Glossary for definitions of common terms like IC, OOC, literate RP, godmodding, metagaming, and more. It's a great resource for newcomers to online roleplay.",
+          "Absolutely! We actively develop GuildForger based on guild leader feedback. Submit feature requests through our feedback portal and vote on suggestions from other users. The most requested features get prioritized in our development roadmap.",
         relatedLink: {
-          text: "Read the roleplay terminology glossary",
-          href: "/glossary",
+          text: "Contact us with feedback",
+          href: "/contact",
         },
       },
     ],
@@ -291,7 +291,7 @@ export default function FAQPage() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(breadcrumbSchema) }}
       />
       <Header />
-      <main className="py-16 lg:py-24">
+      <main className="pt-32 pb-20">
         <div className="mx-auto max-w-4xl px-6 lg:px-8">
           {/* Breadcrumb */}
           <nav className="mb-8 text-sm text-muted-foreground" aria-label="Breadcrumb">
@@ -313,8 +313,8 @@ export default function FAQPage() {
               Frequently Asked <span className="gradient-text">Questions</span>
             </h1>
             <p className="mt-6 text-xl text-muted-foreground max-w-2xl mx-auto">
-              Everything you need to know about GuildForger and online roleplay
-              communities. Can&apos;t find what you&apos;re looking for?{" "}
+              Everything you need to know about GuildForger and guild management.
+              Can&apos;t find what you&apos;re looking for?{" "}
               <Link href="/contact" className="text-primary hover:underline">
                 Contact us
               </Link>
@@ -371,13 +371,12 @@ export default function FAQPage() {
               Ready to Get Started?
             </h2>
             <p className="text-primary-foreground/80 mb-6 max-w-xl mx-auto">
-              Create your roleplay community today. Free to start, no credit card
-              required.
+              Create your guild today. Free to start, no credit card required.
             </p>
             <NotifyCtaLink
               className="inline-flex items-center justify-center rounded-md bg-white px-8 py-4 text-base font-semibold text-primary shadow-sm hover:bg-white/90 transition-colors"
             >
-              Create Your Community Free
+              Create Your Guild Free
             </NotifyCtaLink>
           </div>
 
@@ -386,21 +385,21 @@ export default function FAQPage() {
             <h2 className="text-lg font-semibold mb-4">Related Resources</h2>
             <div className="grid sm:grid-cols-2 gap-4">
               <Link
-                href="/glossary"
-                className="block p-4 rounded-xl border hover:border-primary transition-colors"
-              >
-                <h3 className="font-medium mb-1">Roleplay Terminology Glossary</h3>
-                <p className="text-sm text-muted-foreground">
-                  Learn common RP terms like IC, OOC, literate RP, and more
-                </p>
-              </Link>
-              <Link
                 href="/guides"
                 className="block p-4 rounded-xl border hover:border-primary transition-colors"
               >
-                <h3 className="font-medium mb-1">Community Building Guides</h3>
+                <h3 className="font-medium mb-1">Guild Management Guides</h3>
                 <p className="text-sm text-muted-foreground">
-                  Step-by-step tutorials for creating and managing communities
+                  Step-by-step tutorials for building and managing guilds
+                </p>
+              </Link>
+              <Link
+                href="/alternatives"
+                className="block p-4 rounded-xl border hover:border-primary transition-colors"
+              >
+                <h3 className="font-medium mb-1">Platform Comparisons</h3>
+                <p className="text-sm text-muted-foreground">
+                  See how GuildForger compares to Discord, Guilded, and more
                 </p>
               </Link>
             </div>

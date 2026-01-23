@@ -68,10 +68,10 @@ export default async function AlternativePage({ params }: PageProps) {
   ];
 
   const relatedLinks = [
-    { title: "Compare All Roleplay Platforms", href: "/alternatives", description: "See how GuildForger compares to other RP platforms" },
-    { title: "Start Your Roleplay Community", href: "/create-roleplay-community", description: "Launch your RP site today with free tools" },
-    { title: "Explore GuildForger Features", href: "/features", description: "View forums, character sheets, quests and more" },
-    { title: "Play-by-Post Roleplay Platform", href: "/play-by-post-roleplay", description: "Perfect for asynchronous forum-based RP" },
+    { title: "Compare All Platforms", href: "/alternatives", description: "See how GuildForger compares to other guild management platforms" },
+    { title: "Build Your Guild", href: "/guides/how-to-build-gaming-guild", description: "Step-by-step guide to building a successful gaming guild" },
+    { title: "Explore Features", href: "/features", description: "View DKP systems, recruitment tools, event scheduling and more" },
+    { title: "Guild Use Cases", href: "/use-cases", description: "See how different types of guilds use GuildForger" },
   ];
 
   return (

@@ -5,7 +5,7 @@ export const runtime = "edge";
 
 export async function GET(request: NextRequest) {
   const { searchParams } = new URL(request.url);
-  const title = searchParams.get("title") || "Create Immersive Roleplay Communities";
+  const title = searchParams.get("title") || "Create Immersive Guild Communities";
 
   return new ImageResponse(
     (

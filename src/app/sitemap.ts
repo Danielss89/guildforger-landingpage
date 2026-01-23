@@ -23,6 +23,18 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.9,
     },
     {
+      url: `${baseUrl}/features/forums`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/guides`,
+      lastModified: currentDate,
+      changeFrequency: "monthly",
+      priority: 0.85,
+    },
+    {
       url: `${baseUrl}/about`,
       lastModified: currentDate,
       changeFrequency: "monthly",
@@ -52,43 +64,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: currentDate,
       changeFrequency: "yearly",
       priority: 0.2,
-    },
-    // Keyword landing pages (high priority for SEO)
-    {
-      url: `${baseUrl}/guild-platform`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/guild-management-software`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/mmo-guild-tools`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/esports-team-platform`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/gaming-community-builder`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.95,
-    },
-    {
-      url: `${baseUrl}/discord-alternative-guilds`,
-      lastModified: currentDate,
-      changeFrequency: "monthly",
-      priority: 0.95,
     },
     // Comparison and alternatives pages
     {

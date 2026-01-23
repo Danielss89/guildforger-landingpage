@@ -6,7 +6,7 @@ import { Mail, MessageSquare, HelpCircle, Briefcase } from "lucide-react";
 export const metadata: Metadata = {
   title: "Contact Us - Get in Touch with GuildForger",
   description:
-    "Have a question about GuildForger? Contact our team for support, sales inquiries, partnerships, or feedback. We're here to help you build amazing roleplay communities.",
+    "Have a question about GuildForger? Contact our team for support, sales inquiries, partnerships, or feedback. We're here to help you build amazing gaming guilds.",
   alternates: {
     canonical: "https://guildforger.online/contact",
   },

@@ -20,10 +20,10 @@ export function RegisterForm() {
           id="siteName"
           required
           className="w-full rounded-lg border bg-background px-4 py-3 text-sm focus:outline-none focus:ring-2 focus:ring-primary"
-          placeholder="My Awesome Roleplay World"
+          placeholder="My Awesome Guild World"
         />
         <p className="text-xs text-muted-foreground mt-1.5">
-          This will be the name of your roleplay community
+          This will be the name of your guild community
         </p>
       </div>
 
