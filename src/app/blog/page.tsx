@@ -6,28 +6,28 @@ import { Breadcrumbs } from "@/components/breadcrumbs";
 import { getAllBlogPosts } from "@/data/blog-posts";
 
 export const metadata: Metadata = {
-  title: "Blog - WorldForger",
+  title: "Blog - GuildForger",
   description:
-    "Tips, guides, and insights for running successful roleplay communities. Learn about community management, storytelling, and the latest WorldForger features.",
+    "Tips, guides, and insights for running successful roleplay communities. Learn about community management, storytelling, and the latest GuildForger features.",
   keywords: [
     "roleplay blog",
     "roleplay community tips",
     "forum management",
     "roleplay guides",
-    "worldforger updates",
+    "guildforger updates",
     "play-by-post forum software",
     "pbp roleplay platform",
     "literate roleplay forum",
     "text-based rpg website builder",
   ],
   openGraph: {
-    title: "Blog - WorldForger",
+    title: "Blog - GuildForger",
     description:
       "Tips, guides, and insights for running successful roleplay communities.",
     type: "website",
   },
   alternates: {
-    canonical: "https://worldforger.online/blog",
+    canonical: "https://guildforger.online/blog",
   },
 };
 
@@ -59,7 +59,7 @@ const relatedLinks = [
   {
     title: "Use Cases",
     href: "/use-cases",
-    description: "Discover how WorldForger supports different roleplay styles.",
+    description: "Discover how GuildForger supports different roleplay styles.",
   },
 ];
 
@@ -69,19 +69,19 @@ export default function BlogPage() {
   const webPageJsonLd = {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    name: "WorldForger Blog",
+    name: "GuildForger Blog",
     description:
       "Tips, guides, and insights for running successful roleplay communities.",
-    url: "https://worldforger.online/blog",
+    url: "https://guildforger.online/blog",
     isPartOf: {
       "@type": "WebSite",
-      name: "WorldForger",
-      url: "https://worldforger.online",
+      name: "GuildForger",
+      url: "https://guildforger.online",
     },
     publisher: {
       "@type": "Organization",
-      name: "WorldForger",
-      url: "https://worldforger.online",
+      name: "GuildForger",
+      url: "https://guildforger.online",
     },
   };
 

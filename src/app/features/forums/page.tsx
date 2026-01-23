@@ -20,7 +20,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Roleplay Forum Software - Create Organized RP Communities | WorldForger",
+  title: "Roleplay Forum Software - Create Organized RP Communities | GuildForger",
   description:
     "Build professional roleplay forums with IC/OOC separation, granular permissions, rich text editing, and thread tracking. The best forum software for roleplay communities.",
   keywords: [
@@ -33,7 +33,7 @@ export const metadata: Metadata = {
     "roleplay forum platform",
   ],
   alternates: {
-    canonical: "https://worldforger.online/features/forums",
+    canonical: "https://guildforger.online/features/forums",
   },
   openGraph: {
     title: "Roleplay Forum Software - Built for Storytellers",
@@ -48,7 +48,7 @@ const benefits = [
     icon: FolderTree,
     title: "Unlimited Categories & Boards",
     description:
-      "Organize your community with nested categories, boards, and subforums. Create dedicated spaces for different locations, storylines, or member groups. Unlike generic forum software, WorldForger lets you structure your forums to match your world's geography, factions, or timeline - creating an intuitive navigation experience that draws players deeper into your setting.",
+      "Organize your community with nested categories, boards, and subforums. Create dedicated spaces for different locations, storylines, or member groups. Unlike generic forum software, GuildForger lets you structure your forums to match your world's geography, factions, or timeline - creating an intuitive navigation experience that draws players deeper into your setting.",
   },
   {
     icon: Users,
@@ -218,11 +218,11 @@ export default function ForumsFeaturePage() {
     name: "Roleplay Forum Software",
     description:
       "Build professional roleplay forums with IC/OOC separation, granular permissions, rich text editing, and thread tracking.",
-    url: "https://worldforger.online/features/forums",
+    url: "https://guildforger.online/features/forums",
     isPartOf: {
       "@type": "WebSite",
-      name: "WorldForger",
-      url: "https://worldforger.online",
+      name: "GuildForger",
+      url: "https://guildforger.online",
     },
   };
 
@@ -259,7 +259,7 @@ export default function ForumsFeaturePage() {
             <p className="text-lg text-muted-foreground leading-relaxed mb-6">
               Forum-based roleplay has been the foundation of text-based collaborative storytelling for decades.
               Unlike chat-based platforms where messages scroll away, forums preserve every post as a permanent
-              chapter in your community&apos;s ongoing narrative. WorldForger&apos;s roleplay forum software takes this
+              chapter in your community&apos;s ongoing narrative. GuildForger&apos;s roleplay forum software takes this
               proven format and enhances it with modern features purpose-built for collaborative writers.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
@@ -476,7 +476,7 @@ export default function ForumsFeaturePage() {
                 Ready to Build Your Roleplay Forum?
               </h2>
               <p className="mt-6 text-lg text-primary-foreground/80">
-                Join thousands of communities using WorldForger for their roleplay forums.
+                Join thousands of communities using GuildForger for their roleplay forums.
                 Start free and upgrade as you grow.
               </p>
               <div className="mt-10">

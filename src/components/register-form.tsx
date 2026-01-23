@@ -6,7 +6,7 @@ import { ArrowRight } from "lucide-react";
 export function RegisterForm() {
   return (
     <form
-      action="https://app.worldforger.online/api/register"
+      action="https://app.guildforger.online/api/register"
       method="POST"
       className="space-y-5"
     >

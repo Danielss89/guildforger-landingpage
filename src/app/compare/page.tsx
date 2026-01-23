@@ -6,15 +6,15 @@ import { NotifyCtaButton } from "@/components/notify-cta-button";
 import { Check, X, Minus, ArrowRight, ExternalLink } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Roleplay Platform Comparison - WorldForger vs Alternatives",
+  title: "Roleplay Platform Comparison - GuildForger vs Alternatives",
   description:
-    "Compare WorldForger to other roleplay platforms: RpNation, Discord, Myth-Weavers, RPG Crossing, Gamers Plane, OngoingWorlds, ProBoards, Jcink, and AI Roleplay. See features side-by-side.",
+    "Compare GuildForger to other roleplay platforms: RpNation, Discord, Myth-Weavers, RPG Crossing, Gamers Plane, OngoingWorlds, ProBoards, Jcink, and AI Roleplay. See features side-by-side.",
   keywords: [
     "roleplay platform comparison",
     "best roleplay platform",
     "roleplay forum comparison",
-    "worldforger vs discord",
-    "worldforger vs rpnation",
+    "guildforger vs discord",
+    "guildforger vs rpnation",
     "play by post platform comparison",
     "roleplay community software",
     "compare roleplay sites",
@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     "roleplay website features",
   ],
   openGraph: {
-    title: "Roleplay Platform Comparison - WorldForger vs Alternatives",
+    title: "Roleplay Platform Comparison - GuildForger vs Alternatives",
     description:
-      "Compare WorldForger to other roleplay platforms side-by-side. See which features each platform offers.",
+      "Compare GuildForger to other roleplay platforms side-by-side. See which features each platform offers.",
     type: "website",
   },
   alternates: {
-    canonical: "https://worldforger.online/compare",
+    canonical: "https://guildforger.online/compare",
   },
 };
 
@@ -50,7 +50,7 @@ interface FeatureCategory {
 }
 
 const platforms: Platform[] = [
-  { name: "WorldForger", slug: "worldforger", type: "dedicated" },
+  { name: "GuildForger", slug: "guildforger", type: "dedicated" },
   { name: "RpNation", slug: "rpnation-alternative", type: "dedicated" },
   { name: "Discord", slug: "discord-alternative", type: "chat" },
   { name: "Myth-Weavers", slug: "mythweavers-alternative", type: "dedicated" },
@@ -70,7 +70,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Dedicated Forums",
         description: "Organized forum boards for roleplay threads",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "yes",
           "discord-alternative": "no",
           "mythweavers-alternative": "yes",
@@ -86,7 +86,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Real-time Chat",
         description: "Instant messaging and live chat rooms",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "no",
           "discord-alternative": "yes",
           "mythweavers-alternative": "partial",
@@ -102,7 +102,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Character Sheets",
         description: "Structured character profiles with custom fields",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "partial",
           "discord-alternative": "no",
           "mythweavers-alternative": "yes",
@@ -118,7 +118,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Private Messaging",
         description: "Direct messages between members",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "yes",
           "discord-alternative": "yes",
           "mythweavers-alternative": "yes",
@@ -139,7 +139,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Quest System",
         description: "Create missions with objectives and rewards",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "no",
           "discord-alternative": "no",
           "mythweavers-alternative": "no",
@@ -155,7 +155,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Virtual Economy",
         description: "Custom currencies, shops, and inventories",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "partial",
           "discord-alternative": "no",
           "mythweavers-alternative": "no",
@@ -171,7 +171,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Achievements",
         description: "Badges and awards for milestones",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "partial",
           "discord-alternative": "no",
           "mythweavers-alternative": "no",
@@ -187,7 +187,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Dice System",
         description: "Built-in dice rolling for tabletop mechanics",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "yes",
           "discord-alternative": "partial",
           "mythweavers-alternative": "yes",
@@ -203,7 +203,7 @@ const featureCategories: FeatureCategory[] = [
         name: "XP & Levels",
         description: "Experience points and progression system",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "no",
           "discord-alternative": "no",
           "mythweavers-alternative": "no",
@@ -224,7 +224,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Custom Branding",
         description: "Your own logo, colors, and theme",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "no",
           "discord-alternative": "partial",
           "mythweavers-alternative": "no",
@@ -240,7 +240,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Custom Domain",
         description: "Use your own domain name",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "no",
           "discord-alternative": "no",
           "mythweavers-alternative": "no",
@@ -256,7 +256,7 @@ const featureCategories: FeatureCategory[] = [
         name: "No Coding Required",
         description: "Visual customization without HTML/CSS",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "yes",
           "discord-alternative": "yes",
           "mythweavers-alternative": "yes",
@@ -277,7 +277,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Mobile App",
         description: "Native mobile application",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "no",
           "discord-alternative": "yes",
           "mythweavers-alternative": "no",
@@ -293,7 +293,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Mobile Responsive",
         description: "Works well on mobile browsers",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "yes",
           "discord-alternative": "yes",
           "mythweavers-alternative": "partial",
@@ -309,7 +309,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Free Tier",
         description: "Usable free plan available",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "yes",
           "discord-alternative": "yes",
           "mythweavers-alternative": "yes",
@@ -325,7 +325,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Ad-Free Experience",
         description: "No advertisements on free tier",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "no",
           "discord-alternative": "partial",
           "mythweavers-alternative": "no",
@@ -346,7 +346,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Own Your Community",
         description: "Dedicated space vs shared platform",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "no",
           "discord-alternative": "yes",
           "mythweavers-alternative": "no",
@@ -362,7 +362,7 @@ const featureCategories: FeatureCategory[] = [
         name: "Human Partners",
         description: "Real people for collaborative writing",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "yes",
           "discord-alternative": "yes",
           "mythweavers-alternative": "yes",
@@ -378,7 +378,7 @@ const featureCategories: FeatureCategory[] = [
         name: "SEO Discoverable",
         description: "Content indexed by search engines",
         platforms: {
-          worldforger: "yes",
+          guildforger: "yes",
           "rpnation-alternative": "yes",
           "discord-alternative": "no",
           "mythweavers-alternative": "yes",
@@ -432,13 +432,13 @@ export default function ComparePage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://worldforger.online",
+        item: "https://guildforger.online",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Platform Comparison",
-        item: "https://worldforger.online/compare",
+        item: "https://guildforger.online/compare",
       },
     ],
   };
@@ -467,7 +467,7 @@ export default function ComparePage() {
               Roleplay Platform Comparison
             </h1>
             <p className="mt-6 text-xl text-muted-foreground">
-              See how WorldForger compares to other roleplay platforms. We built
+              See how GuildForger compares to other roleplay platforms. We built
               something specifically for roleplay communities - here&apos;s the
               feature breakdown.
             </p>
@@ -508,12 +508,12 @@ export default function ComparePage() {
                         <th
                           key={platform.slug}
                           className={`p-4 text-center font-semibold min-w-[100px] ${
-                            platform.slug === "worldforger"
+                            platform.slug === "guildforger"
                               ? "bg-primary/10"
                               : ""
                           }`}
                         >
-                          {platform.slug === "worldforger" ? (
+                          {platform.slug === "guildforger" ? (
                             <span className="text-primary">{platform.name}</span>
                           ) : (
                             <Link
@@ -543,7 +543,7 @@ export default function ComparePage() {
                           <td
                             key={platform.slug}
                             className={`p-4 text-center ${
-                              platform.slug === "worldforger"
+                              platform.slug === "guildforger"
                                 ? "bg-primary/5"
                                 : ""
                             }`}
@@ -568,7 +568,7 @@ export default function ComparePage() {
             </h2>
             <div className="grid gap-4 md:grid-cols-2 lg:grid-cols-3">
               {platforms
-                .filter((p) => p.slug !== "worldforger")
+                .filter((p) => p.slug !== "guildforger")
                 .map((platform) => (
                   <Link
                     key={platform.slug}
@@ -577,7 +577,7 @@ export default function ComparePage() {
                   >
                     <div>
                       <span className="font-medium group-hover:text-primary">
-                        WorldForger vs {platform.name}
+                        GuildForger vs {platform.name}
                       </span>
                       <span className="block text-sm text-muted-foreground mt-1">
                         {platform.type === "dedicated" && "Dedicated RP Platform"}
@@ -594,7 +594,7 @@ export default function ComparePage() {
 
           {/* CTA */}
           <div className="mt-20 rounded-2xl bg-gradient-to-r from-primary/10 to-primary/5 p-8 lg:p-12 text-center">
-            <h2 className="text-3xl font-bold mb-4">Ready to Try WorldForger?</h2>
+            <h2 className="text-3xl font-bold mb-4">Ready to Try GuildForger?</h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto text-lg">
               See for yourself why communities are switching. Start free with no
               credit card required and experience the difference.
@@ -608,7 +608,7 @@ export default function ComparePage() {
                 href="/features"
                 className="inline-flex items-center justify-center rounded-md border px-8 py-3 font-semibold hover:bg-muted transition-colors"
               >
-                Explore WorldForger Features
+                Explore GuildForger Features
               </Link>
             </div>
           </div>

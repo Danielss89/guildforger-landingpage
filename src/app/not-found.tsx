@@ -7,9 +7,9 @@ import { NotifyCtaButton } from "@/components/notify-cta-button";
 import { Home, ArrowRight, Sparkles, BookOpen, HelpCircle, Map } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Page Not Found - WorldForger",
+  title: "Page Not Found - GuildForger",
   description:
-    "The page you're looking for doesn't exist. Return to WorldForger and continue building your online roleplay community.",
+    "The page you're looking for doesn't exist. Return to GuildForger and continue building your online roleplay community.",
   robots: {
     index: false,
     follow: true,

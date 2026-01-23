@@ -19,37 +19,37 @@ interface FAQItem {
 
 const faqCategories: { category: string; items: FAQItem[] }[] = [
   {
-    category: "About WorldForger",
+    category: "About GuildForger",
     items: [
       {
-        question: "What is WorldForger?",
+        question: "What is GuildForger?",
         answer:
-          "WorldForger is an all-in-one platform for creating and managing online roleplay communities. It provides forums, real-time chat, character sheets, quests, virtual economies, inventory systems, and more - everything you need to run text-based roleplay games without cobbling together multiple tools or writing code.",
+          "GuildForger is an all-in-one platform for creating and managing online roleplay communities. It provides forums, real-time chat, character sheets, quests, virtual economies, inventory systems, and more - everything you need to run text-based roleplay games without cobbling together multiple tools or writing code.",
         relatedLink: {
-          text: "Read about the WorldForger team",
+          text: "Read about the GuildForger team",
           href: "/about",
         },
       },
       {
-        question: "Who is WorldForger for?",
+        question: "Who is GuildForger for?",
         answer:
-          "WorldForger is designed for anyone who wants to create or join online roleplay communities. This includes GM/DMs running games, community administrators, writers who enjoy collaborative fiction, tabletop enthusiasts moving online, and players looking for organized roleplay experiences. Whether you're running a small friend group or a large public community, WorldForger scales to your needs.",
+          "GuildForger is designed for anyone who wants to create or join online roleplay communities. This includes GM/DMs running games, community administrators, writers who enjoy collaborative fiction, tabletop enthusiasts moving online, and players looking for organized roleplay experiences. Whether you're running a small friend group or a large public community, GuildForger scales to your needs.",
       },
       {
-        question: "Is WorldForger free?",
+        question: "Is GuildForger free?",
         answer:
-          "Yes! WorldForger offers a free Starter tier that includes all essential features for running a roleplay community. This includes forums, chat, character sheets, and basic game systems. Premium tiers (Pro and Enterprise) unlock advanced features like custom domains, priority support, larger storage, and additional customization options.",
+          "Yes! GuildForger offers a free Starter tier that includes all essential features for running a roleplay community. This includes forums, chat, character sheets, and basic game systems. Premium tiers (Pro and Enterprise) unlock advanced features like custom domains, priority support, larger storage, and additional customization options.",
         relatedLink: {
-          text: "See WorldForger pricing plans",
+          text: "See GuildForger pricing plans",
           href: "/#pricing",
         },
       },
       {
-        question: "How is WorldForger different from Discord?",
+        question: "How is GuildForger different from Discord?",
         answer:
-          "Discord is a general chat platform that roleplayers have adapted for their needs, but it wasn't designed for RP. WorldForger is purpose-built for roleplay communities with native support for character sheets, persistent forums, IC/OOC separation, virtual economies, quest systems, and organized storytelling tools. No bots to configure, no workarounds needed.",
+          "Discord is a general chat platform that roleplayers have adapted for their needs, but it wasn't designed for RP. GuildForger is purpose-built for roleplay communities with native support for character sheets, persistent forums, IC/OOC separation, virtual economies, quest systems, and organized storytelling tools. No bots to configure, no workarounds needed.",
         relatedLink: {
-          text: "Read the WorldForger vs Discord comparison",
+          text: "Read the GuildForger vs Discord comparison",
           href: "/alternatives/discord-alternative",
         },
       },
@@ -68,9 +68,9 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
         },
       },
       {
-        question: "Do I need coding skills to use WorldForger?",
+        question: "Do I need coding skills to use GuildForger?",
         answer:
-          "Not at all! WorldForger is designed for everyone, regardless of technical background. Everything is configured through an intuitive visual interface - create forums, set up economies, design character sheets, and customize your community's appearance without writing a single line of code.",
+          "Not at all! GuildForger is designed for everyone, regardless of technical background. Everything is configured through an intuitive visual interface - create forums, set up economies, design character sheets, and customize your community's appearance without writing a single line of code.",
       },
       {
         question: "Can I migrate from another platform?",
@@ -113,12 +113,12 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
       {
         question: "Can I use dice or game mechanics?",
         answer:
-          "Yes! WorldForger supports integrated dice rolling for systems that use random chance. You can set up custom dice formulas, skill checks, and combat systems. Whether you prefer freeform storytelling or structured mechanics like D&D-style rolls, you can configure your community's approach.",
+          "Yes! GuildForger supports integrated dice rolling for systems that use random chance. You can set up custom dice formulas, skill checks, and combat systems. Whether you prefer freeform storytelling or structured mechanics like D&D-style rolls, you can configure your community's approach.",
       },
       {
         question: "Is there real-time chat?",
         answer:
-          "Yes, WorldForger includes real-time chat channels alongside persistent forums. Use chat for quick IC interactions, OOC planning, or community socializing. Chat and forums are integrated, so you can easily reference or link between them.",
+          "Yes, GuildForger includes real-time chat channels alongside persistent forums. Use chat for quick IC interactions, OOC planning, or community socializing. Chat and forums are integrated, so you can easily reference or link between them.",
       },
     ],
   },
@@ -128,7 +128,7 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
       {
         question: "Can I use my own domain name?",
         answer:
-          "Yes! Pro and Enterprise plans include custom domain support. You can use your own domain (e.g., myworld.com) or a free subdomain of ours (e.g., myworld.worldforger.online). We handle all the technical DNS setup and SSL certificates for you.",
+          "Yes! Pro and Enterprise plans include custom domain support. You can use your own domain (e.g., myworld.com) or a free subdomain of ours (e.g., myworld.guildforger.online). We handle all the technical DNS setup and SSL certificates for you.",
       },
       {
         question: "How much can I customize the appearance?",
@@ -138,7 +138,7 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
       {
         question: "Can I control who sees what content?",
         answer:
-          "Absolutely. WorldForger has granular permission controls. Set forums, chat channels, and features to be visible to everyone, logged-in members, specific roles, or individual users. Perfect for separating IC and OOC areas, creating private staff sections, or gating content for different member levels.",
+          "Absolutely. GuildForger has granular permission controls. Set forums, chat channels, and features to be visible to everyone, logged-in members, specific roles, or individual users. Perfect for separating IC and OOC areas, creating private staff sections, or gating content for different member levels.",
       },
     ],
   },
@@ -153,7 +153,7 @@ const faqCategories: { category: string; items: FAQItem[] }[] = [
       {
         question: "Who owns the content in my community?",
         answer:
-          "You and your members retain ownership of all content created in your community. WorldForger provides the platform, but your stories, characters, and creative works remain yours. You can export your data at any time.",
+          "You and your members retain ownership of all content created in your community. GuildForger provides the platform, but your stories, characters, and creative works remain yours. You can export your data at any time.",
       },
       {
         question: "What moderation tools are available?",
@@ -269,13 +269,13 @@ export default function FAQPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://worldforger.online",
+        item: "https://guildforger.online",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "FAQ",
-        item: "https://worldforger.online/faq",
+        item: "https://guildforger.online/faq",
       },
     ],
   };
@@ -313,7 +313,7 @@ export default function FAQPage() {
               Frequently Asked <span className="gradient-text">Questions</span>
             </h1>
             <p className="mt-6 text-xl text-muted-foreground max-w-2xl mx-auto">
-              Everything you need to know about WorldForger and online roleplay
+              Everything you need to know about GuildForger and online roleplay
               communities. Can&apos;t find what you&apos;re looking for?{" "}
               <Link href="/contact" className="text-primary hover:underline">
                 Contact us

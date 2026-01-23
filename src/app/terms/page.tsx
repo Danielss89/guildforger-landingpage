@@ -4,9 +4,9 @@ import { LegalLayout } from "@/components/layout/legal-layout";
 export const metadata: Metadata = {
   title: "Terms of Service",
   description:
-    "Read the WorldForger Terms of Service. Learn about your rights and responsibilities when using our roleplay community platform.",
+    "Read the GuildForger Terms of Service. Learn about your rights and responsibilities when using our roleplay community platform.",
   alternates: {
-    canonical: "https://worldforger.online/terms",
+    canonical: "https://guildforger.online/terms",
   },
 };
 
@@ -14,8 +14,8 @@ export default function TermsPage() {
   return (
     <LegalLayout title="Terms of Service" lastUpdated="January 21, 2026">
       <p>
-        Welcome to WorldForger. These Terms of Service (&quot;Terms&quot;) govern your
-        access to and use of WorldForger&apos;s website, services, and applications
+        Welcome to GuildForger. These Terms of Service (&quot;Terms&quot;) govern your
+        access to and use of GuildForger&apos;s website, services, and applications
         (collectively, the &quot;Service&quot;). Please read these Terms carefully before
         using the Service.
       </p>
@@ -29,7 +29,7 @@ export default function TermsPage() {
 
       <h2>2. Description of Service</h2>
       <p>
-        WorldForger is a platform that enables users to create, manage, and
+        GuildForger is a platform that enables users to create, manage, and
         participate in online roleplay communities. The Service includes forums,
         chat systems, character management tools, virtual economies, and other
         features designed for collaborative storytelling and roleplay.
@@ -57,7 +57,7 @@ export default function TermsPage() {
       <h2>4. User Content</h2>
       <p>
         You retain ownership of content you create and post on the Service (&quot;User
-        Content&quot;). By posting User Content, you grant WorldForger a worldwide,
+        Content&quot;). By posting User Content, you grant GuildForger a worldwide,
         non-exclusive, royalty-free license to use, reproduce, modify, and display
         your User Content solely for the purpose of operating and providing the
         Service.
@@ -75,9 +75,9 @@ export default function TermsPage() {
 
       <h2>5. Community Guidelines</h2>
       <p>
-        Each community on WorldForger may establish its own additional rules and
+        Each community on GuildForger may establish its own additional rules and
         guidelines. Community administrators are responsible for moderating their
-        communities and enforcing their rules. WorldForger reserves the right to
+        communities and enforcing their rules. GuildForger reserves the right to
         remove content or suspend accounts that violate these Terms, regardless of
         community-specific rules.
       </p>
@@ -85,7 +85,7 @@ export default function TermsPage() {
       <h2>6. Intellectual Property</h2>
       <p>
         The Service and its original content (excluding User Content), features,
-        and functionality are owned by WorldForger and are protected by
+        and functionality are owned by GuildForger and are protected by
         international copyright, trademark, patent, trade secret, and other
         intellectual property laws.
       </p>
@@ -109,20 +109,20 @@ export default function TermsPage() {
       <h2>9. Disclaimer of Warranties</h2>
       <p>
         THE SERVICE IS PROVIDED &quot;AS IS&quot; AND &quot;AS AVAILABLE&quot; WITHOUT WARRANTIES OF
-        ANY KIND, EXPRESS OR IMPLIED. WORLDFORGER DOES NOT WARRANT THAT THE SERVICE
+        ANY KIND, EXPRESS OR IMPLIED. GUILDFORGER DOES NOT WARRANT THAT THE SERVICE
         WILL BE UNINTERRUPTED, SECURE, OR ERROR-FREE.
       </p>
 
       <h2>10. Limitation of Liability</h2>
       <p>
-        IN NO EVENT SHALL WORLDFORGER BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
+        IN NO EVENT SHALL GUILDFORGER BE LIABLE FOR ANY INDIRECT, INCIDENTAL,
         SPECIAL, CONSEQUENTIAL, OR PUNITIVE DAMAGES ARISING OUT OF OR RELATED TO
         YOUR USE OF THE SERVICE.
       </p>
 
       <h2>11. Indemnification</h2>
       <p>
-        You agree to indemnify and hold harmless WorldForger and its officers,
+        You agree to indemnify and hold harmless GuildForger and its officers,
         directors, employees, and agents from any claims, damages, losses, or
         expenses arising from your use of the Service or violation of these Terms.
       </p>
@@ -138,14 +138,14 @@ export default function TermsPage() {
       <h2>13. Governing Law</h2>
       <p>
         These Terms shall be governed by and construed in accordance with the laws
-        of the jurisdiction in which WorldForger operates, without regard to
+        of the jurisdiction in which GuildForger operates, without regard to
         conflict of law principles.
       </p>
 
       <h2>14. Contact Us</h2>
       <p>
         If you have any questions about these Terms, please contact us at{" "}
-        <a href="mailto:legal@worldforger.online">legal@worldforger.online</a>.
+        <a href="mailto:legal@guildforger.online">legal@guildforger.online</a>.
       </p>
     </LegalLayout>
   );

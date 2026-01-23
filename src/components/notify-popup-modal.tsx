@@ -140,7 +140,7 @@ export default function NotifyPopupModal({ isOpen, onClose }: NotifyPopupModalPr
                   </div>
                   <h3 className="text-2xl font-bold">Coming Soon!</h3>
                   <p className="text-muted-foreground mt-2">
-                    WorldForger is launching soon. Be the first to know when we go live.
+                    GuildForger is launching soon. Be the first to know when we go live.
                   </p>
                 </div>
 

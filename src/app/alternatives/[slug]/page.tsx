@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: "website",
     },
     alternates: {
-      canonical: `https://worldforger.online/alternatives/${slug}`,
+      canonical: `https://guildforger.online/alternatives/${slug}`,
     },
   };
 }
@@ -48,15 +48,15 @@ export default async function AlternativePage({ params }: PageProps) {
     "@type": "WebPage",
     name: page.title,
     description: page.description,
-    url: `https://worldforger.online/alternatives/${slug}`,
+    url: `https://guildforger.online/alternatives/${slug}`,
     isPartOf: {
       "@type": "WebSite",
-      name: "WorldForger",
-      url: "https://worldforger.online",
+      name: "GuildForger",
+      url: "https://guildforger.online",
     },
     about: {
       "@type": "SoftwareApplication",
-      name: "WorldForger",
+      name: "GuildForger",
       applicationCategory: "WebApplication",
     },
   };
@@ -68,9 +68,9 @@ export default async function AlternativePage({ params }: PageProps) {
   ];
 
   const relatedLinks = [
-    { title: "Compare All Roleplay Platforms", href: "/alternatives", description: "See how WorldForger compares to other RP platforms" },
+    { title: "Compare All Roleplay Platforms", href: "/alternatives", description: "See how GuildForger compares to other RP platforms" },
     { title: "Start Your Roleplay Community", href: "/create-roleplay-community", description: "Launch your RP site today with free tools" },
-    { title: "Explore WorldForger Features", href: "/features", description: "View forums, character sheets, quests and more" },
+    { title: "Explore GuildForger Features", href: "/features", description: "View forums, character sheets, quests and more" },
     { title: "Play-by-Post Roleplay Platform", href: "/play-by-post-roleplay", description: "Perfect for asynchronous forum-based RP" },
   ];
 

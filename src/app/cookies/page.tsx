@@ -4,9 +4,9 @@ import { LegalLayout } from "@/components/layout/legal-layout";
 export const metadata: Metadata = {
   title: "Cookie Policy",
   description:
-    "Learn about how WorldForger uses cookies and similar technologies. Read our Cookie Policy for details on managing your preferences.",
+    "Learn about how GuildForger uses cookies and similar technologies. Read our Cookie Policy for details on managing your preferences.",
   alternates: {
-    canonical: "https://worldforger.online/cookies",
+    canonical: "https://guildforger.online/cookies",
   },
 };
 
@@ -14,7 +14,7 @@ export default function CookiesPage() {
   return (
     <LegalLayout title="Cookie Policy" lastUpdated="January 21, 2026">
       <p>
-        This Cookie Policy explains how WorldForger (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) uses
+        This Cookie Policy explains how GuildForger (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) uses
         cookies and similar technologies when you visit our website and use our
         services (collectively, the &quot;Service&quot;).
       </p>
@@ -203,7 +203,7 @@ export default function CookiesPage() {
       <h2>7. Contact Us</h2>
       <p>
         If you have any questions about our use of cookies, please contact us at{" "}
-        <a href="mailto:privacy@worldforger.online">privacy@worldforger.online</a>.
+        <a href="mailto:privacy@guildforger.online">privacy@guildforger.online</a>.
       </p>
     </LegalLayout>
   );

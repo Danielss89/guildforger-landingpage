@@ -32,7 +32,7 @@ const footerLinks = {
     { name: "Cookie Policy", href: "/cookies" },
   ],
   social: [
-    { name: "Email", href: "mailto:hello@fanforger.online", icon: Mail },
+    { name: "Email", href: "mailto:hello@guildforger.online", icon: Mail },
   ],
 };
 

@@ -29,7 +29,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       type: "article",
     },
     alternates: {
-      canonical: `https://worldforger.online/guides/${slug}`,
+      canonical: `https://guildforger.online/guides/${slug}`,
     },
   };
 }
@@ -83,7 +83,7 @@ export default async function GuidePage({ params }: PageProps) {
     "@type": "HowTo",
     name: page.title,
     description: page.description,
-    image: "https://worldforger.online/og-image.png",
+    image: "https://guildforger.online/og-image.png",
     step: steps.map((step, index) => ({
       "@type": "HowToStep",
       position: index + 1,
@@ -101,7 +101,7 @@ export default async function GuidePage({ params }: PageProps) {
   const relatedLinks = [
     { title: "Start Your Community", href: "/create-roleplay-community", description: "Put this guide into action" },
     { title: "Read Our Blog", href: "/blog", description: "More tips and insights" },
-    { title: "Platform Comparisons", href: "/alternatives", description: "See how WorldForger compares" },
+    { title: "Platform Comparisons", href: "/alternatives", description: "See how GuildForger compares" },
     { title: "All Features", href: "/features", description: "Explore what's possible" },
   ];
 

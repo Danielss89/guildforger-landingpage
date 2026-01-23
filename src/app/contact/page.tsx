@@ -4,14 +4,14 @@ import { Footer } from "@/components/layout/footer";
 import { Mail, MessageSquare, HelpCircle, Briefcase } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Contact Us - Get in Touch with WorldForger",
+  title: "Contact Us - Get in Touch with GuildForger",
   description:
-    "Have a question about WorldForger? Contact our team for support, sales inquiries, partnerships, or feedback. We're here to help you build amazing roleplay communities.",
+    "Have a question about GuildForger? Contact our team for support, sales inquiries, partnerships, or feedback. We're here to help you build amazing roleplay communities.",
   alternates: {
-    canonical: "https://worldforger.online/contact",
+    canonical: "https://guildforger.online/contact",
   },
   openGraph: {
-    title: "Contact WorldForger - We're Here to Help",
+    title: "Contact GuildForger - We're Here to Help",
     description:
       "Reach out to our team for support, sales questions, or feedback. We typically respond within 24-48 hours.",
   },
@@ -20,26 +20,26 @@ export const metadata: Metadata = {
 const contactOptions = [
   {
     name: "General Inquiries",
-    description: "Questions about WorldForger, partnerships, or anything else.",
-    email: "hello@worldforger.online",
+    description: "Questions about GuildForger, partnerships, or anything else.",
+    email: "hello@guildforger.online",
     icon: Mail,
   },
   {
     name: "Support",
     description: "Need help with your account or community? We're here to help.",
-    email: "support@worldforger.online",
+    email: "support@guildforger.online",
     icon: HelpCircle,
   },
   {
     name: "Sales",
     description: "Questions about pricing, enterprise plans, or custom solutions.",
-    email: "sales@worldforger.online",
+    email: "sales@guildforger.online",
     icon: Briefcase,
   },
   {
     name: "Feedback",
     description: "Ideas, suggestions, or feature requests? We'd love to hear them.",
-    email: "feedback@worldforger.online",
+    email: "feedback@guildforger.online",
     icon: MessageSquare,
   },
 ];

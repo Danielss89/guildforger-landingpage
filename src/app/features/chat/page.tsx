@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Real-Time Chat for Roleplay - WebSocket Messaging | WorldForger",
+  title: "Real-Time Chat for Roleplay - WebSocket Messaging | GuildForger",
   description:
     "Instant WebSocket-powered chat for roleplay communities. Multiple rooms, direct messages, real-time notifications, and seamless integration with your forums.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     "live chat roleplay",
   ],
   alternates: {
-    canonical: "https://worldforger.online/features/chat",
+    canonical: "https://guildforger.online/features/chat",
   },
   openGraph: {
     title: "Real-Time Chat - Instant Connection for Your Community",
@@ -216,11 +216,11 @@ export default function ChatFeaturePage() {
     name: "Real-Time Chat for Roleplay",
     description:
       "Instant WebSocket-powered chat for roleplay communities with multiple rooms, DMs, and notifications.",
-    url: "https://worldforger.online/features/chat",
+    url: "https://guildforger.online/features/chat",
     isPartOf: {
       "@type": "WebSite",
-      name: "WorldForger",
-      url: "https://worldforger.online",
+      name: "GuildForger",
+      url: "https://guildforger.online",
     },
   };
 
@@ -258,7 +258,7 @@ export default function ChatFeaturePage() {
               Forums are perfect for long-form collaborative writing, but sometimes your
               community needs to talk right now. Coordinating a scene, planning a plot,
               asking a quick question, or just hanging out with friends - these moments
-              need real-time chat. WorldForger combines both, giving you the permanence
+              need real-time chat. GuildForger combines both, giving you the permanence
               of forums with the immediacy of instant messaging.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">

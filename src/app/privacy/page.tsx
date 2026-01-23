@@ -4,9 +4,9 @@ import { LegalLayout } from "@/components/layout/legal-layout";
 export const metadata: Metadata = {
   title: "Privacy Policy",
   description:
-    "Learn how WorldForger collects, uses, and protects your personal information. Read our comprehensive Privacy Policy.",
+    "Learn how GuildForger collects, uses, and protects your personal information. Read our comprehensive Privacy Policy.",
   alternates: {
-    canonical: "https://worldforger.online/privacy",
+    canonical: "https://guildforger.online/privacy",
   },
 };
 
@@ -14,7 +14,7 @@ export default function PrivacyPage() {
   return (
     <LegalLayout title="Privacy Policy" lastUpdated="January 21, 2026">
       <p>
-        WorldForger (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your
+        GuildForger (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your
         privacy. This Privacy Policy explains how we collect, use, disclose, and
         safeguard your information when you use our website and services
         (collectively, the &quot;Service&quot;).
@@ -107,7 +107,7 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>Protection of Rights:</strong> To protect the rights, property,
-          or safety of WorldForger, our users, or others
+          or safety of GuildForger, our users, or others
         </li>
         <li>
           <strong>Business Transfers:</strong> In connection with a merger,
@@ -171,7 +171,7 @@ export default function PrivacyPage() {
       </ul>
       <p>
         To exercise these rights, please contact us at{" "}
-        <a href="mailto:privacy@worldforger.online">privacy@worldforger.online</a>.
+        <a href="mailto:privacy@guildforger.online">privacy@guildforger.online</a>.
       </p>
 
       <h2>7. International Data Transfers</h2>
@@ -212,10 +212,10 @@ export default function PrivacyPage() {
       </p>
       <ul>
         <li>
-          Email: <a href="mailto:privacy@worldforger.online">privacy@worldforger.online</a>
+          Email: <a href="mailto:privacy@guildforger.online">privacy@guildforger.online</a>
         </li>
         <li>
-          Address: WorldForger, [Your Address]
+          Address: GuildForger, [Your Address]
         </li>
       </ul>
     </LegalLayout>

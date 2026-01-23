@@ -104,7 +104,7 @@ export function KeywordLanding({
                 Everything You Need
               </h2>
               <p className="mt-4 text-lg text-muted-foreground">
-                Purpose-built tools for roleplay communities
+                Purpose-built tools for gaming communities
               </p>
             </div>
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
@@ -128,7 +128,7 @@ export function KeywordLanding({
             <div className="grid lg:grid-cols-2 gap-12 items-center">
               <div>
                 <h2 className="text-3xl font-bold tracking-tight sm:text-4xl mb-8">
-                  Why Choose WorldForger?
+                  Why Choose GuildForger?
                 </h2>
                 <ul className="space-y-4">
                   {benefits.map((benefit, index) => (
@@ -190,7 +190,7 @@ export function KeywordLanding({
           <section className="py-16 lg:py-24 bg-muted/30">
             <div className="mx-auto max-w-7xl px-6 lg:px-8">
               <h2 className="text-2xl font-bold tracking-tight text-center mb-10">
-                Learn More About Roleplay Communities
+                Learn More About Gaming Communities
               </h2>
               <div className="grid gap-6 md:grid-cols-2 lg:grid-cols-3">
                 {relatedLinks.map((link, index) => (
@@ -219,7 +219,7 @@ export function KeywordLanding({
               Ready to Build Your Community?
             </h2>
             <p className="text-xl opacity-90 mb-10">
-              Join hundreds of roleplay communities already using WorldForger.
+              Join hundreds of gaming communities already using GuildForger.
               Start free and upgrade when you&apos;re ready.
             </p>
             <button

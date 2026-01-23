@@ -115,7 +115,7 @@ export async function GET(request: NextRequest) {
               display: "flex",
             }}
           >
-            WorldForger
+            GuildForger
           </div>
 
           {/* Title/Tagline */}
@@ -170,7 +170,7 @@ export async function GET(request: NextRequest) {
             display: "flex",
           }}
         >
-          worldforger.online
+          guildforger.online
         </div>
       </div>
     ),

@@ -1,26 +1,26 @@
 import { Metadata } from "next";
 
 export const metadata: Metadata = {
-  title: "FAQ - WorldForger Frequently Asked Questions",
+  title: "FAQ - GuildForger Frequently Asked Questions",
   description:
-    "Find answers to common questions about WorldForger, roleplay communities, features, pricing, and getting started. Everything you need to know about our platform.",
+    "Find answers to common questions about GuildForger, roleplay communities, features, pricing, and getting started. Everything you need to know about our platform.",
   keywords: [
-    "worldforger faq",
+    "guildforger faq",
     "roleplay platform questions",
     "roleplay community help",
-    "worldforger features",
-    "worldforger pricing",
+    "guildforger features",
+    "guildforger pricing",
     "roleplay platform support",
     "how to create roleplay community",
     "online rp questions",
   ],
   openGraph: {
-    title: "FAQ - WorldForger Frequently Asked Questions",
+    title: "FAQ - GuildForger Frequently Asked Questions",
     description:
-      "Find answers to common questions about WorldForger and roleplay communities.",
+      "Find answers to common questions about GuildForger and roleplay communities.",
   },
   alternates: {
-    canonical: "https://worldforger.online/faq",
+    canonical: "https://guildforger.online/faq",
   },
 };
 

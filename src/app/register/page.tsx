@@ -7,11 +7,11 @@ import { Sparkles, Shield, Zap, Users } from "lucide-react";
 export const metadata: Metadata = {
   title: "Create Your Roleplay Community",
   description:
-    "Sign up for WorldForger and start building your online roleplay community today. Create forums, character sheets, quests, and more - all for free.",
+    "Sign up for GuildForger and start building your online roleplay community today. Create forums, character sheets, quests, and more - all for free.",
   openGraph: {
-    title: "Create Your Roleplay Community | WorldForger",
+    title: "Create Your Roleplay Community | GuildForger",
     description:
-      "Sign up for WorldForger and start building your online roleplay community today. Create forums, character sheets, quests, and more - all for free.",
+      "Sign up for GuildForger and start building your online roleplay community today. Create forums, character sheets, quests, and more - all for free.",
   },
 };
 
@@ -76,7 +76,7 @@ export default function RegisterPage() {
               </h2>
               <p className="text-lg text-muted-foreground mb-8">
                 Join thousands of community creators who have brought their roleplay visions to life
-                with WorldForger&apos;s powerful yet easy-to-use platform for building immersive
+                with GuildForger&apos;s powerful yet easy-to-use platform for building immersive
                 online worlds.
               </p>
 
@@ -101,7 +101,7 @@ export default function RegisterPage() {
               <div className="mt-10 p-6 bg-muted/50 rounded-xl">
                 <p className="text-sm text-muted-foreground">
                   <strong className="text-foreground">No credit card required.</strong>{" "}
-                  Start with our free plan and explore all the features WorldForger has to offer
+                  Start with our free plan and explore all the features GuildForger has to offer
                   before deciding if you want to upgrade.
                 </p>
               </div>

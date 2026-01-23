@@ -12,11 +12,11 @@ import { faqs } from "@/data/faqs";
 const softwareJsonLd = {
   "@context": "https://schema.org",
   "@type": "SoftwareApplication",
-  name: "FanForger",
+  name: "GuildForger",
   applicationCategory: "SocialNetworkingApplication",
   operatingSystem: "Web",
   description:
-    "Build thriving fan communities with FanForger. Progression systems, events, virtual economy, forums, real-time chat, and powerful engagement tools for creators, artists, and teams.",
+    "Build thriving fan communities with GuildForger. Progression systems, events, virtual economy, forums, real-time chat, and powerful engagement tools for creators, artists, and teams.",
   offers: {
     "@type": "Offer",
     price: "0",
@@ -29,8 +29,8 @@ const softwareJsonLd = {
   },
   creator: {
     "@type": "Organization",
-    name: "FanForger",
-    url: "https://fanforger.online",
+    name: "GuildForger",
+    url: "https://guildforger.online",
   },
 };
 

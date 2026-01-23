@@ -19,7 +19,7 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Virtual Economy System - Currencies, Shops & Items | WorldForger",
+  title: "Virtual Economy System - Currencies, Shops & Items | GuildForger",
   description:
     "Create a thriving virtual economy for your roleplay community. Custom currencies, player-run shops, item inventories, and automated rewards.",
   keywords: [
@@ -32,7 +32,7 @@ export const metadata: Metadata = {
     "roleplay marketplace",
   ],
   alternates: {
-    canonical: "https://worldforger.online/features/economy",
+    canonical: "https://guildforger.online/features/economy",
   },
   openGraph: {
     title: "Virtual Economy - Build Your World's Marketplace",
@@ -216,11 +216,11 @@ export default function EconomyFeaturePage() {
     name: "Virtual Economy System",
     description:
       "Create a thriving virtual economy for your roleplay community with custom currencies, shops, and items.",
-    url: "https://worldforger.online/features/economy",
+    url: "https://guildforger.online/features/economy",
     isPartOf: {
       "@type": "WebSite",
-      name: "WorldForger",
-      url: "https://worldforger.online",
+      name: "GuildForger",
+      url: "https://guildforger.online",
     },
   };
 
@@ -262,7 +262,7 @@ export default function EconomyFeaturePage() {
               day, even between major story events.
             </p>
             <p className="text-lg text-muted-foreground leading-relaxed">
-              WorldForger&apos;s economy tools give you complete control over how wealth works
+              GuildForger&apos;s economy tools give you complete control over how wealth works
               in your setting. Create fantasy gold systems, sci-fi credit economies, modern
               salary structures, or entirely unique resource models. Define what players can
               buy, how they earn, and what trading looks like - all tailored to make your

@@ -24,16 +24,16 @@ import {
 } from "lucide-react";
 
 export const metadata: Metadata = {
-  title: "Features - Everything You Need for Your Roleplay Community",
+  title: "Features - Everything You Need for Your Gaming Community",
   description:
-    "Explore all WorldForger features: forums, real-time chat, character sheets, quests, achievements, virtual economies, custom themes, and more. Build the perfect roleplay community.",
+    "Explore all GuildForger features: forums, real-time chat, roster management, quests, achievements, virtual economies, custom themes, and more. Build the perfect gaming community.",
   alternates: {
-    canonical: "https://worldforger.online/features",
+    canonical: "https://guildforger.online/features",
   },
   openGraph: {
-    title: "WorldForger Features - Complete Roleplay Community Platform",
+    title: "GuildForger Features - Complete Gaming Community Platform",
     description:
-      "Discover all the tools you need to create and manage immersive roleplay communities. Forums, chat, quests, shops, and more.",
+      "Discover all the tools you need to create and manage immersive gaming communities. Forums, chat, quests, shops, and more.",
   },
 };
 
@@ -57,7 +57,7 @@ const featureCategories = [
       {
         name: "Private Messaging",
         description:
-          "Full-featured private messaging system with conversations, folders, and the ability to add multiple participants. Perfect for private roleplay threads.",
+          "Full-featured private messaging system with conversations, folders, and the ability to add multiple participants. Perfect for private gaming threads.",
         icon: Heart,
       },
       {
@@ -75,7 +75,7 @@ const featureCategories = [
       {
         name: "Custom Character Fields",
         description:
-          "Create unlimited custom fields for character sheets. Text, numbers, dropdowns, checkboxes, and more. Perfect for any genre or system.",
+          "Create unlimited custom fields for roster management. Text, numbers, dropdowns, checkboxes, and more. Perfect for any genre or system.",
         icon: Users,
       },
       {
@@ -212,10 +212,10 @@ export default function FeaturesPage() {
           <div className="mx-auto max-w-3xl text-center">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
               Everything You Need to Build{" "}
-              <span className="gradient-text">Amazing Roleplay Communities</span>
+              <span className="gradient-text">Amazing Gaming Communities</span>
             </h1>
             <p className="mt-6 text-lg text-muted-foreground">
-              WorldForger combines all the tools you need in one powerful platform.
+              GuildForger combines all the tools you need in one powerful platform.
               No coding required, no plugins to manage, just focus on creating
               amazing experiences for your players.
             </p>

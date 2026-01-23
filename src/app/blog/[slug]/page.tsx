@@ -25,7 +25,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${post.title} - WorldForger Blog`,
+    title: `${post.title} - GuildForger Blog`,
     description: post.description,
     keywords: post.keywords,
     authors: [{ name: post.author }],
@@ -37,7 +37,7 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
       authors: [post.author],
     },
     alternates: {
-      canonical: `https://worldforger.online/blog/${slug}`,
+      canonical: `https://guildforger.online/blog/${slug}`,
     },
   };
 }
@@ -124,7 +124,7 @@ function renderSection(section: ContentSection, index: number) {
               <thead>
                 <tr>
                   <th className="text-left p-3 bg-primary/10 font-semibold rounded-tl-lg">
-                    WorldForger
+                    GuildForger
                   </th>
                   <th className="text-left p-3 bg-muted font-semibold rounded-tr-lg">
                     Competitor
@@ -175,17 +175,17 @@ export default async function BlogPostPage({ params }: PageProps) {
     },
     publisher: {
       "@type": "Organization",
-      name: "WorldForger",
-      url: "https://worldforger.online",
+      name: "GuildForger",
+      url: "https://guildforger.online",
       logo: {
         "@type": "ImageObject",
-        url: "https://worldforger.online/logo.png",
+        url: "https://guildforger.online/logo.png",
       },
     },
-    image: "https://worldforger.online/og-image.png",
+    image: "https://guildforger.online/og-image.png",
     mainEntityOfPage: {
       "@type": "WebPage",
-      "@id": `https://worldforger.online/blog/${slug}`,
+      "@id": `https://guildforger.online/blog/${slug}`,
     },
   };
 
@@ -252,7 +252,7 @@ export default async function BlogPostPage({ params }: PageProps) {
           <div className="mt-16 rounded-2xl bg-gradient-to-r from-primary/10 to-primary/5 p-8 text-center">
             <h2 className="text-2xl font-bold mb-4">Ready to Build Your Community?</h2>
             <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
-              WorldForger gives you everything you need - forums, chat, character
+              GuildForger gives you everything you need - forums, chat, character
               sheets, quests, and more. Start free and grow at your own pace.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">

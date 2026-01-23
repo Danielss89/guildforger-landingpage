@@ -7,7 +7,7 @@ import { guides } from "@/data/content-pages";
 import { NotifyCtaLink } from "@/components/notify-cta-button";
 
 export const metadata: Metadata = {
-  title: "Roleplay Guides - WorldForger",
+  title: "Roleplay Guides - GuildForger",
   description:
     "Expert guides for building and managing roleplay communities. Learn how to start a community, choose essential features, and keep your members engaged.",
   keywords: [
@@ -23,13 +23,13 @@ export const metadata: Metadata = {
     "roleplay character profile builder",
   ],
   openGraph: {
-    title: "Roleplay Guides - WorldForger",
+    title: "Roleplay Guides - GuildForger",
     description:
       "Expert guides for building and managing roleplay communities.",
     type: "website",
   },
   alternates: {
-    canonical: "https://worldforger.online/guides",
+    canonical: "https://guildforger.online/guides",
   },
 };
 
@@ -53,12 +53,12 @@ const relatedLinks = [
   {
     title: "Use Cases",
     href: "/use-cases",
-    description: "Discover how WorldForger supports different roleplay styles.",
+    description: "Discover how GuildForger supports different roleplay styles.",
   },
   {
     title: "Platform Comparisons",
     href: "/alternatives",
-    description: "See how WorldForger compares to other platforms.",
+    description: "See how GuildForger compares to other platforms.",
   },
 ];
 
@@ -69,16 +69,16 @@ export default function GuidesPage() {
     name: "Roleplay Guides",
     description:
       "Expert guides for building and managing roleplay communities.",
-    url: "https://worldforger.online/guides",
+    url: "https://guildforger.online/guides",
     isPartOf: {
       "@type": "WebSite",
-      name: "WorldForger",
-      url: "https://worldforger.online",
+      name: "GuildForger",
+      url: "https://guildforger.online",
     },
     publisher: {
       "@type": "Organization",
-      name: "WorldForger",
-      url: "https://worldforger.online",
+      name: "GuildForger",
+      url: "https://guildforger.online",
     },
   };
 
@@ -143,7 +143,7 @@ export default function GuidesPage() {
               Ready to Start Your Community?
             </h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
-              WorldForger gives you everything you need - forums, chat, character
+              GuildForger gives you everything you need - forums, chat, character
               sheets, quests, and more. Start free and grow at your own pace.
             </p>
             <NotifyCtaLink className="inline-flex items-center justify-center rounded-md bg-primary px-8 py-4 text-base font-semibold text-primary-foreground shadow-sm hover:bg-primary/90 transition-colors">

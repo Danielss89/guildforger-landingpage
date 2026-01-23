@@ -17,7 +17,7 @@ export function Breadcrumbs({ items }: BreadcrumbsProps) {
       "@type": "ListItem",
       position: index + 1,
       name: item.label,
-      ...(item.href && { item: `https://worldforger.online${item.href}` }),
+      ...(item.href && { item: `https://guildforger.online${item.href}` }),
     })),
   };
 

@@ -6,9 +6,9 @@ import { alternatives } from "@/data/content-pages";
 import { NotifyCtaLink } from "@/components/notify-cta-button";
 
 export const metadata: Metadata = {
-  title: "Roleplay Platform Alternatives - Compare WorldForger",
+  title: "Roleplay Platform Alternatives - Compare GuildForger",
   description:
-    "Compare WorldForger to other roleplay platforms. Comprehensive roleplay platform comparison covering Myth-Weavers, RPG Crossing, RpNation, Discord, ProBoards, Jcink, and more. Find the best roleplay forum for your community.",
+    "Compare GuildForger to other roleplay platforms. Comprehensive roleplay platform comparison covering Myth-Weavers, RPG Crossing, RpNation, Discord, ProBoards, Jcink, and more. Find the best roleplay forum for your community.",
   keywords: [
     "roleplay platform comparison",
     "myth-weavers alternative",
@@ -25,12 +25,12 @@ export const metadata: Metadata = {
     "play by post alternative",
   ],
   openGraph: {
-    title: "Roleplay Platform Alternatives - Compare WorldForger",
+    title: "Roleplay Platform Alternatives - Compare GuildForger",
     description:
-      "Compare WorldForger to other roleplay platforms. See how we stack up against Myth-Weavers, RPG Crossing, Discord, and more.",
+      "Compare GuildForger to other roleplay platforms. See how we stack up against Myth-Weavers, RPG Crossing, Discord, and more.",
   },
   alternates: {
-    canonical: "https://worldforger.online/alternatives",
+    canonical: "https://guildforger.online/alternatives",
   },
 };
 
@@ -66,7 +66,7 @@ const platformCategories = [
 
 // Comparison table data
 const comparisonData = [
-  { platform: "WorldForger", type: "Dedicated RP", ownership: "Your own", chat: "Yes", quests: "Yes", mobile: "Yes" },
+  { platform: "GuildForger", type: "Dedicated RP", ownership: "Your own", chat: "Yes", quests: "Yes", mobile: "Yes" },
   { platform: "RpNation", type: "Shared Community", ownership: "Shared", chat: "No", quests: "No", mobile: "Partial" },
   { platform: "Myth-Weavers", type: "Dedicated RP", ownership: "Shared", chat: "No", quests: "No", mobile: "No" },
   { platform: "Discord", type: "Chat Platform", ownership: "Your own", chat: "Yes", quests: "No", mobile: "Yes" },
@@ -83,13 +83,13 @@ export default function AlternativesPage() {
         "@type": "ListItem",
         position: 1,
         name: "Home",
-        item: "https://worldforger.online",
+        item: "https://guildforger.online",
       },
       {
         "@type": "ListItem",
         position: 2,
         name: "Alternatives",
-        item: "https://worldforger.online/alternatives",
+        item: "https://guildforger.online/alternatives",
       },
     ],
   };
@@ -115,10 +115,10 @@ export default function AlternativesPage() {
           {/* Hero Section */}
           <div className="mx-auto max-w-3xl text-center mb-16">
             <h1 className="text-4xl font-bold tracking-tight sm:text-5xl">
-              WorldForger vs The Competition
+              GuildForger vs The Competition
             </h1>
             <p className="mt-6 text-xl text-muted-foreground">
-              See how WorldForger compares to other roleplay platforms. We built
+              See how GuildForger compares to other roleplay platforms. We built
               something specifically for roleplay communities - here&apos;s why it matters.
             </p>
           </div>
@@ -134,7 +134,7 @@ export default function AlternativesPage() {
                 What makes a good roleplay platform goes beyond basic forum functionality. The best roleplay platforms offer dedicated character management, organized spaces for both in-character and out-of-character content, real-time communication options, and game mechanics that enhance storytelling without getting in the way. They understand that roleplay communities have unique needs that general-purpose forum software simply wasn&apos;t designed to address.
               </p>
               <p>
-                WorldForger approaches this differently than traditional forum software or shared community platforms. Instead of adapting generic tools to roleplay needs, we built our platform from the ground up for collaborative storytelling. This means native support for <Link href="/features" className="text-primary hover:underline">character profiles</Link>, quests, virtual economies, and the organizational structures that roleplay communities actually use - without requiring plugins, workarounds, or technical expertise.
+                GuildForger approaches this differently than traditional forum software or shared community platforms. Instead of adapting generic tools to roleplay needs, we built our platform from the ground up for collaborative storytelling. This means native support for <Link href="/features" className="text-primary hover:underline">character profiles</Link>, quests, virtual economies, and the organizational structures that roleplay communities actually use - without requiring plugins, workarounds, or technical expertise.
               </p>
             </div>
           </section>
@@ -244,7 +244,7 @@ export default function AlternativesPage() {
                   {comparisonData.map((row, index) => (
                     <tr key={row.platform} className={index % 2 === 0 ? "bg-background" : "bg-muted/30"}>
                       <td className="p-4 font-medium">
-                        {row.platform === "WorldForger" ? (
+                        {row.platform === "GuildForger" ? (
                           <span className="text-primary">{row.platform}</span>
                         ) : (
                           row.platform
@@ -286,7 +286,7 @@ export default function AlternativesPage() {
           <section className="mb-16">
             <h2 className="text-2xl font-bold mb-6">Detailed Platform Comparisons</h2>
             <p className="text-muted-foreground mb-8 max-w-3xl">
-              Explore in-depth comparisons of WorldForger against specific roleplay website alternatives. Each comparison covers features, pricing, and ideal use cases.
+              Explore in-depth comparisons of GuildForger against specific roleplay website alternatives. Each comparison covers features, pricing, and ideal use cases.
             </p>
             <div className="grid gap-8 md:grid-cols-2 lg:grid-cols-3">
               {alternativesList.map((alt) => (
@@ -302,7 +302,7 @@ export default function AlternativesPage() {
                     {alt.description}
                   </p>
                   <span className="inline-block mt-4 text-sm font-medium text-primary">
-                    Compare WorldForger vs {alt.title.replace(" - ", ": ").split(":")[0].replace("WorldForger ", "").replace(" Alternative", "")} →
+                    Compare GuildForger vs {alt.title.replace(" - ", ": ").split(":")[0].replace("GuildForger ", "").replace(" Alternative", "")} →
                   </span>
                 </Link>
               ))}
@@ -359,7 +359,7 @@ export default function AlternativesPage() {
                   </li>
                   <li className="flex items-start gap-2">
                     <span className="text-primary">Support Availability:</span>
-                    <span>Does the new platform offer migration assistance? WorldForger provides dedicated support for transitions.</span>
+                    <span>Does the new platform offer migration assistance? GuildForger provides dedicated support for transitions.</span>
                   </li>
                 </ul>
               </div>
@@ -402,7 +402,7 @@ export default function AlternativesPage() {
 
           {/* CTA */}
           <div className="text-center">
-            <h2 className="text-2xl font-bold mb-4">Ready to Try WorldForger?</h2>
+            <h2 className="text-2xl font-bold mb-4">Ready to Try GuildForger?</h2>
             <p className="text-muted-foreground mb-8 max-w-2xl mx-auto">
               See for yourself why communities are switching. Start free with no
               credit card required and experience the best roleplay platform built specifically for collaborative storytelling.

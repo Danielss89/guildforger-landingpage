@@ -91,7 +91,7 @@ function renderSection(section: ContentSection, index: number) {
               <thead>
                 <tr>
                   <th className="text-left p-3 bg-primary/10 font-semibold rounded-tl-lg">
-                    WorldForger
+                    GuildForger
                   </th>
                   <th className="text-left p-3 bg-muted font-semibold rounded-tr-lg">
                     Competitor

@@ -468,6 +468,253 @@ export const blogPosts: Record<string, BlogPost> = {
           "When new games launch, multi-game communities have an advantage - built-in recruitment from existing members. When games decline, you don't lose the community. The key is maintaining engagement in the central community even when individual game activity fluctuates."
       }
     ]
+  },
+  "raid-leading-tips": {
+    slug: "raid-leading-tips",
+    title: "10 Raid Leading Tips from Veteran Guild Leaders",
+    description:
+      "Master the art of raid leading with tips from experienced guild leaders. Learn to manage your team, handle wipes, and keep morale high during progression.",
+    keywords: [
+      "raid leading",
+      "raid leader tips",
+      "guild leadership",
+      "raid management",
+      "wow raiding",
+      "mmo raids"
+    ],
+    date: "2026-01-06",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "Raid leading is one of the most demanding roles in any MMO guild. You're responsible for strategy, timing, morale, and keeping 10-40 people focused and working together. Here are 10 tips from veteran raid leaders who've led thousands of pulls."
+      },
+      {
+        type: "heading",
+        title: "Before the Raid"
+      },
+      {
+        type: "list",
+        items: [
+          "1. Know the fights inside-out - Watch videos, read guides, understand every mechanic before you explain it to others.",
+          "2. Set clear expectations - Start time, required consumables, expected attempts, break schedule.",
+          "3. Check your roster early - Know who's available, who needs to be benched, backup plans for no-shows."
+        ]
+      },
+      {
+        type: "heading",
+        title: "During the Raid"
+      },
+      {
+        type: "list",
+        items: [
+          "4. Keep callouts concise - Short, clear commands. Don't clutter comms with unnecessary talk.",
+          "5. Stay calm after wipes - Your tone sets the mood. Frustration is contagious, so is composure.",
+          "6. Call breaks proactively - Don't wait for tilt. Regular breaks keep people sharp.",
+          "7. Recognize good plays - Quick acknowledgment of good performance boosts morale."
+        ]
+      },
+      {
+        type: "heading",
+        title: "After the Raid"
+      },
+      {
+        type: "list",
+        items: [
+          "8. Log and review - Post logs, identify patterns in deaths and low performance.",
+          "9. Communicate progress - Even if you didn't kill the boss, celebrate progress milestones.",
+          "10. Ask for feedback - Best raid leaders keep improving. Ask what went well and what didn't."
+        ]
+      }
+    ]
+  },
+  "dkp-loot-systems": {
+    slug: "dkp-loot-systems",
+    title: "DKP and Loot Systems: Which One Is Right for Your Guild?",
+    description:
+      "Compare different loot distribution systems including DKP, EPGP, loot council, and more. Find the right system for your guild's culture and goals.",
+    keywords: [
+      "dkp system",
+      "guild loot",
+      "loot distribution",
+      "epgp",
+      "loot council",
+      "guild currency"
+    ],
+    date: "2026-01-04",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "Loot distribution causes more guild drama than almost anything else. The right system depends on your guild's culture, size, and goals. Here's a breakdown of the most popular options."
+      },
+      {
+        type: "heading",
+        title: "DKP (Dragon Kill Points)"
+      },
+      {
+        type: "paragraph",
+        content:
+          "The classic system. Members earn points for attendance and boss kills, spend them on loot. Pros: Transparent, rewards consistency. Cons: Hoarding behavior, doesn't account for item value differences."
+      },
+      {
+        type: "heading",
+        title: "EPGP (Effort Points / Gear Points)"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Members earn EP for contribution, spend GP for loot. Priority is EP/GP ratio. Pros: Decay prevents hoarding, ratio system is fair. Cons: More complex, requires tracking tools."
+      },
+      {
+        type: "heading",
+        title: "Loot Council"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Officers decide who gets loot based on performance, attendance, and upgrade value. Pros: Optimizes gear distribution for progression. Cons: Requires trust, can create drama if not handled transparently."
+      },
+      {
+        type: "heading",
+        title: "Choosing Your System"
+      },
+      {
+        type: "list",
+        items: [
+          "Casual guilds: Roll-based or simple DKP works fine",
+          "Progression-focused: Loot council or EPGP for optimization",
+          "Large guilds: DKP or EPGP for fairness at scale",
+          "Small tight-knit groups: Loot council with trust"
+        ]
+      }
+    ]
+  },
+  "guild-officer-guide": {
+    slug: "guild-officer-guide",
+    title: "The Complete Guild Officer Guide: Roles and Responsibilities",
+    description:
+      "Everything you need to know about being an effective guild officer. From recruitment to conflict resolution, master the skills that keep guilds running.",
+    keywords: [
+      "guild officer",
+      "officer duties",
+      "guild leadership",
+      "recruitment officer",
+      "raid leader",
+      "guild management"
+    ],
+    date: "2026-01-02",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "Guild officers are the backbone of any successful guild. They handle the day-to-day operations that keep things running smoothly. Here's what it takes to be an effective officer."
+      },
+      {
+        type: "heading",
+        title: "Common Officer Roles"
+      },
+      {
+        type: "list",
+        items: [
+          "Guild Master - Overall leadership, final decisions, guild direction",
+          "Raid Leader - Coordinates raids, handles strategy, manages raid roster",
+          "Recruitment Officer - Finds and vets new members, manages applications",
+          "Class/Role Lead - Expert in specific classes, helps members improve",
+          "Bank Officer - Manages guild resources, DKP, virtual economy",
+          "Social Officer - Organizes non-raid events, maintains culture"
+        ]
+      },
+      {
+        type: "heading",
+        title: "Key Officer Skills"
+      },
+      {
+        type: "list",
+        items: [
+          "Communication - Clear, consistent, professional messaging",
+          "Conflict Resolution - Handle drama before it spreads",
+          "Time Management - Balance officer duties with your own gameplay",
+          "Empathy - Understand member concerns and perspectives",
+          "Documentation - Keep records of decisions and policies"
+        ]
+      },
+      {
+        type: "heading",
+        title: "Avoiding Burnout"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Officer burnout kills guilds. Distribute responsibilities, take breaks when needed, and remember that this should be fun. If it's not fun anymore, it's okay to step back."
+      }
+    ]
+  },
+  "guild-bank-management": {
+    slug: "guild-bank-management",
+    title: "Guild Bank Management: Resources, Currency, and Trust",
+    description:
+      "Best practices for managing guild resources, from in-game gold to virtual currencies. Build systems that are fair, transparent, and sustainable.",
+    keywords: [
+      "guild bank",
+      "guild resources",
+      "guild treasury",
+      "dkp management",
+      "guild gold",
+      "resource management"
+    ],
+    date: "2025-12-28",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "A well-managed guild bank supports progression, rewards members fairly, and builds trust. A poorly managed one creates drama and drives members away. Here's how to get it right."
+      },
+      {
+        type: "heading",
+        title: "Transparency Is Everything"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Members should always know: what's in the bank, how resources are earned, how they're spent, and who makes decisions. Hidden bank balances breed suspicion."
+      },
+      {
+        type: "heading",
+        title: "Clear Policies"
+      },
+      {
+        type: "list",
+        items: [
+          "Deposit rules - What's expected from members? Mandatory or optional?",
+          "Withdrawal limits - Who can take what and when?",
+          "Consumable distribution - How are raid supplies handled?",
+          "Emergency funds - What's the reserve policy?"
+        ]
+      },
+      {
+        type: "heading",
+        title: "Virtual Currencies"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Beyond in-game gold, many guilds use DKP or custom currencies. Keep inflation in check with sinks (ways to spend), decay (points expire over time), or caps (maximum balance)."
+      },
+      {
+        type: "heading",
+        title: "Tools for Tracking"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Spreadsheets work but are error-prone and hard to audit. Purpose-built tools like GuildForger's virtual economy feature provide automatic tracking, member-visible balances, and transaction history."
+      }
+    ]
   }
 };
 
