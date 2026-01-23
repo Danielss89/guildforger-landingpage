@@ -183,19 +183,19 @@ const useCases = [
 
 const relatedLinks = [
   {
-    title: "Real-Time Chat",
-    href: "/features/chat",
-    description: "Complement your forums with instant messaging",
-  },
-  {
-    title: "Event Scheduling",
+    title: "All Features",
     href: "/features",
-    description: "Coordinate raids and events with your guild",
+    description: "Explore all GuildForger features and tools",
   },
   {
-    title: "Virtual Economy",
-    href: "/features/economy",
-    description: "Add DKP or custom currencies to your guild",
+    title: "Guild Building Guide",
+    href: "/guides/how-to-build-gaming-guild",
+    description: "Learn how to build a successful gaming guild",
+  },
+  {
+    title: "Use Cases",
+    href: "/use-cases",
+    description: "See how different guilds use GuildForger",
   },
   {
     title: "MMO Guild Platform",

@@ -55,9 +55,9 @@ export function Hero() {
               <ArrowRight className="ml-2 h-5 w-5" />
             </Button>
             <Button size="xl" variant="outline" asChild className="border-muted-foreground/30 hover:border-primary/50 hover:bg-primary/5">
-              <a href="#demo">
+              <a href="#how-it-works">
                 <Play className="mr-2 h-5 w-5" />
-                Watch Demo
+                See How It Works
               </a>
             </Button>
           </div>

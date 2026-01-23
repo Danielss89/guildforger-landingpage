@@ -47,14 +47,14 @@ const breadcrumbs = [
 
 const relatedLinks = [
   {
-    title: "How to Start a Guild Community",
-    href: "/guides/how-to-start-guild-community",
-    description: "Step-by-step guide to launching your own RP community.",
+    title: "How to Build a Gaming Guild",
+    href: "/guides/how-to-build-gaming-guild",
+    description: "Step-by-step guide to building a successful guild.",
   },
   {
-    title: "Guild Glossary",
-    href: "/glossary",
-    description: "Common guild terms and definitions.",
+    title: "Guild Recruitment Strategies",
+    href: "/guides/guild-recruitment-strategies",
+    description: "Proven tactics to recruit quality members.",
   },
   {
     title: "Use Cases",
