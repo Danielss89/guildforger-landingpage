@@ -153,17 +153,16 @@ export default function RootLayout({
           {children}
         </NotifyPopupProvider>
 
-        {/* Google Analytics - loaded after page interactive to avoid render blocking */}
+        {/* Privacy-friendly analytics by Plausible */}
         <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-X36FL5226Z"
-          strategy="lazyOnload"
+          src="https://analytics.eye4web.dk/js/pa-_41FKQ07EB_l0vEqiyAcl.js"
+          strategy="afterInteractive"
+          async
         />
-        <Script id="google-analytics" strategy="lazyOnload">
+        <Script id="plausible-init" strategy="afterInteractive">
           {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-X36FL5226Z');
+            window.plausible=window.plausible||function(){(plausible.q=plausible.q||[]).push(arguments)},plausible.init=plausible.init||function(i){plausible.o=i||{}};
+            plausible.init();
           `}
         </Script>
       </body>

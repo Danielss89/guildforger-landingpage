@@ -85,8 +85,8 @@ export default function CookiesPage() {
       </p>
       <ul>
         <li>
-          <strong>Google Analytics:</strong> For understanding site usage and
-          improving user experience
+          <strong>Plausible Analytics:</strong> For privacy-friendly site usage
+          analytics (no cookies, no personal data collection)
         </li>
         <li>
           <strong>Stripe:</strong> For secure payment processing
