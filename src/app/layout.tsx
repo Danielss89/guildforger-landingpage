@@ -23,33 +23,10 @@ const organizationJsonLd = {
   description:
     "GuildForger is the all-in-one platform for gaming guilds. Recruitment, DKP systems, event scheduling, attendance tracking, and member progression for MMO guilds, esports teams, and gaming clans.",
   foundingDate: "2024",
-  sameAs: [],
   contactPoint: {
     "@type": "ContactPoint",
     contactType: "customer support",
     url: "https://guildforger.online/contact",
-  },
-};
-
-// SoftwareApplication schema for SEO
-const softwareApplicationJsonLd = {
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  name: "GuildForger",
-  applicationCategory: "SocialNetworkingApplication",
-  operatingSystem: "Web",
-  description:
-    "Build legendary gaming guilds with GuildForger. Recruitment systems, DKP tracking, event scheduling, attendance management, forums, and member progression for MMO guilds, esports teams, and gaming clans.",
-  url: "https://guildforger.online",
-  offers: {
-    "@type": "Offer",
-    price: "0",
-    priceCurrency: "USD",
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "5",
-    ratingCount: "1",
   },
 };
 
@@ -140,10 +117,6 @@ export default function RootLayout({
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationJsonLd) }}
-        />
-        <script
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareApplicationJsonLd) }}
         />
       </head>
       <body

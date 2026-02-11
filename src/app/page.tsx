@@ -15,17 +15,14 @@ const softwareJsonLd = {
   name: "GuildForger",
   applicationCategory: "SocialNetworkingApplication",
   operatingSystem: "Web",
+  url: "https://guildforger.online",
   description:
     "Build legendary gaming guilds with GuildForger. Recruitment systems, DKP tracking, event scheduling, attendance management, forums, and member progression for MMO guilds, esports teams, and gaming clans.",
   offers: {
     "@type": "Offer",
     price: "0",
     priceCurrency: "USD",
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    ratingCount: "127",
+    availability: "https://schema.org/OnlineOnly",
   },
   creator: {
     "@type": "Organization",

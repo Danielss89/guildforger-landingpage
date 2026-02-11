@@ -94,7 +94,7 @@ export default async function GuidePage({ params }: PageProps) {
 
   const breadcrumbs = [
     { label: "Home", href: "/" },
-    { label: "Guides" },
+    { label: "Guides", href: "/guides" },
     { label: page.title.split(" - ")[0].substring(0, 40) + (page.title.length > 40 ? "..." : "") },
   ];
 

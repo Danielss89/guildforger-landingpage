@@ -58,7 +58,7 @@ export default async function UseCasePage({ params }: PageProps) {
 
   const breadcrumbs = [
     { label: "Home", href: "/" },
-    { label: "Use Cases" },
+    { label: "Use Cases", href: "/use-cases" },
     { label: page.title.split(" - ")[0] },
   ];
 
