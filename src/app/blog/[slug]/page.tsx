@@ -3,7 +3,6 @@ import { Metadata } from "next";
 import Link from "next/link";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
-import { NotifyCtaLink } from "@/components/notify-cta-button";
 import { Breadcrumbs } from "@/components/breadcrumbs";
 import { blogPosts, getAllBlogSlugs, getAllBlogPosts } from "@/data/blog-posts";
 import type { ContentSection } from "@/data/content-pages";
@@ -152,6 +151,24 @@ function renderSection(section: ContentSection, index: number) {
         </div>
       );
 
+    case "link": {
+      if (!section.href || !section.content) return null;
+      const className = "font-medium text-primary hover:underline";
+      return (
+        <p key={index} className="mb-4">
+          {section.href.startsWith("/") ? (
+            <Link href={section.href} className={className}>
+              {section.content}
+            </Link>
+          ) : (
+            <a href={section.href} className={className}>
+              {section.content}
+            </a>
+          )}
+        </p>
+      );
+    }
+
     default:
       return null;
   }
@@ -253,24 +270,12 @@ export default async function BlogPostPage({ params }: PageProps) {
           )}
 
           <div className="mt-16 rounded-2xl bg-gradient-to-r from-primary/10 to-primary/5 p-8 text-center">
-            <h2 className="text-2xl font-bold mb-4">Ready to Build Your Community?</h2>
-            <p className="text-muted-foreground mb-6 max-w-xl mx-auto">
-              GuildForger gives you everything you need - forums, chat, character
-              sheets, quests, and more. Start free and grow at your own pace.
+            <p className="text-muted-foreground mb-4 max-w-xl mx-auto">
+              GuildForger is a home for gaming guilds, clans and esports teams.
             </p>
-            <div className="flex flex-col sm:flex-row gap-4 justify-center">
-              <NotifyCtaLink
-                className="inline-flex items-center justify-center rounded-md bg-primary px-6 py-3 text-sm font-semibold text-primary-foreground shadow-sm hover:bg-primary/90 transition-colors"
-              >
-                Build Your Community Free
-              </NotifyCtaLink>
-              <Link
-                href="/features"
-                className="inline-flex items-center justify-center rounded-md border px-6 py-3 text-sm font-semibold hover:bg-muted transition-colors"
-              >
-                Explore Guild Features
-              </Link>
-            </div>
+            <Link href="/" className="font-semibold text-primary hover:underline">
+              See how GuildForger works
+            </Link>
           </div>
         </article>
       </main>
