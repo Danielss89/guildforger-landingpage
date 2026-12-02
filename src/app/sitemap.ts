@@ -9,9 +9,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const pagesUpdated = new Date("2026-01-23");
   const contentPagesUpdated = new Date("2026-01-23"); // src/data/content-pages.ts
   const blogPosts = getAllBlogPosts(); // newest first
-  const postUpdated = (post: (typeof blogPosts)[number]) => new Date(post.dateModified ?? post.date);
+  const blogTemplateUpdated = new Date("2026-12-02"); // src/app/blog/[slug]/page.tsx: shared by every post
+  const postWritten = (post: (typeof blogPosts)[number]) => new Date(post.dateModified ?? post.date);
+  const postUpdated = (post: (typeof blogPosts)[number]) =>
+    new Date(Math.max(postWritten(post).getTime(), blogTemplateUpdated.getTime()));
+  // The /blog index lists the posts, it does not render the post template.
   const blogUpdated = blogPosts.length
-    ? new Date(Math.max(...blogPosts.map((post) => postUpdated(post).getTime())))
+    ? new Date(Math.max(...blogPosts.map((post) => postWritten(post).getTime())))
     : pagesUpdated;
 
   // Static pages
