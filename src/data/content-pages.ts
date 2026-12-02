@@ -11,9 +11,10 @@ export interface ContentPage {
 }
 
 export interface ContentSection {
-  type: "intro" | "heading" | "paragraph" | "list" | "comparison" | "feature-grid";
+  type: "intro" | "heading" | "paragraph" | "list" | "comparison" | "feature-grid" | "link";
   title?: string;
   content?: string;
+  href?: string; // "link" only: a site path ("/blog/...") or a full https:// URL; content is the link text
   items?: string[];
   features?: { title: string; description: string }[];
   comparison?: { us: string; them: string }[];
