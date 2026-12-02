@@ -267,9 +267,9 @@ export const blogPosts: Record<string, BlogPost> = {
           "Good guild management is mostly small habits repeated: clear roles, a steady week, rules that are written down. Pick the one that is hurting most today and fix that first. If you want to see what GuildForger is built for, the next step is below."
       },
       {
-        type: "paragraph",
-        content:
-          "See how GuildForger works: https://guildforger.online"
+        type: "link",
+        content: "See how GuildForger works",
+        href: "https://guildforger.online"
       }
     ]
   },
