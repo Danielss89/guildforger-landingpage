@@ -164,6 +164,20 @@ export const blogPosts: Record<string, BlogPost> = {
       },
       {
         type: "heading",
+        title: "Handling Conflict Before It Spreads"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Every guild has disputes: a loot decision that felt unfair, a member who keeps arriving late, two officers who disagree. What matters is that members can see there is a process. Ask people to raise a problem with an officer first, not in the main channel. Hear both sides, check the written rule and decide quickly. If the rule was unclear, fix the rule and say so openly."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Keep warnings private and decisions consistent. A member who is removed should know exactly which rule was involved, and the officers should be able to say the same thing in the same words. When officers disagree, they settle it among themselves and present one answer to the guild. A leader who backs the officers in public and corrects them in private keeps both the team and the guild's trust."
+      },
+      {
+        type: "heading",
         title: "Guild Management Software: What Your Tools Must Do"
       },
       {
