@@ -5,6 +5,7 @@ export interface BlogPost {
   title: string;
   description: string;
   date: string; // ISO date string
+  dateModified?: string; // ISO date string, set when an existing post is updated
   author: string;
   keywords: string[];
   content: ContentSection[];
