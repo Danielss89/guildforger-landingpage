@@ -252,7 +252,12 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "paragraph",
         content:
-          "Start small: write your one-paragraph profile, post in one or two places and answer every applicant promptly. Adjust after your first few recruits. See how GuildForger works: https://guildforger.online"
+          "Start small: write your one-paragraph profile, post in one or two places and answer every applicant promptly. Adjust after your first few recruits."
+      },
+      {
+        type: "link",
+        content: "See how GuildForger works",
+        href: "https://guildforger.online"
       }
     ]
   },
