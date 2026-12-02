@@ -25,7 +25,10 @@ export async function generateMetadata({ params }: PageProps): Promise<Metadata>
   }
 
   return {
-    title: `${post.title} - GuildForger Blog`,
+    // The root layout's template appends " | GuildForger"; a title that would end up
+    // longer than ~70 characters is used on its own instead of being cut off.
+    title:
+      post.title.length + " | GuildForger".length <= 70 ? post.title : { absolute: post.title },
     description: post.description,
     keywords: post.keywords,
     authors: [{ name: post.author }],
@@ -168,7 +171,7 @@ export default async function BlogPostPage({ params }: PageProps) {
     headline: post.title,
     description: post.description,
     datePublished: post.date,
-    dateModified: post.date,
+    dateModified: post.dateModified ?? post.date,
     author: {
       "@type": "Person",
       name: post.author,
