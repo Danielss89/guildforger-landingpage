@@ -208,7 +208,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "paragraph",
         content:
-          "Tell members plainly that a message at the last minute is far better than silence."
+          "Tell members plainly that a message at the last minute is better than silence."
       },
       {
         type: "heading",
@@ -256,11 +256,6 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "Pick one change for this month: a fixed weekly slot, a reference time on every post, or a reminder the day before. Run it for a few weeks, look at who turned up, and adjust."
-      },
-      {
-        type: "link",
-        content: "See how GuildForger works",
-        href: "https://guildforger.online"
       }
     ]
   },
@@ -971,9 +966,9 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "raid-leading-tips": {
     slug: "raid-leading-tips",
-    title: "10 Raid Leading Tips from Veteran Guild Leaders",
+    title: "Leading a Raid: 10 Tips for Callouts, Wipes and Morale",
     description:
-      "Master the art of raid leading with tips from experienced guild leaders. Learn to manage your team, handle wipes, and keep morale high during progression.",
+      "Ten tips for the raid leader in the moment: clear callouts, calm after wipes, breaks, logs and feedback. For scheduling and attendance, see our events guide.",
     keywords: [
       "raid leading",
       "raid leader tips",
@@ -988,7 +983,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "intro",
         content:
-          "Raid leading is one of the most demanding roles in any MMO guild. You're responsible for strategy, timing, morale, and keeping 10-40 people focused and working together. Here are 10 tips from veteran raid leaders who've led thousands of pulls."
+          "Raid leading is one of the most demanding roles in any MMO guild. You're responsible for strategy, timing, morale, and keeping the whole group focused and working together. Here are 10 tips for the raid itself. If your problem is getting members to show up, read the guide on scheduling events and raids instead."
       },
       {
         type: "heading",
@@ -1024,8 +1019,13 @@ export const blogPosts: Record<string, BlogPost> = {
         items: [
           "8. Log and review - Post logs, identify patterns in deaths and low performance.",
           "9. Communicate progress - Even if you didn't kill the boss, celebrate progress milestones.",
-          "10. Ask for feedback - Best raid leaders keep improving. Ask what went well and what didn't."
+          "10. Ask for feedback - Raid leaders keep improving by asking what went well and what didn't."
         ]
+      },
+      {
+        type: "link",
+        content: "How to Schedule Guild Events and Raids People Show Up For",
+        href: "/blog/schedule-guild-events-and-raids"
       }
     ]
   },
