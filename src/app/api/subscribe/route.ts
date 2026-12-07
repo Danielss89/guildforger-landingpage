@@ -1,11 +1,49 @@
 import { NextRequest, NextResponse } from "next/server";
 
+const EMAIL_PATTERN = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+function isValidEmail(email: unknown): email is string {
+  return (
+    typeof email === "string" &&
+    email.length <= 254 &&
+    EMAIL_PATTERN.test(email)
+  );
+}
+
+// Only accept posts from a page of this site: the browser always sends Origin on a fetch POST.
+function isSameOrigin(request: NextRequest): boolean {
+  const origin = request.headers.get("origin");
+  const host =
+    request.headers.get("x-forwarded-host") ?? request.headers.get("host");
+  if (!origin || !host) {
+    return false;
+  }
+  try {
+    return new URL(origin).host === host;
+  } catch {
+    return false;
+  }
+}
+
 export async function POST(request: NextRequest) {
   try {
-    const body = await request.json();
-    const { email } = body;
+    if (!isSameOrigin(request)) {
+      return NextResponse.json({ error: "Forbidden" }, { status: 403 });
+    }
 
-    if (!email || !email.includes("@")) {
+    const body = await request.json();
+    const email = typeof body?.email === "string" ? body.email.trim() : "";
+
+    // Honeypot: the hidden "website" field is left empty by people, filled in by bots.
+    // Answer like a success so bots do not learn, but never pass the address on.
+    if (body?.website) {
+      return NextResponse.json({
+        success: true,
+        message: "You're on the list! We'll notify you when we launch."
+      });
+    }
+
+    if (!isValidEmail(email)) {
       return NextResponse.json(
         { error: "Valid email is required" },
         { status: 400 }

@@ -264,7 +264,255 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "paragraph",
         content:
-          "Good guild management is mostly small habits repeated: clear roles, a steady week, rules that are written down. Pick the one that is hurting most today and fix that first. If you want to see what GuildForger is built for, the next step is below."
+          "Good guild management is mostly small habits repeated: clear roles, a steady week, rules that are written down. Pick the one that is hurting most today and fix that first. For the officer side, see the guild officer guide."
+      },
+      {
+        type: "link",
+        content: "Read the guild officer guide",
+        href: "/blog/guild-officer-guide"
+      }
+    ]
+  },
+  "how-to-recruit-guild-members": {
+    slug: "how-to-recruit-guild-members",
+    title: "How to Recruit Members for Your Gaming Guild",
+    description:
+      "Where to find guild members, what to put in a recruitment post and how to keep new members past week one. A practical guide for guild leaders.",
+    keywords: [
+      "guild recruitment",
+      "recruit guild members",
+      "guild recruitment post",
+      "guild application questions",
+      "guild onboarding",
+      "gaming guild",
+      "guild leader"
+    ],
+    date: "2026-12-07",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "Most guilds do not struggle to find people. They struggle to find the right people and keep them past the first week. If you want to recruit guild members who stay, the work starts before you write a single post: you need to know who you are looking for and say so plainly. This guide walks through where to look, what to write, how to screen and how to welcome new members."
+      },
+      {
+        type: "heading",
+        title: "Why Guild Recruitment Fails"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Most failed recruits come down to one thing: mismatched expectations. The new member thought the guild was relaxed, and the officers expected three raid nights a week. Or the leader wanted a social group and the recruit wanted a competitive team."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Nobody lied. Nobody said enough. Every step below is a way to put expectations on the table early, while it is still easy for both sides to say 'this is not a fit'."
+      },
+      {
+        type: "heading",
+        title: "Step 1: Decide Who You Want"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Write a short profile before you recruit. Keep it to three things, and be honest about each:"
+      },
+      {
+        type: "list",
+        items: [
+          "Playtime - Which days and hours does the guild play together? What do you expect from a member in a normal week?",
+          "Goals - Are you clearing hard content, climbing a ladder, finishing quests at a relaxed pace, or mostly hanging out?",
+          "Tone - Is the chat jokey, serious, quiet? Is voice chat expected? Is there a minimum age or a language requirement?"
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Separate must-haves from nice-to-haves. 'Can attend our raid nights' is a must-have. 'Has a particular class' is often a nice-to-have. A short list of must-haves makes decisions faster and keeps you from turning away good people."
+      },
+      {
+        type: "heading",
+        title: "Step 2: Choose Where to Post"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Go where people who want what you offer are already looking. Try a few places and note which ones bring in good applications. Do not judge a channel by volume alone."
+      },
+      {
+        type: "list",
+        items: [
+          "Game forums and official recruitment boards - Many games have a dedicated section for guild ads. Read its posting rules first.",
+          "Community servers and chat groups - Look for groups built around finding teammates for your game, and follow their rules for ads.",
+          "In-game chat - Useful when it is allowed, but people see it for a few seconds. Keep it short and point to a longer post.",
+          "Your own members - Ask them to bring a friend they would happily play with. Referred recruits tend to know what they are joining.",
+          "Your own guild site - A page that explains who you are and how to apply gives every ad somewhere to point. It also lets candidates read about you before they contact an officer."
+        ]
+      },
+      {
+        type: "heading",
+        title: "Step 3: Write a Recruitment Post That Filters"
+      },
+      {
+        type: "paragraph",
+        content:
+          "A good recruitment post does not try to appeal to everyone. It helps the right people say 'that is us' and the wrong people move on. Short, specific and honest beats long and flashy."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Here is a fill-in structure you can copy. Replace the brackets with your own details."
+      },
+      {
+        type: "list",
+        items: [
+          "Headline - [Guild name] is recruiting [roles or types of member] for [game or activity].",
+          "Who we are - Two sentences on the guild: how long it has existed, what you play, the general mood.",
+          "When we play - [Days and times, with time zone]. Say which events are required and which are optional.",
+          "What we are working on - [Current goals, for example a progression target, a season, a tournament, or relaxed play].",
+          "Who we want - [Your must-haves from Step 1], in plain words.",
+          "What we offer - What members actually get: a regular group, help with gear or builds, events, a friendly voice channel. Only list what is true today.",
+          "How to apply - One clear next step: a form, a message to a named officer, or a thread. Say when applicants can expect a reply."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Keep the post updated. If you have filled your tank slots, say so. An out-of-date ad wastes the time of everyone who answers it."
+      },
+      {
+        type: "heading",
+        title: "Step 4: Screen With a Few Good Questions"
+      },
+      {
+        type: "paragraph",
+        content:
+          "An application does not need to be long. Five to eight questions is plenty. Ask what you need to know to make a decision, and nothing more."
+      },
+      {
+        type: "list",
+        items: [
+          "What do you play, and what do you want from it right now?",
+          "What days and times can you usually play, and in which time zone?",
+          "What guilds or groups have you been in before, and what made you leave?",
+          "What do you enjoy most: progression, competition, socialising, or helping others?",
+          "What is one thing you want from a guild that you did not get elsewhere?",
+          "Is there anything we should know about your schedule or play style?"
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "The answers matter, and so does how people write them. Careful, honest answers tell you more than a perfect resume. Ask for nothing personal: an in-game name and play habits are enough. Never ask for real names, addresses or anything private, and be careful with applicants who may be under 18."
+      },
+      {
+        type: "paragraph",
+        content:
+          "If you can, follow the form with a short voice or text chat. Ten relaxed minutes show you whether someone will fit the tone of the group, which a form cannot."
+      },
+      {
+        type: "heading",
+        title: "Step 5: Use a Trial Period"
+      },
+      {
+        type: "paragraph",
+        content:
+          "A trial takes pressure off everyone. The new member can leave without awkwardness and you can end it without a fight. Agree on three things at the start: how long it lasts, what you will look at (turning up, attitude, willingness to learn) and who will give feedback at the end."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Give a clear answer when the trial ends. Silence is the fastest way to lose a good recruit."
+      },
+      {
+        type: "heading",
+        title: "Step 6: Onboard in the First Week"
+      },
+      {
+        type: "paragraph",
+        content:
+          "The first week decides whether a new member stays. Do not leave them to work it out alone."
+      },
+      {
+        type: "list",
+        items: [
+          "Welcome them where the guild can see it, and have one officer be their first contact.",
+          "Send a short 'how we do things' note: rules, schedule, how events are announced, who to ask.",
+          "Invite them to one activity in the first few days, ideally something small and friendly.",
+          "Introduce them to two or three current members with similar interests.",
+          "Check in after the first week and ask what is unclear or missing."
+        ]
+      },
+      {
+        type: "heading",
+        title: "Step 7: Keep Members Once They Are In"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Every member who leaves is another recruitment need, so retention is recruitment. Three habits help most:"
+      },
+      {
+        type: "list",
+        items: [
+          "Roles - Give members something to own, such as organising an event, welcoming newcomers or keeping the schedule. People stay where they matter.",
+          "Events - A regular rhythm of activities, including some that are not about progression, gives members a reason to log in.",
+          "Recognition - Thank people in public for specific things. Small, honest thanks cost nothing and are remembered."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "For more on this, see our posts on guild engagement strategies and on the guild officer role."
+      },
+      {
+        type: "heading",
+        title: "Common Recruitment Mistakes"
+      },
+      {
+        type: "list",
+        items: [
+          "Recruiting in a panic - Filling slots fast after a few departures usually means taking people who do not fit.",
+          "Hiding the hard parts - If raid nights are mandatory, say so in the ad, not after the invite.",
+          "Slow replies - Good applicants often apply in several places. A reply within a day or two keeps you in the running.",
+          "Leaving newcomers alone - No welcome and no first contact means many leave quietly.",
+          "Judging only on skill - A pleasant member who turns up is often worth more than a skilled one who creates friction.",
+          "Never updating the ad - Old posts bring the wrong applicants and reflect badly on the guild."
+        ]
+      },
+      {
+        type: "heading",
+        title: "Frequently Asked Questions"
+      },
+      {
+        type: "paragraph",
+        content:
+          "How many members does a guild need? It depends on what you do. Your game's group content sets the minimum number of people who can play together, and you will need more than that to cover days when some are away. Many guilds do better with a smaller group that turns up than a large roster that does not."
+      },
+      {
+        type: "paragraph",
+        content:
+          "How long should a trial period last? Long enough to see a new member in a few normal weeks of guild life, and short enough that nobody feels stuck. Agree the length in advance and stick to it."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Should I recruit friends of current members? Often yes. They arrive knowing someone and usually understand what the guild is. They still go through the same application and trial as everyone else, so the process stays fair."
+      },
+      {
+        type: "paragraph",
+        content:
+          "What if a new member is not a fit? Say so kindly and soon, thank them for their time, and keep the door open if it is only a matter of timing. Be specific about the reason; vague answers cause more hurt than honest ones."
+      },
+      {
+        type: "heading",
+        title: "Where to Go From Here"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Start small: write your one-paragraph profile, post in one or two places and answer every applicant promptly. Adjust after your first few recruits."
       },
       {
         type: "link",
@@ -447,9 +695,9 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "mmo-guild-management-guide": {
     slug: "mmo-guild-management-guide",
-    title: "How to Build a Successful MMO Guild in 2026",
+    title: "MMO Guilds: Raids, Patches and Keeping Members Through Farm Content",
     description:
-      "Complete guide to building and running an MMO guild. From raid scheduling to loot distribution, learn what makes MMO guilds thrive.",
+      "What sets an MMO guild apart: timezone-aware raid nights, patch-day planning and ways to keep members engaged once progression slows.",
     keywords: [
       "mmo guild management",
       "mmo guild",
@@ -494,7 +742,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "feature-grid",
         features: [
-          { title: "Event Calendar", description: "Raid scheduling with timezone conversion and sign-up tracking" },
+          { title: "Event Calendar", description: "Raid scheduling with timezone conversion and RSVP tracking" },
           { title: "Roster Management", description: "Track member roles, gear levels, and availability" },
           { title: "Strategy Guides", description: "Centralized boss strategies that don't get lost in chat" },
           { title: "Loot Tracking", description: "Fair systems for tracking who gets what" },
@@ -519,6 +767,11 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "The challenge isn't getting members excited during progression - it's maintaining engagement during farm content. Use progression systems to reward consistent participation. Create ongoing activities like alt runs, achievement hunting, and social events. Celebrate member anniversaries and guild milestones to maintain community feeling year-round."
+      },
+      {
+        type: "link",
+        content: "Guild management: roles, tools and routines",
+        href: "/blog/guild-management-guide"
       }
     ]
   },
@@ -855,9 +1108,9 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "guild-officer-guide": {
     slug: "guild-officer-guide",
-    title: "The Complete Guild Officer Guide: Roles and Responsibilities",
+    title: "Guild Officer Guide: Skills, Burnout and Sharing the Load",
     description:
-      "Everything you need to know about being an effective guild officer. From recruitment to conflict resolution, master the skills that keep guilds running.",
+      "The skills an officer needs, how to avoid burnout and how to share the work so no single officer carries the guild.",
     keywords: [
       "guild officer",
       "officer duties",
@@ -911,6 +1164,11 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "Officer burnout kills guilds. Distribute responsibilities, take breaks when needed, and remember that this should be fun. If it's not fun anymore, it's okay to step back."
+      },
+      {
+        type: "link",
+        content: "Guild management: roles, tools and routines",
+        href: "/blog/guild-management-guide"
       }
     ]
   },
