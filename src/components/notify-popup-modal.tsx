@@ -12,6 +12,7 @@ interface NotifyPopupModalProps {
 
 export default function NotifyPopupModal({ isOpen, onClose }: NotifyPopupModalProps) {
   const [email, setEmail] = React.useState("");
+  const [website, setWebsite] = React.useState("");
   const [status, setStatus] = React.useState<"idle" | "loading" | "success" | "error">("idle");
   const [message, setMessage] = React.useState("");
   const inputRef = React.useRef<HTMLInputElement>(null);
@@ -28,6 +29,7 @@ export default function NotifyPopupModal({ isOpen, onClose }: NotifyPopupModalPr
     if (!isOpen) {
       setTimeout(() => {
         setEmail("");
+        setWebsite("");
         setStatus("idle");
         setMessage("");
       }, 300);
@@ -72,7 +74,7 @@ export default function NotifyPopupModal({ isOpen, onClose }: NotifyPopupModalPr
       const response = await fetch("/api/subscribe", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ email }),
+        body: JSON.stringify({ email, website }),
       });
 
       const data = await response.json();
@@ -145,6 +147,20 @@ export default function NotifyPopupModal({ isOpen, onClose }: NotifyPopupModalPr
                 </div>
 
                 <form onSubmit={handleSubmit} className="space-y-4">
+                  {/* Honeypot: hidden from people, bots fill it in */}
+                  <div aria-hidden="true" className="absolute -left-[10000px] h-px w-px overflow-hidden">
+                    <label>
+                      Website
+                      <input
+                        type="text"
+                        name="website"
+                        tabIndex={-1}
+                        autoComplete="off"
+                        value={website}
+                        onChange={(e) => setWebsite(e.target.value)}
+                      />
+                    </label>
+                  </div>
                   <div className="relative">
                     <Mail className="absolute left-3 top-1/2 -translate-y-1/2 h-5 w-5 text-muted-foreground" />
                     <input
