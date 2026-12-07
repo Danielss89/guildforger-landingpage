@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout title="Privacy Policy" lastUpdated="January 21, 2026">
+    <LegalLayout title="Privacy Policy" lastUpdated="December 7, 2026">
       <p>
         GuildForger (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your
         privacy. This Privacy Policy explains how we collect, use, disclose, and
@@ -95,7 +95,10 @@ export default function PrivacyPage() {
         </li>
         <li>
           <strong>Service Providers:</strong> With third-party vendors who perform
-          services on our behalf (hosting, payment processing, analytics)
+          services on our behalf (hosting, payment processing, analytics),
+          including Vercel (hosting of this website) and MailerLite (EU; stores
+          the email address you give us in the &quot;notify me&quot; form and
+          sends you our launch notification)
         </li>
         <li>
           <strong>Community Administrators:</strong> Community admins can see

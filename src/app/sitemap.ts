@@ -7,6 +7,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   // lastmod is the date a page's content last changed (from the git history), not the
   // build time: bump the date here when you change a page's content.
   const pagesUpdated = new Date("2026-01-23");
+  const privacyUpdated = new Date("2026-12-07");
   const contentPagesUpdated = new Date("2026-01-23"); // src/data/content-pages.ts
   const blogPosts = getAllBlogPosts(); // newest first
   const blogTemplateUpdated = new Date("2026-12-02"); // src/app/blog/[slug]/page.tsx: shared by every post
@@ -67,7 +68,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     {
       url: `${baseUrl}/privacy`,
-      lastModified: pagesUpdated,
+      lastModified: privacyUpdated,
       changeFrequency: "yearly",
       priority: 0.3,
     },

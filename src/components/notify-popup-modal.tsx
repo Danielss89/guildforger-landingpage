@@ -2,6 +2,7 @@
 
 import * as React from "react";
 import { X, Sparkles, Mail, Loader2, CheckCircle } from "lucide-react";
+import Link from "next/link";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
 
@@ -160,6 +161,14 @@ export default function NotifyPopupModal({ isOpen, onClose }: NotifyPopupModalPr
                       disabled={status === "loading"}
                     />
                   </div>
+
+                  <p className="text-xs text-muted-foreground">
+                    We use your email only to tell you when we launch. See our{" "}
+                    <Link href="/privacy" className="underline hover:text-foreground">
+                      privacy policy
+                    </Link>
+                    .
+                  </p>
 
                   {status === "error" && (
                     <p className="text-sm text-red-500">{message}</p>
