@@ -13,6 +13,257 @@ export interface BlogPost {
 }
 
 export const blogPosts: Record<string, BlogPost> = {
+  "schedule-guild-events-and-raids": {
+    slug: "schedule-guild-events-and-raids",
+    title: "How to Schedule Guild Events and Raids People Show Up For",
+    description:
+      "How to pick event times, handle time zones, run RSVPs and reminders, and set fair attendance rules so fewer members miss your guild events and raids.",
+    keywords: [
+      "guild event manager",
+      "raid scheduling",
+      "guild event scheduling",
+      "guild time zones",
+      "guild attendance policy",
+      "raid attendance",
+      "guild leader"
+    ],
+    date: "2026-12-28",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "A raid night with two missing members is worse than one that never happened. Everyone who showed up waits, the group content cannot start, and the next event feels a little less worth attending. If you lead a guild or run raids, scheduling is the quiet job that decides whether your events happen at all. This guide covers how to pick times, handle time zones, run RSVPs, send reminders and set attendance rules that members accept as fair."
+      },
+      {
+        type: "heading",
+        title: "Why Members Miss Events"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Before you change anything, find out why people are missing. Most no-shows fall into a few groups, and each one needs a different fix."
+      },
+      {
+        type: "list",
+        items: [
+          "They did not know - The event was announced once, in a channel they do not read, or at a time they converted wrongly.",
+          "They forgot - Life got in the way between the announcement and the start.",
+          "The time does not fit - The slot suits half the roster and is impossible for the rest.",
+          "Nothing was at stake - Nobody noticed they were absent, so staying home cost nothing.",
+          "They burned out - Too many events, too close together, with too much expected of everyone."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Ask five or six of your regular members which one sounds like them. A short, friendly conversation will tell you more than any rule you could invent."
+      },
+      {
+        type: "heading",
+        title: "Pick a Regular Rhythm"
+      },
+      {
+        type: "paragraph",
+        content:
+          "The most reliable way to reduce no-shows is to make events predictable. When raid night is always the same evening at the same time, members plan their week around it. When it moves every week, each event is a fresh negotiation and some people drop out of it."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Start with fewer fixed slots than you think you need. Two reliable nights beat four shaky ones. You can always add an extra event when the core ones are healthy, and an extra event that is clearly optional causes much less friction than a fourth mandatory night."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Keep the length clear too: say when the event ends and whether people can leave early."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Choose the slot with data, not guesses. Ask members which evenings they can usually play, count the answers, and pick the slot that fits the most of your core group. Then tell everyone the reasoning, including the members the slot does not suit. People accept a time more easily when they can see it was chosen fairly."
+      },
+      {
+        type: "heading",
+        title: "Handle Time Zones Without Confusion"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Time zones cause more missed events than laziness does. A guild with members in several regions will always have someone converting times in their head, and sooner or later someone gets it wrong, especially when clocks change in one region and not another."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Use one reference time for the whole guild. Pick a single zone, state it every time, and never post an event without it. Many guilds use the zone of the game's servers, or the zone where most of the officers live. The choice matters less than sticking to it."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Then help members see their own local time. Where your tools show events in each member's local time, use that. Where they do not, post the time in two or three of the zones your members actually live in, or point to a time converter in your pinned message. Do not make anyone calculate."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Watch for clock changes. Daylight saving starts and ends on different dates in different parts of the world, so a fixed evening in one zone can shift by an hour for members in another. Mention it a week ahead whenever a change is coming, and tell members which time stays fixed."
+      },
+      {
+        type: "paragraph",
+        content:
+          "If your members are spread too widely for one slot, run two. A second event at a different hour, led by a different officer, keeps members from being shut out."
+      },
+      {
+        type: "heading",
+        title: "Use RSVPs and Reserves"
+      },
+      {
+        type: "paragraph",
+        content:
+          "An RSVP turns a vague plan into a commitment. When a member says yes in writing, they are far more likely to turn up than when they were simply told the date. It also gives you something you cannot get any other way: a head count before the event, while you can still do something about it."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Keep RSVPs simple. Three answers are enough: coming, not coming, and maybe. Ask the maybes to settle on yes or no by a set time, for example a day before the event."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Open RSVPs early and close them at a clear point. Closing gives you time to fix problems. If your raid needs a minimum number of people and the list is short at closing time, you can recruit stand-ins, change the plan or move the event, instead of finding out when everyone is already waiting."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Name reserves. A reserve is a member who is not guaranteed a place but is ready to fill one. They are your insurance against last-minute gaps, and they should be treated well: tell them early that they are on the list, give them a fair turn in the main group over time, and thank them when they step in."
+      },
+      {
+        type: "heading",
+        title: "Send Reminders That Work"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Even committed members forget. Reminders are not nagging; they are part of the service a guild offers. Two are usually enough: one a day or two before, and one shortly before the start."
+      },
+      {
+        type: "list",
+        items: [
+          "The day before - Date, time in the reference zone, what you will do and what to bring or prepare.",
+          "Shortly before the start - A short nudge with where to meet. Keep it to one line.",
+          "After a no-answer - A private message to anyone who answered maybe and never confirmed."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Send reminders where members actually look. If most of your guild answers in one channel, use that one. A reminder buried in a channel nobody reads is the same as no reminder."
+      },
+      {
+        type: "heading",
+        title: "Set Attendance Rules That Are Fair"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Some attendance expectation is reasonable. A raid team needs people who show up, and members who carry that load deserve to know others will too. But rules that feel arbitrary or harsh drive away exactly the members you want to keep."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Write the rules down and keep them short. A fair attendance rule answers four questions: what counts as being present, how much notice is expected for an absence, what happens after repeated no-shows, and who decides. When members know the answers in advance, enforcing them feels like keeping a promise, not punishing someone."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Distinguish between telling you and not telling you. A member who says on Tuesday that they cannot make Thursday has done their part. A member who simply disappears has not. Treat the two differently, and say so in your rules."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Apply rules the same way to everyone, including officers. Nothing erodes trust faster than an exception for friends. If you need flexibility, build it into the rule itself, for example by allowing a set number of absences with notice."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Talk before you act. A member who misses several events in a row may be having a hard time with work, health or something at home. A private, kind message first usually settles the matter better than a warning."
+      },
+      {
+        type: "heading",
+        title: "Handle Last-Minute Cancellations"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Some cancellations are unavoidable. What matters is whether you can absorb them. Decide in advance what you do when the group is short on the day."
+      },
+      {
+        type: "list",
+        items: [
+          "Call the reserves - Ask them in the order you agreed, with a short deadline to answer.",
+          "Change the content - If you are one or two short, run something smaller instead of cancelling the evening.",
+          "Postpone early - If you will clearly not make it, say so quickly. Cancelling thirty minutes before the start respects everyone's time more than waiting until the hour has passed.",
+          "Say thank you - Thank those who gave notice, so telling you early becomes the normal thing to do."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Tell members plainly that a message at the last minute is far better than silence."
+      },
+      {
+        type: "heading",
+        title: "Review What Worked"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Scheduling is never finished. Every month or so, look back at your last handful of events with a few simple questions: how many people said yes, how many arrived on time, which slots filled best, and which reminders got answers."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Ask the members too. A two-question check-in, such as whether the time still suits them and whether the pace is right, shows you problems before they turn into departures."
+      },
+      {
+        type: "heading",
+        title: "Frequently Asked Questions"
+      },
+      {
+        type: "paragraph",
+        content:
+          "How far ahead should I announce an event? Regular events should already be on the calendar. For one-off events, give at least a week where you can, and longer when members live in many time zones."
+      },
+      {
+        type: "paragraph",
+        content:
+          "How do I schedule across very different time zones? Pick one reference time, show local times where you can, and consider running two slots so that no region is permanently left out."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Should I punish no-shows? Start with a conversation. Use consequences only for repeated, unannounced absences, and make sure the rule was written down before you apply it."
+      },
+      {
+        type: "paragraph",
+        content:
+          "What if the same few members always cancel? Talk to them privately. The slot may not suit them, or they may be overcommitted. Sometimes the right answer is a lighter role, such as reserve."
+      },
+      {
+        type: "heading",
+        title: "Where to Go From Here"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Pick one change for this month: a fixed weekly slot, a reference time on every post, or a reminder the day before. Run it for a few weeks, look at who turned up, and adjust."
+      },
+      {
+        type: "link",
+        content: "See how GuildForger works",
+        href: "https://guildforger.online"
+      }
+    ]
+  },
   "how-to-recruit-guild-members": {
     slug: "how-to-recruit-guild-members",
     title: "How to Recruit Members for Your Gaming Guild",
