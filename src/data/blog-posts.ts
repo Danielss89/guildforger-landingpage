@@ -245,11 +245,6 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "Talk to them privately first. Find out whether something changed in their life, check the expectation you agreed, and adjust the schedule or their role if that is possible. If nothing changes, a clear conversation about whether the team is the right fit is kinder than letting it drag on."
-      },
-      {
-        type: "link",
-        content: "See how GuildForger works",
-        href: "https://guildforger.online"
       }
     ]
   },
@@ -752,9 +747,9 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "esports-team-management": {
     slug: "esports-team-management",
-    title: "Esports Team Management: Building a Winning Organization",
+    title: "Esports Organizations: Running Multiple Rosters and Team Culture",
     description:
-      "Learn how to structure and manage an esports team for success. From practice schedules to performance tracking.",
+      "How an esports organization stays organised across several rosters: shared systems, team culture and accountability for members.",
     keywords: [
       "esports team management",
       "esports organization",
@@ -770,7 +765,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "intro",
         content:
-          "Running an esports team requires more than talented players. You need structure, systems, and organization to turn individual skill into team success. Whether you're managing an amateur squad or semi-pro roster, these principles apply."
+          "Running an esports organization takes more than talented members. You need structure, systems and a team culture that holds up across rosters, from an amateur squad to a semi-pro line-up. This post looks at the organisation level: culture, accountability and running more than one roster. For the day-to-day work of a captain or manager, see the full guide."
       },
       {
         type: "heading",
@@ -779,7 +774,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "paragraph",
         content:
-          "Most esports teams fail not because of lack of talent, but lack of infrastructure. Practice schedules fall apart, scrims get missed, and communication breaks down. The teams that win consistently are the ones with systems."
+          "Many esports teams struggle not because of a lack of talent, but a lack of infrastructure. Practice schedules fall apart, scrims get missed, and communication breaks down. The teams that win consistently are the ones with systems."
       },
       {
         type: "heading",
@@ -819,6 +814,11 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "Many organizations run teams across multiple games or have academy/main rosters. This multiplies complexity. You need clear organizational structure, separate spaces for each team, and unified systems that work across the organization."
+      },
+      {
+        type: "link",
+        content: "Esports Team Management: A Guide for Captains and Managers",
+        href: "/blog/esports-team-management-guide"
       }
     ]
   },
