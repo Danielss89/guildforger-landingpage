@@ -90,7 +90,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "paragraph",
         content:
-          "Time zones cause more missed events than laziness does. A guild with members in several regions will always have someone converting times in their head, and sooner or later someone gets it wrong, especially when clocks change in one region and not another."
+          "Time zones are a common reason for missed events. A guild with members in several regions will always have someone converting times in their head, and sooner or later someone gets it wrong, especially when clocks change in one region and not another."
       },
       {
         type: "paragraph",
@@ -119,7 +119,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "paragraph",
         content:
-          "An RSVP turns a vague plan into a commitment. When a member says yes in writing, they are far more likely to turn up than when they were simply told the date. It also gives you something you cannot get any other way: a head count before the event, while you can still do something about it."
+          "An RSVP turns a vague plan into a commitment. When a member says yes in writing, they are more likely to turn up than when they were simply told the date. It also gives you something you cannot get any other way: a head count before the event, while you can still do something about it."
       },
       {
         type: "paragraph",
