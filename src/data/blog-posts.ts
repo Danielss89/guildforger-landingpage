@@ -584,9 +584,9 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "guild-recruitment-guide": {
     slug: "guild-recruitment-guide",
-    title: "Guild Recruitment: Finding and Keeping Quality Members",
+    title: "Guild Applications and Retention: Evaluate Candidates, Keep Members",
     description:
-      "Master the art of guild recruitment. Learn how to attract the right members, evaluate applications, and retain your best players.",
+      "How to evaluate guild applications, run a trial period and keep the members you accept. A guide for officers who review candidates and care about retention.",
     keywords: [
       "guild recruitment",
       "recruiting members",
@@ -595,13 +595,13 @@ export const blogPosts: Record<string, BlogPost> = {
       "quality recruitment",
       "guild growth"
     ],
-    date: "2026-01-10",
+    date: "2026-12-08",
     author: "GuildForger Team",
     content: [
       {
         type: "intro",
         content:
-          "Recruitment makes or breaks guilds. Recruit too fast and you dilute culture. Recruit too slow and you stagnate. The best guilds have systematic approaches to finding, evaluating, and retaining quality members."
+          "Accepting members makes or breaks guilds. Accept too fast and you dilute culture. Accept too slowly and you stagnate. This guide covers the two steps after a candidate shows interest: evaluating the application and keeping the member once they join."
       },
       {
         type: "heading",
@@ -610,11 +610,11 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "paragraph",
         content:
-          "Before you recruit, know what you need. Skill level? Availability? Personality? Role/class? Be specific about requirements versus nice-to-haves. A clear profile helps you evaluate candidates and helps candidates self-select."
+          "Before you recruit, know what you need. Skill level? Availability? Personality? Role/class? Be specific about requirements versus nice-to-haves. A clear profile helps you evaluate applications and helps candidates decide for themselves whether to apply."
       },
       {
         type: "heading",
-        title: "Recruitment Channels"
+        title: "Where Applicants Come From"
       },
       {
         type: "list",
@@ -622,8 +622,8 @@ export const blogPosts: Record<string, BlogPost> = {
           "In-game recruitment - Still the most effective for many games",
           "Reddit and forums - Game-specific subreddits and community forums",
           "Discord servers - Public LFG servers for your game",
-          "Social media - Twitter/X, TikTok for reaching younger players",
-          "Referrals - Your best members often know other good players"
+          "Social media - Twitter/X, TikTok",
+          "Referrals - Your best members often know other good candidates"
         ]
       },
       {
@@ -637,8 +637,8 @@ export const blogPosts: Record<string, BlogPost> = {
           { title: "Trial Period", description: "Test fit before full membership commitment" },
           { title: "Interview/Voice Chat", description: "Get to know applicants beyond their application" },
           { title: "References", description: "Check with previous guilds when possible" },
-          { title: "Clear Expectations", description: "Make sure applicants know what they're signing up for" },
-          { title: "Fast Response", description: "Good players don't wait around - respond quickly" }
+          { title: "Clear Expectations", description: "Make sure applicants know what the guild expects of them" },
+          { title: "Fast Response", description: "Good candidates don't wait around - respond quickly" }
         ]
       },
       {
@@ -649,6 +649,11 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "The best recruitment strategy is retention. Every member who leaves is a recruitment need. Focus on keeping your good members through recognition, progression systems, and community building. A reputation for member satisfaction is your best recruiting tool."
+      },
+      {
+        type: "link",
+        content: "Read next: How to Recruit Members for Your Gaming Guild",
+        href: "/blog/how-to-recruit-guild-members"
       }
     ]
   },
