@@ -595,7 +595,7 @@ export const blogPosts: Record<string, BlogPost> = {
       "quality recruitment",
       "guild growth"
     ],
-    date: "2026-12-07",
+    date: "2026-12-08",
     author: "GuildForger Team",
     content: [
       {
