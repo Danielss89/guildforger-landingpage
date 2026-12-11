@@ -4,6 +4,7 @@ import Link from "next/link";
 import { Header } from "@/components/layout/header";
 import { Footer } from "@/components/layout/footer";
 import { Breadcrumbs } from "@/components/breadcrumbs";
+import { NotifyCtaButton } from "@/components/notify-cta-button";
 import { blogPosts, getAllBlogSlugs, getAllBlogPosts } from "@/data/blog-posts";
 import type { ContentSection } from "@/data/content-pages";
 
@@ -276,6 +277,9 @@ export default async function BlogPostPage({ params }: PageProps) {
             <Link href="/" className="font-semibold text-primary hover:underline">
               See how GuildForger works
             </Link>
+            <div className="mt-6">
+              <NotifyCtaButton>Tell me when it opens</NotifyCtaButton>
+            </div>
           </div>
         </article>
       </main>
