@@ -13,6 +13,241 @@ export interface BlogPost {
 }
 
 export const blogPosts: Record<string, BlogPost> = {
+  "esports-team-management-guide": {
+    slug: "esports-team-management-guide",
+    title: "Esports Team Management: A Guide for Captains and Managers",
+    description:
+      "Esports team management in practice: who does what, how to run practice, how to communicate, and how to keep a team together through conflict and burnout.",
+    keywords: [
+      "esports team management",
+      "esports team captain",
+      "esports manager",
+      "team practice schedule",
+      "team communication",
+      "esports roles",
+      "team burnout"
+    ],
+    date: "2026-12-21",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "A team with strong mechanics can still lose to a team that is simply better run. Practice starts on time, everyone knows their job, and problems get raised before they grow. If you are a captain or a manager, that work is yours. This guide covers how to split responsibilities, plan a week, set communication rules, handle conflict and burnout, and bring in new members."
+      },
+      {
+        type: "heading",
+        title: "Captain vs Manager: Who Does What"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Small teams often have one person doing both jobs, and that is where things get muddy. The two jobs are different, even if one person holds both for a while."
+      },
+      {
+        type: "list",
+        items: [
+          "The captain owns the game. They lead in matches, make the calls under pressure, run the tactical side of practice and set the standard for how the team plays.",
+          "The manager owns the team around the game. They handle the schedule, scrim and match logistics, attendance, contact with other teams and organizers, and the paperwork that nobody enjoys.",
+          "When there is only one of you, write down which hat you are wearing. A decision about who plays a map is a captain decision. A decision about moving practice to Thursday is a manager decision. Keeping them apart makes it easier to explain your choices."
+        ]
+      },
+      {
+        type: "heading",
+        title: "Roles and Delegation"
+      },
+      {
+        type: "paragraph",
+        content:
+          "You do not need a large staff. You do need every job to have a name next to it. Common roles on competitive teams:"
+      },
+      {
+        type: "list",
+        items: [
+          "Coach: builds the practice plan, gives feedback and helps each member improve. Often stands outside the active roster.",
+          "Analyst: watches recordings of your matches and of opponents, and turns them into a short list of things to change.",
+          "In-game leader or caller: makes the live calls. This is often the captain, but it does not have to be.",
+          "Substitutes: members who know the team's systems well enough to step in. Treat them as part of the team, not as a waiting room.",
+          "Scheduler or admin: keeps the calendar and sends reminders. Usually the manager, but it is a good job to hand to a reliable member."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Delegate whole jobs, not scraps of tasks. 'You own the scrim calendar' works better than 'can you check if anyone is free on Tuesday'. Agree what done looks like, and check in on it once a week rather than hovering."
+      },
+      {
+        type: "heading",
+        title: "A Weekly Rhythm: Practice, Review, Rest"
+      },
+      {
+        type: "paragraph",
+        content:
+          "A steady week beats a heroic one. Teams that practice at the same times each week, and know what each session is for, waste less energy on logistics. A simple pattern:"
+      },
+      {
+        type: "list",
+        items: [
+          "Focused practice sessions: one clear goal each, such as a specific strategy, a map, or a situation that has been costing you rounds. Say the goal at the start.",
+          "Scrims or matches: use them to test what you practiced, not as a replacement for practice.",
+          "A review session: go through recordings of the week's matches together. Pick two or three moments and discuss them. More than that and nothing sticks.",
+          "At least one day off: no practice, no review, no team chat about the game. Put it in the schedule so nobody feels guilty for taking it."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Fix the week first, then adjust as you learn. If your team plays a season with set match days, build the rest of the week around them."
+      },
+      {
+        type: "heading",
+        title: "Communication Rules In and Out of Matches"
+      },
+      {
+        type: "paragraph",
+        content:
+          "In a match, communication should be short and consistent. Agree a few things in advance and write them down:"
+      },
+      {
+        type: "list",
+        items: [
+          "Who makes the calls, and who can interrupt them.",
+          "The words you use for the same situation, so nobody has to guess.",
+          "A rule for after a mistake: note it, move on, discuss it in review. Nobody gets blamed while the match is still being played."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Outside matches, the problem is usually the opposite: too many places and too many messages. Pick one place for schedule changes and announcements, one for casual chat and one for match-day coordination. Agree how fast people should reply to availability questions. If an announcement can be missed, it will be, so keep important ones in one pinned spot."
+      },
+      {
+        type: "heading",
+        title: "Scheduling Across Time Zones"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Online teams often span several time zones, and schedules slip when nobody is sure what 8 PM means. Share times with a time zone attached, or in one agreed reference time. Remember that clocks change on different dates in different countries, so a practice that was fine last month may shift for some members."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Ask each member for the hours they can reliably commit to, then look for the overlap. Build your fixed sessions inside it. Be honest about school, work and sleep: a schedule that only works if everyone gives up sleep will break within weeks. Where members are young, keep late sessions off the table and make sure sessions end at times that suit their families."
+      },
+      {
+        type: "heading",
+        title: "Handling Conflict"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Every team has disagreements. What matters is whether they get dealt with. A few habits help:"
+      },
+      {
+        type: "list",
+        items: [
+          "Talk to people early and in private, before a small annoyance becomes a team-wide problem.",
+          "Describe what happened and what you need, not what kind of person someone is. 'You were late to the last three sessions and we started short' is easier to hear than 'you do not care'.",
+          "Listen to the other side before you decide.",
+          "Write down your team's expectations for attendance, conduct and respect, so you are pointing to an agreement and not to your opinion.",
+          "If two members cannot work things out, step in as a neutral third party, or ask someone outside the dispute to help."
+        ]
+      },
+      {
+        type: "heading",
+        title: "Spotting and Preventing Burnout"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Burnout rarely announces itself. It looks like missed sessions, flat energy in practice, short replies in chat or a member who used to joke around going quiet. Treat those signs as information, not as a lack of effort."
+      },
+      {
+        type: "list",
+        items: [
+          "Protect rest days and holidays in the schedule.",
+          "Vary practice so it does not feel like the same day repeated.",
+          "Ask how people are doing as a regular check-in, not only after a bad result.",
+          "Make it easy to say 'I need a week off' without being judged for it.",
+          "Remember that people have lives beyond the team. Exams, jobs and family come first, and a good team makes room for that."
+        ]
+      },
+      {
+        type: "heading",
+        title: "Recruiting and Trialling New Members"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Skill is part of the picture, but a good fit also depends on availability, attitude and how someone takes feedback. Decide what you need before you look: a role, the hours, and the kind of team culture you want. Our recruitment guide covers where to find people and how to write a post that attracts the right ones."
+      },
+      {
+        type: "link",
+        content: "How to Recruit Members for Your Gaming Guild",
+        href: "/blog/how-to-recruit-guild-members"
+      },
+      {
+        type: "paragraph",
+        content:
+          "For a trial, agree the length and what you will assess before it begins. Include time in practice and at least one review session, so you see how the person handles feedback. Tell them how the decision will be made and when they will hear back. Whatever the answer, give clear feedback. Ask for a parent or guardian's agreement before involving anyone under 18."
+      },
+      {
+        type: "heading",
+        title: "Simple Ways to Track Progress"
+      },
+      {
+        type: "paragraph",
+        content:
+          "You do not need a dashboard. A shared document or spreadsheet is enough if you keep it up to date. Track a small number of things that connect to your goals:"
+      },
+      {
+        type: "list",
+        items: [
+          "Attendance at practice and matches.",
+          "Results of scrims and matches, with a note on what you tried.",
+          "One or two improvement goals per member, reviewed every few weeks.",
+          "The list of things from review that you agreed to change, and whether you did."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Review the numbers together, and treat them as a conversation starter rather than a verdict on any one member."
+      },
+      {
+        type: "heading",
+        title: "FAQ"
+      },
+      {
+        type: "heading",
+        title: "Do we need both a captain and a manager?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Not always. Many small teams have one person doing both. It helps to split the jobs once the team has regular matches, because match preparation and team logistics both need attention at the same time."
+      },
+      {
+        type: "heading",
+        title: "How often should a team practice?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "It depends on your members' availability and your goals. Pick a schedule that the whole team can keep for months, include rest days, and add sessions only when the team asks for more."
+      },
+      {
+        type: "heading",
+        title: "What should we do when a member keeps missing sessions?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Talk to them privately first. Find out whether something changed in their life, check the expectation you agreed, and adjust the schedule or their role if that is possible. If nothing changes, a clear conversation about whether the team is the right fit is kinder than letting it drag on."
+      }
+    ]
+  },
   "how-to-recruit-guild-members": {
     slug: "how-to-recruit-guild-members",
     title: "How to Recruit Members for Your Gaming Guild",
@@ -512,9 +747,9 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "esports-team-management": {
     slug: "esports-team-management",
-    title: "Esports Team Management: Building a Winning Organization",
+    title: "Esports Organizations: Running Multiple Rosters and Team Culture",
     description:
-      "Learn how to structure and manage an esports team for success. From practice schedules to performance tracking.",
+      "How an esports organization stays organised across several rosters: shared systems, team culture and accountability for members.",
     keywords: [
       "esports team management",
       "esports organization",
@@ -530,7 +765,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "intro",
         content:
-          "Running an esports team requires more than talented players. You need structure, systems, and organization to turn individual skill into team success. Whether you're managing an amateur squad or semi-pro roster, these principles apply."
+          "Running an esports organization takes more than talented members. You need structure, systems and a team culture that holds up across rosters, from an amateur squad to a semi-pro line-up. This post looks at the organisation level: culture, accountability and running more than one roster. For the day-to-day work of a captain or manager, see the full guide."
       },
       {
         type: "heading",
@@ -539,7 +774,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "paragraph",
         content:
-          "Most esports teams fail not because of lack of talent, but lack of infrastructure. Practice schedules fall apart, scrims get missed, and communication breaks down. The teams that win consistently are the ones with systems."
+          "Many esports teams struggle not because of a lack of talent, but a lack of infrastructure. Practice schedules fall apart, scrims get missed, and communication breaks down. The teams that win consistently are the ones with systems."
       },
       {
         type: "heading",
@@ -579,6 +814,11 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "Many organizations run teams across multiple games or have academy/main rosters. This multiplies complexity. You need clear organizational structure, separate spaces for each team, and unified systems that work across the organization."
+      },
+      {
+        type: "link",
+        content: "Esports Team Management: A Guide for Captains and Managers",
+        href: "/blog/esports-team-management-guide"
       }
     ]
   },
