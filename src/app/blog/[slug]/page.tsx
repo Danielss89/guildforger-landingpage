@@ -278,7 +278,7 @@ export default async function BlogPostPage({ params }: PageProps) {
               See how GuildForger works
             </Link>
             <div className="mt-6">
-              <NotifyCtaButton>Tell me when it opens</NotifyCtaButton>
+              <NotifyCtaButton source="post">Tell me when it opens</NotifyCtaButton>
             </div>
           </div>
         </article>
