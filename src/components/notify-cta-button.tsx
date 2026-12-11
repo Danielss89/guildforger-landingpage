@@ -2,17 +2,18 @@
 
 import * as React from "react";
 import { Button, type ButtonProps } from "@/components/ui/button";
-import { useNotifyPopup } from "@/components/notify-popup";
+import { useNotifyPopup, type NotifySource } from "@/components/notify-popup";
 
 interface NotifyCtaButtonProps extends Omit<ButtonProps, "onClick" | "asChild"> {
   children: React.ReactNode;
+  source?: NotifySource;
 }
 
-export function NotifyCtaButton({ children, ...props }: NotifyCtaButtonProps) {
-  const { openPopup } = useNotifyPopup();
+export function NotifyCtaButton({ children, source = "page", ...props }: NotifyCtaButtonProps) {
+  const { openPopupFrom } = useNotifyPopup();
 
   return (
-    <Button onClick={openPopup} {...props}>
+    <Button onClick={() => openPopupFrom(source)} {...props}>
       {children}
     </Button>
   );
@@ -22,13 +23,14 @@ export function NotifyCtaButton({ children, ...props }: NotifyCtaButtonProps) {
 interface NotifyCtaLinkProps {
   children: React.ReactNode;
   className?: string;
+  source?: NotifySource;
 }
 
-export function NotifyCtaLink({ children, className }: NotifyCtaLinkProps) {
-  const { openPopup } = useNotifyPopup();
+export function NotifyCtaLink({ children, className, source = "page" }: NotifyCtaLinkProps) {
+  const { openPopupFrom } = useNotifyPopup();
 
   return (
-    <button onClick={openPopup} className={className}>
+    <button onClick={() => openPopupFrom(source)} className={className}>
       {children}
     </button>
   );

@@ -20,7 +20,7 @@ export function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = React.useState(false);
   const [scrolled, setScrolled] = React.useState(false);
   const [mounted, setMounted] = React.useState(false);
-  const { openPopup } = useNotifyPopup();
+  const { openPopupFrom } = useNotifyPopup();
 
   React.useEffect(() => {
     setMounted(true);
@@ -71,7 +71,7 @@ export function Header() {
 
         {/* Desktop CTA */}
         <div className="hidden lg:flex lg:items-center lg:gap-4">
-          <Button onClick={openPopup} className="btn-glow">
+          <Button onClick={() => openPopupFrom("header")} className="btn-glow">
             Get Started Free
           </Button>
         </div>
@@ -130,7 +130,7 @@ export function Header() {
               ))}
             </div>
             <div className="mt-6 pt-6 border-t border-border">
-              <Button className="w-full btn-glow" onClick={() => { setMobileMenuOpen(false); openPopup(); }}>
+              <Button className="w-full btn-glow" onClick={() => { setMobileMenuOpen(false); openPopupFrom("header"); }}>
                 Get Started Free
               </Button>
             </div>
