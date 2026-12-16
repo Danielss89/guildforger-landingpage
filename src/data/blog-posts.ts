@@ -13,6 +13,186 @@ export interface BlogPost {
 }
 
 export const blogPosts: Record<string, BlogPost> = {
+  "dkp-explained-fair-loot-alternatives": {
+    slug: "dkp-explained-fair-loot-alternatives",
+    title: "DKP Explained: How Dragon Kill Points Work and Fair Alternatives",
+    description:
+      "How DKP (Dragon Kill Points) works, where it breaks down, and the fair loot alternatives: loot council, suicide kings, priority lists and attendance rules.",
+    keywords: [
+      "dkp",
+      "dragon kill points",
+      "what is dkp",
+      "how does dkp work",
+      "loot system",
+      "suicide kings",
+      "loot council",
+      "guild loot rules"
+    ],
+    date: "2027-01-04",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "Few things start an argument in a guild faster than loot. Two members want the same item, one of them has been there every week, the other just had a great night, and you are the one who has to say who gets it. DKP, short for Dragon Kill Points, is the best-known answer to that question. It is also only one answer. This guide explains how DKP works, where it tends to go wrong, which alternatives exist and how to pick one your members will accept."
+      },
+      {
+        type: "heading",
+        title: "What DKP Is"
+      },
+      {
+        type: "paragraph",
+        content:
+          "DKP is a points system for handing out loot. Members earn points by showing up and taking part in boss kills. They spend those points to claim items. The member who has put in the most and spends the points gets the item, instead of the one who happened to roll highest. The idea grew out of raiding guilds in early online games, where a raid of dozens of members killed a boss that dropped a handful of items, and \"first come, first served\" stopped being workable."
+      },
+      {
+        type: "paragraph",
+        content:
+          "The appeal is simple. The rule is written down, the numbers are visible and the answer to \"why did they get it and I did not?\" is a number rather than an officer's opinion."
+      },
+      {
+        type: "heading",
+        title: "How DKP Works in Practice"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Every DKP system has the same four parts. What differs is the settings you choose for each one."
+      },
+      {
+        type: "list",
+        items: [
+          "Earning - Members receive points for attending a raid and for boss kills. Some guilds add points for being on time or staying to the end; others keep it to a flat amount per boss.",
+          "Spending - A member who wants an item spends points on it. Some guilds set a fixed price per item or item type. Others let members bid.",
+          "Bidding - In a bidding system, members who want the item state how many points they will spend, and the highest bid wins. Some guilds use closed bids, others open ones. Decide this in advance and write it down.",
+          "Decay - Many guilds remove a share of everyone's points on a schedule. Without decay, points only pile up. With it, saving for years stops paying off."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "A common variation is a fixed price list, so a member knows what an item costs before the raid starts. Another is a bidding system, where the price is whatever the members who want the item are willing to pay. Both work. Fixed prices are easier to explain. Bidding takes less setup but rewards members who watch the numbers closely."
+      },
+      {
+        type: "heading",
+        title: "Where DKP Goes Wrong"
+      },
+      {
+        type: "paragraph",
+        content:
+          "DKP is fair on paper. In a real guild, these problems come up again and again:"
+      },
+      {
+        type: "list",
+        items: [
+          "Hoarding - Members save points for one big item and skip upgrades that would help the whole raid now. A member with a large balance can also outbid everyone for the next item whether or not they need it.",
+          "Bookkeeping - Someone has to record every raid, every item and every correction. When that person is on holiday or burnt out, the system stalls.",
+          "Disputes - Missed attendance, a wrong entry or an officer who adjusts a balance as a favour can break trust quickly. Every manual change needs a visible reason.",
+          "Gaps for new members - A new member starts at zero, while long-standing members hold large balances. Without a catch-up rule, new members wait a long time for a first item, and some leave before they get one.",
+          "Wrong item value - A cheap item and a build-defining item may cost the same, unless you price them differently."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "None of these is a reason to avoid DKP. They are a list of things to decide before you start: a decay rule, a catch-up rule for new members, a named person who keeps the records and a rule for corrections."
+      },
+      {
+        type: "heading",
+        title: "Fair Alternatives to DKP"
+      },
+      {
+        type: "paragraph",
+        content:
+          "If DKP sounds like more bookkeeping than your guild wants, these are the other common approaches."
+      },
+      {
+        type: "list",
+        items: [
+          "Loot council - A small group of officers decides who gets each item, usually weighing need, attendance and what the item adds to the raid. It is quick and can put gear where it helps most. It only works when members trust the officers, so the council needs published criteria and should explain its decisions.",
+          "Suicide kings - Members stand in an ordered list. When an item drops, the highest-ranked member who wants it takes it and moves to the bottom of the list. It is easy to follow and needs no points, but members who skip items stay at the top and gear can go to someone who needs it less.",
+          "Roll and priority lists - Members who want an item roll for it, or the guild keeps a priority list per role or class. Rolling is the simplest option and feels fair for small prizes. A priority list is more predictable, but someone has to maintain it.",
+          "Attendance-based rules - Members who have attended a set share of recent raids qualify for loot, and the rest is shared by roll or council. It rewards showing up without keeping a balance for each member."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Some guilds combine them. A common mix is attendance to qualify, a priority list for core items and rolls for everything else."
+      },
+      {
+        type: "heading",
+        title: "How to Choose a Loot System"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Start with your guild, not the system. Four questions narrow the choice quickly:"
+      },
+      {
+        type: "list",
+        items: [
+          "How big is the raid roster? The more members compete for each item, the more a visible, written rule helps.",
+          "How much trust do the officers have? A loot council needs a lot. Points and lists need less.",
+          "How much admin can you carry? DKP and priority lists need a record keeper. Rolls and suicide kings need almost none.",
+          "How much does gear progression matter? A guild focused on clearing hard content may want the council's flexibility. A relaxed guild may care more that every member gets a turn."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "As a rule of thumb, a small, close guild can run on rolls or a council. A larger roster that raids regularly tends to need something written and visible, such as DKP or a priority list. Whatever you pick, run it for a set period, then ask your members what they would change."
+      },
+      {
+        type: "heading",
+        title: "Communicate the Rules So Members Accept Them"
+      },
+      {
+        type: "paragraph",
+        content:
+          "A good system that members do not understand causes as many arguments as a bad one. A few habits help:"
+      },
+      {
+        type: "list",
+        items: [
+          "Write the rules in one place that every member can read, and pin it. A forum post with the date of each change works well.",
+          "Explain the reason behind each rule, not only the rule.",
+          "Publish balances, lists and loot decisions where members can see them. Hidden numbers invite suspicion.",
+          "Introduce changes before a raid, never in the middle of one, and announce them in advance.",
+          "Give members a clear way to raise a concern, and answer it in the open where the answer helps everyone."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "This is where your guild's website helps. A forum for the rules and a changelog, roles and permissions so only the officers who keep records can edit them, and a place for members to ask questions all make the system easier to trust. GuildForger's forums, members, roles and permissions cover that part of the job."
+      },
+      {
+        type: "heading",
+        title: "A Short Checklist Before You Decide"
+      },
+      {
+        type: "list",
+        items: [
+          "Name the system and write the rule in plain words.",
+          "Decide who keeps the records and who checks them.",
+          "Set a rule for new members and for members returning after a break.",
+          "Decide how corrections are made and who can make them.",
+          "Announce the rules, start on a set date and review after a few weeks."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Loot rules will not remove every argument, but a clear rule that everyone could read before the raid turns most of them into a quick lookup."
+      },
+      {
+        type: "link",
+        content: "Guild management: roles, tools and routines",
+        href: "/blog/guild-management-guide"
+      }
+    ]
+  },
   "guild-management-guide": {
     slug: "guild-management-guide",
     title: "Guild Management: Roles, Tools and Routines",
@@ -1050,9 +1230,9 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "dkp-loot-systems": {
     slug: "dkp-loot-systems",
-    title: "DKP and Loot Systems: Which One Is Right for Your Guild?",
+    title: "EPGP vs Loot Council vs DKP: Match a Loot System to Your Guild",
     description:
-      "Compare different loot distribution systems including DKP, EPGP, loot council, and more. Find the right system for your guild's culture and goals.",
+      "EPGP, loot council and DKP side by side: how each ranks members for loot, what each costs in admin, and which guild size and culture suits which.",
     keywords: [
       "dkp system",
       "guild loot",
@@ -1108,6 +1288,11 @@ export const blogPosts: Record<string, BlogPost> = {
           "Large guilds: DKP or EPGP for fairness at scale",
           "Small tight-knit groups: Loot council with trust"
         ]
+      },
+      {
+        type: "link",
+        content: "DKP explained: how Dragon Kill Points work and fair alternatives",
+        href: "/blog/dkp-explained-fair-loot-alternatives"
       }
     ]
   },
