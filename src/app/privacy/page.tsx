@@ -12,7 +12,7 @@ export const metadata: Metadata = {
 
 export default function PrivacyPage() {
   return (
-    <LegalLayout title="Privacy Policy" lastUpdated="January 21, 2026">
+    <LegalLayout title="Privacy Policy" lastUpdated="December 17, 2026">
       <p>
         GuildForger (&quot;we,&quot; &quot;our,&quot; or &quot;us&quot;) is committed to protecting your
         privacy. This Privacy Policy explains how we collect, use, disclose, and
@@ -215,9 +215,13 @@ export default function PrivacyPage() {
           Email: <a href="mailto:privacy@guildforger.online">privacy@guildforger.online</a>
         </li>
         <li>
-          Address: GuildForger, [Your Address]
+          Data controller: EYE4WEB ApS, CVR no. 35032177
+        </li>
+        <li>
+          Address: St Brøndum Mark 2, C/O Daniel Strøm, 9520 Skørping, Denmark
         </li>
       </ul>
+      <p>GuildForger is a product of EYE4WEB ApS.</p>
     </LegalLayout>
   );
 }
