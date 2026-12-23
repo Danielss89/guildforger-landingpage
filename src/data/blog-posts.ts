@@ -27,7 +27,7 @@ export const blogPosts: Record<string, BlogPost> = {
       "esports roles",
       "team burnout"
     ],
-    date: "2026-12-21",
+    date: "2026-12-23",
     author: "GuildForger Team",
     content: [
       {
@@ -245,6 +245,266 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "Talk to them privately first. Find out whether something changed in their life, check the expectation you agreed, and adjust the schedule or their role if that is possible. If nothing changes, a clear conversation about whether the team is the right fit is kinder than letting it drag on."
+      }
+    ]
+  },
+  "guild-management-guide": {
+    slug: "guild-management-guide",
+    title: "Guild Management: Roles, Tools and Routines",
+    description:
+      "How to manage a gaming guild: leadership roles, recruitment, event scheduling, loot rules and the tools that keep members engaged.",
+    keywords: [
+      "guild management",
+      "guild management software",
+      "how to manage a guild",
+      "guild leader",
+      "guild officers",
+      "guild rules",
+      "guild schedule",
+      "gaming guild"
+    ],
+    date: "2026-12-14",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "A guild of ten runs on goodwill. A guild of fifty runs on structure. Guild management is the work of turning a group of friends into a team that still functions when the leader is asleep, on holiday or tired of answering the same question. This guide covers the roles you need, the routines that keep a week predictable, the rules worth writing down and what to ask of the tools you use."
+      },
+      {
+        type: "heading",
+        title: "What Guild Management Covers"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Guild management is not one job. It is five, and most leaders do all of them until something breaks:"
+      },
+      {
+        type: "list",
+        items: [
+          "People - recruiting, welcoming and keeping members",
+          "Schedule - raids, events and the rhythm of the week",
+          "Rules - loot, attendance and conduct, written down and applied the same way to everyone",
+          "Information - guides, announcements and decisions that members can find again",
+          "Culture - the reason people log in when there is nothing to clear"
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Growing pains usually show up as one of these five slipping. Naming them helps you see which one is failing, and who could own it instead of you."
+      },
+      {
+        type: "heading",
+        title: "Roles and Delegation"
+      },
+      {
+        type: "paragraph",
+        content:
+          "The most common mistake in a growing guild is a leader who holds every role. Decisions queue up, officers wait for permission and members get slow answers. Give each job a name and an owner."
+      },
+      {
+        type: "heading",
+        title: "The Guild Leader"
+      },
+      {
+        type: "paragraph",
+        content:
+          "The leader sets direction: what kind of guild this is, how serious, how social. The leader settles disputes that officers cannot and makes the call on rules. The leader should not be the person who schedules every raid or answers every application. If you are still doing both, delegation is your first fix."
+      },
+      {
+        type: "heading",
+        title: "Officers"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Officers carry the daily load. Pick people for reliability and temperament, not for gear or rank. An officer who is calm when a member is angry is worth more than one who tops the meters. Agree what officers may decide alone (invites, minor warnings, rescheduling) and what goes to the leader (removals, rule changes). Our guild officer guide goes deeper on this."
+      },
+      {
+        type: "heading",
+        title: "Recruiters"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Recruitment is a standing job, not an emergency. One or two people who write the posts, read the applications and run the first conversation keep the roster healthy without drama. They also protect the guild: they know what the guild needs and can say no politely. See our guide on how to recruit members for your gaming guild for the full process."
+      },
+      {
+        type: "heading",
+        title: "Raid and Activity Leads"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Whoever leads the group content owns that content: the roster for the night, the strategy, the start time. Splitting this from the officer role lets a good raid lead focus on the raid without also handling every member question. Smaller activities, such as social nights or alt runs, can have their own volunteer organisers, which also gives newer members a way to contribute."
+      },
+      {
+        type: "heading",
+        title: "Routines That Keep a Guild Predictable"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Members stay when they know what to expect. A routine does that without needing anyone to push."
+      },
+      {
+        type: "heading",
+        title: "A Simple Weekly Schedule"
+      },
+      {
+        type: "list",
+        items: [
+          "Fixed raid or event nights, posted in the same place every week",
+          "One announcement day, so members know when to look for news",
+          "A set point in the week when the next week's roster is confirmed",
+          "One social slot that has nothing to do with progression"
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "If your members live in different time zones, post every time with its zone, or use a calendar that converts for each reader. Confusion about start times costs more raid nights than most leaders expect."
+      },
+      {
+        type: "heading",
+        title: "Meeting Cadence"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Officers need a regular, short check-in: who is joining, who is struggling, what is coming. Keep it to the same slot each week and the same few questions. Once a month or once a season, hold a wider conversation with the whole guild about what is working. Write down what was decided and where members can read it, so absent members do not have to ask."
+      },
+      {
+        type: "heading",
+        title: "Rules: Loot, Attendance and Conduct"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Rules do not make a guild cold. Unwritten rules make it unfair, because they get applied differently to different people. Write down three things and keep each one short."
+      },
+      {
+        type: "list",
+        items: [
+          "Loot - how items are distributed (council, rolls or a points system) and who can change the method",
+          "Attendance - what counts as showing up, how to give notice and what happens after repeated no-shows",
+          "Conduct - how members treat each other, what is not acceptable and what officers do when it happens"
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Announce rule changes before they apply, not after the first argument. If you use a points-based loot system, explain it with a worked example. Members accept a system they understand even when it does not favour them."
+      },
+      {
+        type: "heading",
+        title: "Handling Conflict Before It Spreads"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Every guild has disputes: a loot decision that felt unfair, a member who keeps arriving late, two officers who disagree. What matters is that members can see there is a process. Ask people to raise a problem with an officer first, not in the main channel. Hear both sides, check the written rule and decide quickly. If the rule was unclear, fix the rule and say so openly."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Keep warnings private and decisions consistent. A member who is removed should know exactly which rule was involved, and the officers should be able to say the same thing in the same words. When officers disagree, they settle it among themselves and present one answer to the guild. A leader who backs the officers in public and corrects them in private keeps both the team and the guild's trust."
+      },
+      {
+        type: "heading",
+        title: "Guild Management Software: What Your Tools Must Do"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Most guilds begin with a chat server and a spreadsheet. That works until the guild is large enough that nobody can find anything. Whatever you use for guild management software - a forum, a website, a calendar or a mix - test it against this checklist:"
+      },
+      {
+        type: "list",
+        items: [
+          "Home for information: guides, rules and announcements stay findable after the chat has scrolled on",
+          "Calendar: events show in each member's own time zone, and members can say whether they are coming",
+          "Roles and permissions: officers can do their jobs without holding the leader's full access",
+          "Applications: new applicants go through one visible process, not through private messages",
+          "Records: loot, attendance and decisions are kept somewhere officers can check them",
+          "Member profiles: you can see who plays what and when they are usually available",
+          "Low effort: if officers dislike using it, the information will not be kept up"
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Voice chat and a dedicated guild site do different jobs, and many guilds use both. Chat is for the moment. A site is for what needs to still be there next month."
+      },
+      {
+        type: "heading",
+        title: "Scaling Pains and How to Handle Them"
+      },
+      {
+        type: "list",
+        items: [
+          "Everything goes through the leader - hand over named responsibilities and stop answering questions that an officer can answer",
+          "New members feel lost - give each one a welcome step and a first contact person",
+          "Cliques form - mix groups on social nights and rotate who leads smaller activities",
+          "Burnout in officers - share the load, set time off and thank people in public",
+          "Old rules no longer fit - review them once a season and drop the ones nobody follows"
+        ]
+      },
+      {
+        type: "heading",
+        title: "Frequently Asked Questions"
+      },
+      {
+        type: "heading",
+        title: "How many officers does a guild need?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "There is no fixed number. A common starting point is one officer for every handful of active members, with at least one who covers each main time zone. Add officers when the same people are overloaded, not before."
+      },
+      {
+        type: "heading",
+        title: "How often should a guild hold meetings?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "A short weekly check-in for officers and a wider guild conversation once a month or once a season is enough for most guilds. Consistency matters more than length."
+      },
+      {
+        type: "heading",
+        title: "What should a guild write down?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Start with loot rules, attendance expectations and conduct. Add the application process and officer responsibilities next. Short and clear beats long and complete."
+      },
+      {
+        type: "heading",
+        title: "When does a guild need more than a chat server?"
+      },
+      {
+        type: "paragraph",
+        content:
+          "When members ask the same questions again and again, when a schedule lives in several places or when decisions get lost in scrollback. Those are signs that information needs a permanent home."
+      },
+      {
+        type: "heading",
+        title: "Keep Building"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Good guild management is mostly small habits repeated: clear roles, a steady week, rules that are written down. Pick the one that is hurting most today and fix that first. For the officer side, see the guild officer guide."
+      },
+      {
+        type: "link",
+        content: "Read the guild officer guide",
+        href: "/blog/guild-officer-guide"
       }
     ]
   },
@@ -670,9 +930,9 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "mmo-guild-management-guide": {
     slug: "mmo-guild-management-guide",
-    title: "How to Build a Successful MMO Guild in 2026",
+    title: "MMO Guilds: Raids, Patches and Keeping Members Through Farm Content",
     description:
-      "Complete guide to building and running an MMO guild. From raid scheduling to loot distribution, learn what makes MMO guilds thrive.",
+      "What sets an MMO guild apart: timezone-aware raid nights, patch-day planning and ways to keep members engaged once progression slows.",
     keywords: [
       "mmo guild management",
       "mmo guild",
@@ -717,7 +977,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "feature-grid",
         features: [
-          { title: "Event Calendar", description: "Raid scheduling with timezone conversion and sign-up tracking" },
+          { title: "Event Calendar", description: "Raid scheduling with timezone conversion and RSVP tracking" },
           { title: "Roster Management", description: "Track member roles, gear levels, and availability" },
           { title: "Strategy Guides", description: "Centralized boss strategies that don't get lost in chat" },
           { title: "Loot Tracking", description: "Fair systems for tracking who gets what" },
@@ -742,14 +1002,19 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "The challenge isn't getting members excited during progression - it's maintaining engagement during farm content. Use progression systems to reward consistent participation. Create ongoing activities like alt runs, achievement hunting, and social events. Celebrate member anniversaries and guild milestones to maintain community feeling year-round."
+      },
+      {
+        type: "link",
+        content: "Guild management: roles, tools and routines",
+        href: "/blog/guild-management-guide"
       }
     ]
   },
   "esports-team-management": {
     slug: "esports-team-management",
-    title: "Esports Organizations: Running Multiple Rosters and Team Culture",
+    title: "Esports Team Management: Building a Winning Organization",
     description:
-      "How an esports organization stays organised across several rosters: shared systems, team culture and accountability for members.",
+      "Learn how to structure and manage an esports team for success. From practice schedules to performance tracking.",
     keywords: [
       "esports team management",
       "esports organization",
@@ -765,7 +1030,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "intro",
         content:
-          "Running an esports organization takes more than talented members. You need structure, systems and a team culture that holds up across rosters, from an amateur squad to a semi-pro line-up. This post looks at the organisation level: culture, accountability and running more than one roster. For the day-to-day work of a captain or manager, see the full guide."
+          "Running an esports team requires more than talented players. You need structure, systems, and organization to turn individual skill into team success. Whether you're managing an amateur squad or semi-pro roster, these principles apply."
       },
       {
         type: "heading",
@@ -774,7 +1039,7 @@ export const blogPosts: Record<string, BlogPost> = {
       {
         type: "paragraph",
         content:
-          "Many esports teams struggle not because of a lack of talent, but a lack of infrastructure. Practice schedules fall apart, scrims get missed, and communication breaks down. The teams that win consistently are the ones with systems."
+          "Most esports teams fail not because of lack of talent, but lack of infrastructure. Practice schedules fall apart, scrims get missed, and communication breaks down. The teams that win consistently are the ones with systems."
       },
       {
         type: "heading",
@@ -814,11 +1079,6 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "Many organizations run teams across multiple games or have academy/main rosters. This multiplies complexity. You need clear organizational structure, separate spaces for each team, and unified systems that work across the organization."
-      },
-      {
-        type: "link",
-        content: "Esports Team Management: A Guide for Captains and Managers",
-        href: "/blog/esports-team-management-guide"
       }
     ]
   },
@@ -1088,9 +1348,9 @@ export const blogPosts: Record<string, BlogPost> = {
   },
   "guild-officer-guide": {
     slug: "guild-officer-guide",
-    title: "The Complete Guild Officer Guide: Roles and Responsibilities",
+    title: "Guild Officer Guide: Skills, Burnout and Sharing the Load",
     description:
-      "Everything you need to know about being an effective guild officer. From recruitment to conflict resolution, master the skills that keep guilds running.",
+      "The skills an officer needs, how to avoid burnout and how to share the work so no single officer carries the guild.",
     keywords: [
       "guild officer",
       "officer duties",
@@ -1144,6 +1404,11 @@ export const blogPosts: Record<string, BlogPost> = {
         type: "paragraph",
         content:
           "Officer burnout kills guilds. Distribute responsibilities, take breaks when needed, and remember that this should be fun. If it's not fun anymore, it's okay to step back."
+      },
+      {
+        type: "link",
+        content: "Guild management: roles, tools and routines",
+        href: "/blog/guild-management-guide"
       }
     ]
   },
