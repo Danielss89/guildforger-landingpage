@@ -13,6 +13,128 @@ export interface BlogPost {
 }
 
 export const blogPosts: Record<string, BlogPost> = {
+  "guild-website-what-to-include": {
+    slug: "guild-website-what-to-include",
+    title: "Guild Website: What to Put on It and Why Forums Still Matter",
+    description:
+      "Does your guild need a website alongside chat? Where to keep applications, loot rules, schedules and the forum threads that explain decisions.",
+    keywords: [
+      "guild website",
+      "guild website ideas",
+      "guild forum",
+      "guild recruitment page",
+      "guild rules page",
+      "guild roster",
+      "discord and forum"
+    ],
+    date: "2027-01-11",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "If your chat server covers raid calls and members can find the rules and schedule without asking an officer, you can stick with chat. A guild website earns its keep when applicants need somewhere to read about the guild or members keep asking where a decision landed. Keep chat for the conversation; give the material people need afterward a home they can find again."
+      },
+      {
+        type: "heading",
+        title: "What a guild website is for"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Think about what someone needs before they can even take part in guild chat. A prospective member wants to know what the guild expects, when it raids, and how to apply. A recruitment page can answer those questions together. Someone reading it can check the raid times against their own schedule before they have to ask an officer for details."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Current members come looking for different things. A raid member checking the time zone needs the schedule. An officer checking which members cover a role needs the roster. Someone who missed a change to a loot rule needs the current wording and may also want to know why it changed. Give each of those questions an obvious destination, whether that's a page, an announcement, or a forum thread."
+      },
+      {
+        type: "paragraph",
+        content:
+          "A useful test for what belongs on the site is whether you'd send a member back to it. The call to regroup during an event belongs in chat. The time of the next event belongs on the schedule. A discussion about moving raid night might happen in chat, but members who missed it need to see the outcome. That's worth an announcement and a place in the decision history."
+      },
+      {
+        type: "heading",
+        title: "What chat does well, and where it falls short"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Chat works well when the people who need an answer are around to hear it. During a raid, members can make a call, ask what they missed, and get right back to the encounter. Between events, a quick exchange about who's available rarely needs a permanent thread. Keeping those conversations in chat also leaves room for members to talk without having to decide where each comment belongs."
+      },
+      {
+        type: "paragraph",
+        content:
+          "The trouble comes later. Messages scroll away, and a search for a loot decision can bring up the original question, several proposals, and a discussion after the raid. A member who was there may remember which words to search for. A newcomer has to work out which proposal the officers adopted and whether the discussion they found still reflects the rule."
+      },
+      {
+        type: "paragraph",
+        content:
+          "A dedicated channel can help, especially when its purpose is clear. But as channels multiply, remembering where something happened becomes part of the search. Even a pinned rule may tell a newcomer what the guild expects without explaining how officers reached that decision. If an officer still has to reconstruct the conversation each time the question comes up, that piece of guild business could use a written record."
+      },
+      {
+        type: "link",
+        content:
+          "Discord vs Dedicated Guild Platform: Which Is Right for Your Guild?",
+        href: "/blog/discord-vs-dedicated-guild-platform"
+      },
+      {
+        type: "heading",
+        title: "Why forums still matter"
+      },
+      {
+        type: "paragraph",
+        content:
+          "A forum gives each discussion a title that stays with it. Members looking for the reasoning behind a schedule change can look for the raid schedule thread and read the relevant replies together. A title that names the event and the change gives them more to go on than a general heading about guild business. It also gives officers a specific thread to point to the next time the subject comes up."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Pin the current rules where members can find them before they read through a discussion. Keep the decision thread for the outcome and the reasoning behind it. Those records serve different readers: a member getting ready for a raid needs the rule in force, while an officer revisiting the decision needs the context. If the rule changes, update the pinned wording so members don't have to read to the end of the thread to learn what applies."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Findable history still needs boundaries. Roles and permissions let you limit a board to officers for application reviews or discipline. The instructions for applying belong where prospective members can read them; the officers' discussion of an application belongs in the restricted area. Likewise, members need access to the conduct rules without access to discussions about an individual member. Check who can read each board as well as who can post there."
+      },
+      {
+        type: "heading",
+        title: "Your first week: five sections to set up first"
+      },
+      {
+        type: "list",
+        items: [
+          "Recruitment and applications - Give prospective members a page that covers what the guild expects, the raid times, and how to apply. Include the time zone wherever you state a raid time, even if most current members already know it. Keep the application instructions with those details so someone reading the page doesn't have to track down an officer in chat to find the next step. Keep officer reviews off the public page. For the recruiting side, see our guide to recruiting members.",
+          "Rules, including conduct and loot - Put conduct and loot rules in the same section, with headings that make each easy to find. Use the pinned post for the wording members should refer to during a raid. If a decision changes that wording, point from the decision thread to the current rules. That way, a member who finds the old discussion through search can still reach the rule the guild uses now. For the systems themselves, see our guide to loot systems.",
+          "Schedule - Give raids and other events a schedule members can consult between chat sessions. Name the event, give the time, and make the time zone explicit. When an event moves, update the schedule as well as posting the change in chat. Think of the member who reads the alert after the conversation has moved on: following it back to the schedule should settle the question of when to show up. Check the recruitment page too if the regular raid time has changed.",
+          "Roster and roles - Arrange the roster by role so an officer checking raid coverage can find the relevant members without scanning an undifferentiated list of names. Make guild responsibilities clear as well. A new member looking for an officer has a different question from a raid member checking who covers a role, even if the same name appears in both places. When a member's responsibilities change, check the roster entry and the permissions that go with the role, especially access to officer discussions.",
+          "Announcements and a decisions thread - Use announcements for changes members need to know about now. Keep a decisions thread for what the guild settled and why. For a change to raid night, the announcement should make the new night easy to spot and point to the schedule. The thread should preserve the reason for the move so an officer can find it when the question comes up again. Leave private application and discipline discussions on the officer board rather than copying them into the guild's decision history."
+        ]
+      },
+      {
+        type: "link",
+        content:
+          "How to Recruit Members for Your Gaming Guild",
+        href: "/blog/how-to-recruit-guild-members"
+      },
+      {
+        type: "link",
+        content:
+          "DKP and Loot Systems: Which One Is Right for Your Guild?",
+        href: "/blog/dkp-loot-systems"
+      },
+      {
+        type: "heading",
+        title: "Keep chat, add a home"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Chat can keep doing what members already value: carrying the raid call, the quick question, and the conversation afterward. The site gives an officer somewhere dependable to point when an answer needs to last. With the current rule on the page and the reasoning in a findable thread, a member who missed the conversation can still catch up."
+      }
+    ]
+  },
   "esports-team-management-guide": {
     slug: "esports-team-management-guide",
     title: "Esports Team Management: A Guide for Captains and Managers",
