@@ -33,7 +33,7 @@ const footerLinks = {
   family: [
     { name: "WorldForger", description: "Roleplay communities", href: "https://worldforger.online" },
     { name: "FanForger", description: "Fan communities", href: "https://fanforger.online" },
-    { name: "GuildForger", description: "Gaming guilds", href: "https://guildforger.online" },
+    { name: "GuildForger", description: "Guilds and clans", href: "https://guildforger.online" },
   ],
   social: [
     { name: "Email", href: "mailto:hello@guildforger.online", icon: Mail },
@@ -154,8 +154,8 @@ export function Footer() {
 
         {/* Bottom */}
         <div className="mt-12 border-t pt-8">
-          <nav aria-label="Part of the Forger family" className="mb-6 flex flex-col items-center gap-3 sm:flex-row sm:justify-center sm:gap-6">
-            <span className="text-sm font-semibold text-foreground">Part of the Forger family</span>
+          <nav aria-label="One platform, three brands" className="mb-6 flex flex-col items-center gap-3 sm:flex-row sm:justify-center sm:gap-6">
+            <span className="text-sm font-semibold text-foreground">One platform, three brands</span>
             <ul className="flex flex-wrap justify-center gap-x-6 gap-y-2">
               {footerLinks.family.map((item) => (
                 <li key={item.name}>

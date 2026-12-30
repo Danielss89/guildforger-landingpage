@@ -4,13 +4,15 @@ import * as React from "react";
 import { X, Sparkles, Mail, Loader2, CheckCircle } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { cn } from "@/lib/utils";
+import type { NotifySource } from "@/components/notify-popup";
 
 interface NotifyPopupModalProps {
   isOpen: boolean;
   onClose: () => void;
+  source?: NotifySource;
 }
 
-export default function NotifyPopupModal({ isOpen, onClose }: NotifyPopupModalProps) {
+export default function NotifyPopupModal({ isOpen, onClose, source = "page" }: NotifyPopupModalProps) {
   const [email, setEmail] = React.useState("");
   const [website, setWebsite] = React.useState("");
   const [status, setStatus] = React.useState<"idle" | "loading" | "success" | "error">("idle");
@@ -81,6 +83,16 @@ export default function NotifyPopupModal({ isOpen, onClose }: NotifyPopupModalPr
 
       if (response.ok) {
         setStatus("success");
+        // Analytics: only the source, never the address or any form input; not for honeypot hits
+        if (!website) {
+          try {
+            (window as unknown as { plausible?: (name: string) => void }).plausible?.(
+              `Launch list signup: ${source}`
+            );
+          } catch {
+            // a blocked or broken analytics script must never break the form
+          }
+        }
         setMessage(data.message || "You're on the list!");
       } else {
         setStatus("error");
