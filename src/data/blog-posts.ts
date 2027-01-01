@@ -13,6 +13,222 @@ export interface BlogPost {
 }
 
 export const blogPosts: Record<string, BlogPost> = {
+  "raid-roster-and-raid-calendar": {
+    slug: "raid-roster-and-raid-calendar",
+    title: "Raid Roster and Raid Calendar: How to Build and Run Both",
+    description:
+      "How to build a raid roster with a core group, backups and clear roles, and run a raid calendar that members check, confirm and turn up for.",
+    keywords: [
+      "raid calendar",
+      "raid roster",
+      "guild management",
+      "raid roster management",
+      "raid scheduling",
+      "raid attendance",
+      "guild leader"
+    ],
+    date: "2027-01-18",
+    author: "GuildForger Team",
+    content: [
+      {
+        type: "intro",
+        content:
+          "Raid night starts in ten minutes and you are counting names in three places: the spreadsheet, the chat channel and your own memory. Two members are unconfirmed, one backup was never told, and nobody is sure which tank is coming. A raid roster and a raid calendar fix this together. The roster says who is in. The calendar says when. This guide shows how to build both so that guild management takes less of your evening, not more."
+      },
+      {
+        type: "heading",
+        title: "Build the Raid Roster First"
+      },
+      {
+        type: "paragraph",
+        content:
+          "A roster is a promise between the guild and its members. Those on it know they have a place. Those off it know what they need to do to get one. Without that, every raid night is a fresh argument."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Start with the numbers your content asks for. Write down how many members the raid needs, and how many of each role: tanks, healers and damage dealers, plus any special duties such as interrupts or utility. Then count who you have for each role."
+      },
+      {
+        type: "list",
+        items: [
+          "Core group - The members who hold a fixed place. Aim for the size of the raid itself, and no more.",
+          "Backups - Members ready to step in for any absence. Say you run with ten core members: three or four backups, covering every role, keep the raid safe from the usual gaps.",
+          "Role cover - At least one backup for each critical role. A spare damage dealer does not help when your only healer is ill.",
+          "Trial members - New members who raid with the group before a permanent place is decided. Tell them the length of the trial and what you will look at."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Decide who owns the roster. One officer, or a small raid team, should make the calls, and the guild should know who they are. When members can see who decides and why, they argue less."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Explain rotation before anyone asks. If backups never get a turn, they leave. Say how often a backup takes a place, whether for progress nights, for easier content, or when the core group has spare slots. Fair does not mean equal time for everyone. It means members know the rule and see it applied the same way."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Review the roster on a set day, for example once a month. Look at attendance, role balance and who wants a different place. A roster that only changes in a crisis changes in the worst mood."
+      },
+      {
+        type: "heading",
+        title: "Make Availability and Confirmation a Habit"
+      },
+      {
+        type: "paragraph",
+        content:
+          "A roster on paper is a plan. Confirmation turns it into a raid. Build a small routine and repeat it every week, so members do it without thinking."
+      },
+      {
+        type: "list",
+        items: [
+          "Open availability early - Ask for answers at the start of the week. Three answers are enough: in, out and maybe.",
+          "Set a deadline for maybes - For example the evening before. After that, a maybe counts as an out, and a backup is called.",
+          "Confirm the day before - Ask the core group to confirm once. A confirmed member has committed to being ready at the start time.",
+          "Tell the backups early - Backups should know by the day before whether they are needed, not at the start of the evening.",
+          "Post the final roster - One message, in one place, with names by role."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Keep the bar low. A one-tap answer gets more replies than a message that needs writing. Whatever tool you use, it should show the current answers at a glance, so you are not rebuilding the list by hand."
+      },
+      {
+        type: "heading",
+        title: "Run the Raid Calendar"
+      },
+      {
+        type: "paragraph",
+        content:
+          "A raid calendar is the single place where members see the next raid, the time and their own status. It works only if members actually look at it. That comes down to a few rules."
+      },
+      {
+        type: "list",
+        items: [
+          "Fixed nights - Put raids on the same evenings every week. Two reliable nights beat four shaky ones.",
+          "One reference time - Choose one time zone, state it every time, and stick to it.",
+          "Local time where possible - A good calendar shows each member their own local time. If yours does not, post the time in the two or three zones your members live in.",
+          "One place to look - Decide where the calendar lives and point everything else at it. A second list in a second channel becomes a second version of the truth.",
+          "Early notice of changes - If a raid moves or is cancelled, say so the moment you know, in the same place where members look."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "Time zones, reminders and RSVPs have more detail than fits here. Our guide to scheduling guild events and raids covers them step by step."
+      },
+      {
+        type: "link",
+        content: "How to Schedule Guild Events and Raids People Show Up For",
+        href: "/blog/schedule-guild-events-and-raids"
+      },
+      {
+        type: "heading",
+        title: "Handle No-Shows Fairly"
+      },
+      {
+        type: "paragraph",
+        content:
+          "No-shows come with every roster. What matters is whether the guild can absorb them and whether members think the response is fair."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Separate notice from silence. A member who writes on Tuesday that Thursday is not possible has done the right thing, and a backup can be called in good time. A member who just does not appear has left nine others waiting. Your rule should treat the two differently, and say so."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Write the rule down before you need it. It should say how much notice is expected, what happens after repeated absences without notice, and who decides. Keep it to a few lines. Members accept a rule they read in advance far more easily than one invented after the fact."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Talk first. A member who drops out several times in a row may have a busy spell at work or a problem at home. A private and kind message often solves what a warning would make worse."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Hold officers to the same rule. Nothing damages trust like a roster where the leadership is exempt. And look after the bench: when a backup fills a gap at short notice, thank them in public and give them a fair turn next time."
+      },
+      {
+        type: "paragraph",
+        content:
+          "How loot is shared is a separate question, and it shapes how members feel about showing up. If you want to look at it, start with our explainer on how DKP works and the fair alternatives."
+      },
+      {
+        type: "link",
+        content: "DKP Explained: How Dragon Kill Points Work and Fair Alternatives",
+        href: "/blog/dkp-explained-fair-loot-alternatives"
+      },
+      {
+        type: "heading",
+        title: "A Simple Weekly Rhythm"
+      },
+      {
+        type: "paragraph",
+        content:
+          "Put the parts together into one repeating week. This is an example for a guild with two raid nights, so adjust the days to yours."
+      },
+      {
+        type: "list",
+        items: [
+          "Monday - Post the roster for the week and open availability on the raid calendar.",
+          "Wednesday - Availability closes. Maybes settle. Call backups for any gap.",
+          "Day before each raid - Ask for confirmation. Tell backups whether they are needed.",
+          "Raid night - Everyone is ready at the start time. The roster lead makes the final call on any last-minute change.",
+          "After the raid - Five minutes of review: what went well, what to fix, and who was absent with or without notice."
+        ]
+      },
+      {
+        type: "paragraph",
+        content:
+          "After two or three weeks the routine runs on its own. Members know what comes when, and you stop chasing answers."
+      },
+      {
+        type: "heading",
+        title: "Raid Roster and Raid Calendar Checklist"
+      },
+      {
+        type: "list",
+        items: [
+          "The raid size and the number of members needed per role are written down.",
+          "Core group and backups are named, with at least one backup for each critical role.",
+          "One officer or small team owns the roster, and members know who.",
+          "The rotation rule for backups is explained.",
+          "Availability opens early in the week with three answers: in, out, maybe.",
+          "Maybes settle by a fixed deadline.",
+          "Confirmation happens the day before, and backups hear early.",
+          "The raid calendar lives in one place, with one stated reference time.",
+          "The no-show rule is written, short and applies to officers too.",
+          "The roster is reviewed on a set day each month."
+        ]
+      },
+      {
+        type: "heading",
+        title: "Frequently Asked Questions"
+      },
+      {
+        type: "paragraph",
+        content:
+          "How many backups does a raid roster need? Enough to cover every critical role, and usually a few more than you expect. For a ten-member raid, three or four backups is a common starting point. Adjust after a month of real attendance."
+      },
+      {
+        type: "paragraph",
+        content:
+          "Do I still need a spreadsheet if I have a raid calendar? Not if the calendar shows the roster and the answers. Two systems drift apart. Keep one as the source of truth and remove the other."
+      },
+      {
+        type: "paragraph",
+        content:
+          "What should I do when a member keeps cancelling? Talk to them privately. The night may no longer suit them, or they may be overcommitted. A move to backup, with a clear way back to the core group, often keeps a good member in the guild."
+      }
+    ]
+  },
   "schedule-guild-events-and-raids": {
     slug: "schedule-guild-events-and-raids",
     title: "How to Schedule Guild Events and Raids People Show Up For",
